@@ -19,42 +19,13 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: |
           python - <<'PY'
-          import os,json,urllib.request
+          import os,json,urllib.request,base64
           token=os.environ.get("TELEGRAM_BOT_TOKEN")
           chat=os.environ.get("TELEGRAM_CHAT_ID")
           if not token or not chat:
               raise SystemExit("Telegram credentials unavailable")
-          message="""AI光通訊重大進展｜光迅科技 ALMAE 擬以最高3億美元授權InP光晶片技術
-
-1）重大變化與通知理由
-光迅科技（002281.SZ）境外控股子公司ALMAE擬向未具名境外半導體／射頻／光通訊公司授權InP光晶片智慧財產、出租設備並提供人員支援。初始對價2.5億美元，另有最高5,000萬美元里程碑對價。金額具明確商業意義，且里程碑直接連結技術認證、量產發貨與首次商業交付，足以影響ALMAE與光迅科技的獲利結構及InP光晶片競爭版圖，因此達通知門檻。這不是訂單、擴產或已完成量產，亦未證明整體InP／EML供應鏈短缺。
-
-2）已確認事實
-• 事件日：2026/11/27，光迅科技董事會11票同意、0票反對、0票棄權通過擬簽協議議案；公告日：2026/11/28。
-• 交易尚未簽署生效，須先獲股東會及雙方內部程序批准，並滿足全部交割先決條件。
-• 總額上限3億美元：初始對價2.5億美元，其中2,000萬美元於交割滿18個月且符合約定條件後支付；或有對價上限5,000萬美元，分別繫於特定產品1通過技術認證、產品2量產發貨、產品3首次向客戶商業交付。產品、客戶、數量、單價與時程均未披露。
-• ALMAE授權其單獨擁有的6項光晶片專利及相關專有技術；許可不可撤銷、全球有效、涵蓋法定保護期剩餘期間。所有權不移轉，ALMAE及關係企業仍可自行使用與再轉讓。
-• ALMAE另出租法國Marcoussis基地3台光晶片製程設備，租期10年，並提供人員支援。
-• 公司僅表示順利履行預計有利財務與業績；會計分類、認列期間與損益金額須以年審會計師結果為準。光迅科技2026年前三季營收人民幣116.83億元、歸母淨利12.84億元，不能把3億美元上限直接當作當期營收或淨利。
-官方協議公告（11/28）：https://static.cninfo.com.cn/finalpage/2026-11-28/1225692982.PDF
-官方董事會決議（11/28）：https://static.cninfo.com.cn/finalpage/2026-11-28/1225692980.PDF
-官方三季報（10/26）：https://static.cninfo.com.cn/finalpage/2026-10-26/1225619530.PDF
-
-3）供應鏈與競爭關係
-• 光迅科技（002281.SZ）：光元件／光模組供應商，透過控股子公司ALMAE直接受益；但ALMAE少數股東權益、稅費與認列方式未披露，母公司可歸屬利益尚不能量化。
-• ALMAE：法國InP光晶片研發與製造商；保留技術所有權與使用權，同時把全球許可與設備／人員能力提供給交易對手。
-• 未具名交易對手：直接取得技術與量產支援，可能成為合作夥伴、客戶或新競爭者；未公開身分，不得猜測為任何美日台廠商。
-• Coherent（COHR）、Lumentum（LITE）、三菱電機（6503.T）、住友電工（5802.T）等僅屬InP雷射／EML比較組；公告未證明其為交易對手或其訂單受影響。JX金屬（5016.T）、AXT（AXTI）等上游InP材料商亦無本案供應合約證據。
-
-4）合理推論
-若批准、簽署及交割完成，2.5億美元初始對價可使ALMAE一次性技術變現並改善研發／產能資金彈性；後續5,000萬美元則把部分價值與認證、量產及商業交付綁定。ALMAE保留所有權，代表仍可服務既有業務；但全球、不可撤銷且長期限許可也可能擴散技術，培養新的InP光晶片供給與競爭。實際營收／毛利影響取決於交割、會計認列、稅費、少數股東分配及里程碑達成，時間軸目前未知。
-
-5）投資機會與風險
-機會：交易完成可形成明確技術授權現金來源；產品2、3落實將驗證技術由認證走向量產／商業化。風險：股東會或對手方否決、先決條件未成、2,000萬美元遞延款或5,000萬美元或有款無法收取、跨境技術管制、設備／人員支援拖累本業，以及授權對手反向競爭。一次性收益不可等同可持續本業成長；未查即時股價，不判斷已反映或低估。
-
-6）待驗證與追蹤
-追蹤股東會表決、正式簽署與交割公告、首筆款項與會計科目、交易對手及產品範圍是否解除保密、三項里程碑日期、設備移交後ALMAE自有產能與良率是否受影響。此次為最近7天重疊窗口補漏；已核對既有光學推播分支，未見同公司／同產品／同里程碑事件。未取得未公開Telegram聊天歷史，去重以現有GitHub分支與收據為限。"""
-          payload=json.dumps({"chat_id":chat,"text":message,"link_preview_options":{"is_disabled":True}}).encode()
+          message=base64.b64decode("QUnlhYnpgJroqIrph43lpKfpgLLlsZXvvZzlhYnov4Xnp5HmioAgQUxNQUUg5pOs5Lul5pyA6auYM+WEhOe+juWFg+aOiOasikluUOWFieaZtueJh+aKgOihkwoKMe+8iemHjeWkp+iuiuWMluiIh+mAmuefpeeQhueUsQrlhYnov4Xnp5HmioDvvIgwMDIyODEuU1rvvInlooPlpJbmjqfogqHlrZDlhazlj7hBTE1BReaTrOWQkeacquWFt+WQjeWig+WkluWNiuWwjumrlO+8j+WwhOmgu++8j+WFiemAmuioiuWFrOWPuOaOiOasikluUOWFieaZtueJh+aZuuaFp+iyoeeUouOAgeWHuuenn+ioreWCmeS4puaPkOS+m+S6uuWToeaUr+aPtOOAguWIneWni+WwjeWDuTIuNeWEhOe+juWFg++8jOWPpuacieacgOmrmDUsMDAw6JCs576O5YWD6YeM56iL56KR5bCN5YO544CC6YeR6aGN5YW35piO56K65ZWG5qWt5oSP576p77yM5LiU6YeM56iL56KR55u05o6l6YCj57WQ5oqA6KGT6KqN6K2J44CB6YeP55Si55m86LKo6IiH6aaW5qyh5ZWG5qWt5Lqk5LuY77yM6Laz5Lul5b2x6Z+/QUxNQUXoiIflhYnov4Xnp5HmioDnmoTnjbLliKnntZDmp4vlj4pJblDlhYnmmbbniYfnq7bniK3niYjlnJbvvIzlm6DmraTpgZTpgJrnn6XploDmqrvjgILpgJnkuI3mmK/oqILllq7jgIHmk7TnlKLmiJblt7LlrozmiJDph4/nlKLvvIzkuqbmnKrorYnmmI7mlbTpq5RJblDvvI9FTUzkvpvmh4npj4jnn63nvLrjgIIKCjLvvInlt7Lnorroqo3kuovlr6YK4oCiIOS6i+S7tuaXpe+8mjIwMjYvMTEvMjfvvIzlhYnov4Xnp5HmioDokaPkuovmnIMxMeelqOWQjOaEj+OAgTDnpajlj43lsI3jgIEw56Wo5qOE5qyK6YCa6YGO5pOs57C95Y2U6K2w6K2w5qGI77yb5YWs5ZGK5pel77yaMjAyNi8xMS8yOOOAggrigKIg5Lqk5piT5bCa5pyq57C9572y55Sf5pWI77yM6aCI5YWI542y6IKh5p2x5pyD5Y+K6ZuZ5pa55YWn6YOo56iL5bqP5om55YeG77yM5Lim5ru/6Laz5YWo6YOo5Lqk5Ymy5YWI5rG65qKd5Lu244CCCuKAoiDnuL3poY3kuIrpmZAz5YSE576O5YWD77ya5Yid5aeL5bCN5YO5Mi415YSE576O5YWD77yM5YW25LitMiwwMDDokKznvo7lhYPmlrzkuqTlibLmu78xOOWAi+aciOS4lOespuWQiOe0hOWumuaineS7tuW+jOaUr+S7mO+8m+aIluacieWwjeWDueS4iumZkDUsMDAw6JCs576O5YWD77yM5YiG5Yil57mr5pa854m55a6a55Si5ZOBMemAmumBjuaKgOihk+iqjeitieOAgeeUouWTgTLph4/nlKLnmbzosqjjgIHnlKLlk4Ez6aaW5qyh5ZCR5a6i5oi25ZWG5qWt5Lqk5LuY44CC55Si5ZOB44CB5a6i5oi244CB5pW46YeP44CB5Zau5YO56IiH5pmC56iL5Z2H5pyq5oqr6Zyy44CCCuKAoiBBTE1BReaOiOasiuWFtuWWrueNqOaTgeacieeahDbpoIXlhYnmmbbniYflsIjliKnlj4rnm7jpl5zlsIjmnInmioDooZPvvJvoqLHlj6/kuI3lj6/mkqTpirfjgIHlhajnkIPmnInmlYjjgIHmtrXok4vms5Xlrprkv53orbfmnJ/lianppJjmnJ/plpPjgILmiYDmnInmrIrkuI3np7vovYnvvIxBTE1BReWPiumXnOS/guS8gealreS7jeWPr+iHquihjOS9v+eUqOiIh+WGjei9ieiuk+OAggrigKIgQUxNQUXlj6blh7rnp5/ms5XlnItNYXJjb3Vzc2lz5Z+65ZywM+WPsOWFieaZtueJh+ijveeoi+ioreWCme+8jOenn+acnzEw5bm077yM5Lim5o+Q5L6b5Lq65ZOh5pSv5o+044CCCuKAoiDlhazlj7jlg4XooajnpLrpoIbliKnlsaXooYzpoJDoqIjmnInliKnosqHli5noiIfmpa3nuL7vvJvmnIPoqIjliIbpoZ7jgIHoqo3liJfmnJ/plpPoiIfmkI3nm4rph5HpoY3poIjku6XlubTlr6nmnIPoqIjluKvntZDmnpzngrrmupbjgILlhYnov4Xnp5HmioAyMDI25bm05YmN5LiJ5a2j54ef5pS25Lq65rCR5bmjMTE2Ljgz5YSE5YWD44CB5q245q+N5reo5YipMTIuODTlhITlhYPvvIzkuI3og73miooz5YSE576O5YWD5LiK6ZmQ55u05o6l55W25L2c55W25pyf54ef5pS25oiW5reo5Yip44CCCuWumOaWueWNlOitsOWFrOWRiu+8iDExLzI477yJ77yaaHR0cHM6Ly9zdGF0aWMuY25pbmZvLmNvbS5jbi9maW5hbHBhZ2UvMjAyNi0xMS0yOC8xMjI1NjkyOTgyLlBERgrlrpjmlrnokaPkuovmnIPmsbrorbDvvIgxMS8yOO+8ie+8mmh0dHBzOi8vc3RhdGljLmNuaW5mby5jb20uY24vZmluYWxwYWdlLzIwMjYtMTEtMjgvMTIyNTY5Mjk4MC5QREYK5a6Y5pa55LiJ5a2j5aCx77yIMTAvMjbvvInvvJpodHRwczovL3N0YXRpYy5jbmluZm8uY29tLmNuL2ZpbmFscGFnZS8yMDI2LTEwLTI2LzEyMjU2MTk1MzAuUERGCgoz77yJ5L6b5oeJ6Y+I6IiH56u254it6Zec5L+CCuKAoiDlhYnov4Xnp5HmioDvvIgwMDIyODEuU1rvvInvvJrlhYnlhYPku7bvvI/lhYnmqKHntYTkvpvmh4nllYbvvIzpgI/pgY7mjqfogqHlrZDlhazlj7hBTE1BReebtOaOpeWPl+ebiu+8m+S9hkFMTUFF5bCR5pW46IKh5p2x5qyK55uK44CB56iF6LK76IiH6KqN5YiX5pa55byP5pyq5oqr6Zyy77yM5q+N5YWs5Y+45Y+v5q245bGs5Yip55uK5bCa5LiN6IO96YeP5YyW44CCCuKAoiBBTE1BRe+8muazleWci0luUOWFieaZtueJh+eglOeZvOiIh+ijvemAoOWVhu+8m+S/neeVmeaKgOihk+aJgOacieasiuiIh+S9v+eUqOasiu+8jOWQjOaZguaKiuWFqOeQg+ioseWPr+iIh+ioreWCme+8j+S6uuWToeiDveWKm+aPkOS+m+e1puS6pOaYk+WwjeaJi+OAggrigKIg5pyq5YW35ZCN5Lqk5piT5bCN5omL77ya55u05o6l5Y+W5b6X5oqA6KGT6IiH6YeP55Si5pSv5o+077yM5Y+v6IO95oiQ54K65ZCI5L2c5aSl5Ly044CB5a6i5oi25oiW5paw56u254it6ICF77yb5pyq5YWs6ZaL6Lqr5YiG77yM5LiN5b6X54yc5ris54K65Lu75L2V576O5pel5Y+w5bug5ZWG44CCCuKAoiBDb2hlcmVudO+8iENPSFLvvInjgIFMdW1lbnR1be+8iExJVEXvvInjgIHkuInoj7Hpm7vmqZ/vvIg2NTAzLlTvvInjgIHkvY/lj4vpm7vlt6XvvIg1ODAyLlTvvInnrYnlg4XlsaxJblDpm7flsITvvI9FTUzmr5TovIPntYTvvJvlhazlkYrmnKrorYnmmI7lhbbngrrkuqTmmJPlsI3miYvmiJblhbboqILllq7lj5flvbHpn7/jgIJKWOmHkeWxrO+8iDUwMTYuVO+8ieOAgUFYVO+8iEFYVEnvvInnrYnkuIrmuLhJblDmnZDmlpnllYbkuqbnhKHmnKzmoYjkvpvmh4nlkIjntITorYnmk5rjgIIKCjTvvInlkIjnkIbmjqjoq5YK6Iul5om55YeG44CB57C9572y5Y+K5Lqk5Ymy5a6M5oiQ77yMMi415YSE576O5YWD5Yid5aeL5bCN5YO55Y+v5L2/QUxNQUXkuIDmrKHmgKfmioDooZPorornj77kuKbmlLnlloTnoJTnmbzvvI/nlKLog73os4fph5HlvYjmgKfvvJvlvoznuow1LDAwMOiQrOe+juWFg+WJh+aKiumDqOWIhuWDueWAvOiIh+iqjeitieOAgemHj+eUouWPiuWVhualreS6pOS7mOe2geWumuOAgkFMTUFF5L+d55WZ5omA5pyJ5qyK77yM5Luj6KGo5LuN5Y+v5pyN5YuZ5pei5pyJ5qWt5YuZ77yb5L2G5YWo55CD44CB5LiN5Y+v5pKk6Yq35LiU6ZW35pyf6ZmQ6Kix5Y+v5Lmf5Y+v6IO95pO05pWj5oqA6KGT77yM5Z+56aSK5paw55qESW5Q5YWJ5pm254mH5L6b57Wm6IiH56u254it44CC5a+m6Zqb54ef5pS277yP5q+b5Yip5b2x6Z+/5Y+W5rG65pa85Lqk5Ymy44CB5pyD6KiI6KqN5YiX44CB56iF6LK744CB5bCR5pW46IKh5p2x5YiG6YWN5Y+K6YeM56iL56KR6YGU5oiQ77yM5pmC6ZaT6Lu455uu5YmN5pyq55+l44CCCgo177yJ5oqV6LOH5qmf5pyD6IiH6aKo6ZqqCuapn+acg++8muS6pOaYk+WujOaIkOWPr+W9ouaIkOaYjueiuuaKgOihk+aOiOasiuePvumHkeS+hua6kO+8m+eUouWTgTLjgIEz6JC95a+m5bCH6amX6K2J5oqA6KGT55Sx6KqN6K2J6LWw5ZCR6YeP55Si77yP5ZWG5qWt5YyW44CC6aKo6Zqq77ya6IKh5p2x5pyD5oiW5bCN5omL5pa55ZCm5rG644CB5YWI5rG65qKd5Lu25pyq5oiQ44CBMiwwMDDokKznvo7lhYPpgZ7lu7bmrL7miJY1LDAwMOiQrOe+juWFg+aIluacieasvueEoeazleaUtuWPluOAgei3qOWig+aKgOihk+euoeWItuOAgeioreWCme+8j+S6uuWToeaUr+aPtOaLlue0r+acrOalre+8jOS7peWPiuaOiOasiuWwjeaJi+WPjeWQkeertueIreOAguS4gOasoeaAp+aUtuebiuS4jeWPr+etieWQjOWPr+aMgee6jOacrOalreaIkOmVt++8m+acquafpeWNs+aZguiCoeWDue+8jOS4jeWIpOaWt+W3suWPjeaYoOaIluS9juS8sOOAggoKNu+8ieW+hempl+itieiIh+i/vei5pArov73ouaTogqHmnbHmnIPooajmsbrjgIHmraPlvI/nsL3nvbLoiIfkuqTlibLlhazlkYrjgIHpppbnrYbmrL7poIXoiIfmnIPoqIjnp5Hnm67jgIHkuqTmmJPlsI3miYvlj4rnlKLlk4Hnr4TlnI3mmK/lkKbop6PpmaTkv53lr4bjgIHkuInpoIXph4znqIvnopHml6XmnJ/jgIHoqK3lgpnnp7vkuqTlvoxBTE1BReiHquacieeUouiDveiIh+iJr+eOh+aYr+WQpuWPl+W9semfv+OAguatpOasoeeCuuacgOi/kTflpKnph43nlornqpflj6Poo5zmvI/vvJvlt7LmoLjlsI3ml6LmnInlhYnlrbjmjqjmkq3liIbmlK/vvIzmnKropovlkIzlhazlj7jvvI/lkIznlKLlk4HvvI/lkIzph4znqIvnopHkuovku7bjgILmnKrlj5blvpfmnKrlhazplotUZWxlZ3JhbeiBiuWkqeatt+WPsu+8jOWOu+mHjeS7peePvuaciUdpdEh1YuWIhuaUr+iIh+aUtuaTmueCuumZkOOAgg==").decode("utf-8")
+          payload=json.dumps({"chat_id":chat,"text":message,"link_preview_options":{"is_disabled":True}},ensure_ascii=False).encode("utf-8")
           req=urllib.request.Request("https://api.telegram.org/bot"+token+"/sendMessage",data=payload,headers={"Content-Type":"application/json"})
           try:
               with urllib.request.urlopen(req,timeout=30) as response:
@@ -70,5 +41,5 @@ jobs:
           PY
       - uses: actions/upload-artifact@v4
         with:
-          name: optics-telegram-receipt
+          name: optics-telegram-receipt-accelink-almae-inp-ip-license-v1
           path: telegram-receipt.json
