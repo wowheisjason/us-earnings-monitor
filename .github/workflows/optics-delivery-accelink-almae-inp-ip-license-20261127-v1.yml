@@ -1,0 +1,74 @@
+name: Optics delivery Accelink ALMAE InP IP license v1
+on:
+  push:
+    branches: [codex/optics-delivery-accelink-almae-inp-ip-license-20261127-v1]
+    paths: [.github/workflows/optics-delivery-accelink-almae-inp-ip-license-20261127-v1.yml]
+permissions:
+  contents: read
+concurrency:
+  group: optics-delivery-accelink-almae-inp-ip-license-20261127-v1
+  cancel-in-progress: false
+jobs:
+  deliver:
+    if: github.run_attempt == 1
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send verified optics report
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python - <<'PY'
+          import os,json,urllib.request
+          token=os.environ.get("TELEGRAM_BOT_TOKEN")
+          chat=os.environ.get("TELEGRAM_CHAT_ID")
+          if not token or not chat:
+              raise SystemExit("Telegram credentials unavailable")
+          message="""AI光通訊重大進展｜光迅科技 ALMAE 擬以最高3億美元授權InP光晶片技術
+
+1）重大變化與通知理由
+光迅科技（002281.SZ）境外控股子公司ALMAE擬向未具名境外半導體／射頻／光通訊公司授權InP光晶片智慧財產、出租設備並提供人員支援。初始對價2.5億美元，另有最高5,000萬美元里程碑對價。金額具明確商業意義，且里程碑直接連結技術認證、量產發貨與首次商業交付，足以影響ALMAE與光迅科技的獲利結構及InP光晶片競爭版圖，因此達通知門檻。這不是訂單、擴產或已完成量產，亦未證明整體InP／EML供應鏈短缺。
+
+2）已確認事實
+• 事件日：2026/11/27，光迅科技董事會11票同意、0票反對、0票棄權通過擬簽協議議案；公告日：2026/11/28。
+• 交易尚未簽署生效，須先獲股東會及雙方內部程序批准，並滿足全部交割先決條件。
+• 總額上限3億美元：初始對價2.5億美元，其中2,000萬美元於交割滿18個月且符合約定條件後支付；或有對價上限5,000萬美元，分別繫於特定產品1通過技術認證、產品2量產發貨、產品3首次向客戶商業交付。產品、客戶、數量、單價與時程均未披露。
+• ALMAE授權其單獨擁有的6項光晶片專利及相關專有技術；許可不可撤銷、全球有效、涵蓋法定保護期剩餘期間。所有權不移轉，ALMAE及關係企業仍可自行使用與再轉讓。
+• ALMAE另出租法國Marcoussis基地3台光晶片製程設備，租期10年，並提供人員支援。
+• 公司僅表示順利履行預計有利財務與業績；會計分類、認列期間與損益金額須以年審會計師結果為準。光迅科技2026年前三季營收人民幣116.83億元、歸母淨利12.84億元，不能把3億美元上限直接當作當期營收或淨利。
+官方協議公告（11/28）：https://static.cninfo.com.cn/finalpage/2026-11-28/1225692982.PDF
+官方董事會決議（11/28）：https://static.cninfo.com.cn/finalpage/2026-11-28/1225692980.PDF
+官方三季報（10/26）：https://static.cninfo.com.cn/finalpage/2026-10-26/1225619530.PDF
+
+3）供應鏈與競爭關係
+• 光迅科技（002281.SZ）：光元件／光模組供應商，透過控股子公司ALMAE直接受益；但ALMAE少數股東權益、稅費與認列方式未披露，母公司可歸屬利益尚不能量化。
+• ALMAE：法國InP光晶片研發與製造商；保留技術所有權與使用權，同時把全球許可與設備／人員能力提供給交易對手。
+• 未具名交易對手：直接取得技術與量產支援，可能成為合作夥伴、客戶或新競爭者；未公開身分，不得猜測為任何美日台廠商。
+• Coherent（COHR）、Lumentum（LITE）、三菱電機（6503.T）、住友電工（5802.T）等僅屬InP雷射／EML比較組；公告未證明其為交易對手或其訂單受影響。JX金屬（5016.T）、AXT（AXTI）等上游InP材料商亦無本案供應合約證據。
+
+4）合理推論
+若批准、簽署及交割完成，2.5億美元初始對價可使ALMAE一次性技術變現並改善研發／產能資金彈性；後續5,000萬美元則把部分價值與認證、量產及商業交付綁定。ALMAE保留所有權，代表仍可服務既有業務；但全球、不可撤銷且長期限許可也可能擴散技術，培養新的InP光晶片供給與競爭。實際營收／毛利影響取決於交割、會計認列、稅費、少數股東分配及里程碑達成，時間軸目前未知。
+
+5）投資機會與風險
+機會：交易完成可形成明確技術授權現金來源；產品2、3落實將驗證技術由認證走向量產／商業化。風險：股東會或對手方否決、先決條件未成、2,000萬美元遞延款或5,000萬美元或有款無法收取、跨境技術管制、設備／人員支援拖累本業，以及授權對手反向競爭。一次性收益不可等同可持續本業成長；未查即時股價，不判斷已反映或低估。
+
+6）待驗證與追蹤
+追蹤股東會表決、正式簽署與交割公告、首筆款項與會計科目、交易對手及產品範圍是否解除保密、三項里程碑日期、設備移交後ALMAE自有產能與良率是否受影響。此次為最近7天重疊窗口補漏；已核對既有光學推播分支，未見同公司／同產品／同里程碑事件。未取得未公開Telegram聊天歷史，去重以現有GitHub分支與收據為限。"""
+          payload=json.dumps({"chat_id":chat,"text":message,"link_preview_options":{"is_disabled":True}}).encode()
+          req=urllib.request.Request("https://api.telegram.org/bot"+token+"/sendMessage",data=payload,headers={"Content-Type":"application/json"})
+          try:
+              with urllib.request.urlopen(req,timeout=30) as response:
+                  result=json.load(response)
+          except Exception:
+              raise SystemExit("Telegram delivery failed or unknown; do not retry blindly")
+          mid=result.get("result",{}).get("message_id")
+          if result.get("ok") is not True or type(mid) is not int or mid<=0:
+              raise SystemExit("Telegram receipt invalid")
+          receipt={"accepted":True,"message_id":mid,"event":"accelink-almae-inp-ip-license-20261127","version":1}
+          with open("telegram-receipt.json","w") as f: json.dump(receipt,f)
+          print(json.dumps(receipt))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: optics-telegram-receipt
+          path: telegram-receipt.json
