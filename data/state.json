@@ -3120,7 +3120,7 @@
       "status": "needs_human_review",
       "report_version": 1,
       "last_analyzed_document_count": 1,
-      "updated_at": "2026-12-02T04:03:13-05:00",
+      "updated_at": "2026-12-02T06:50:10-05:00",
       "collection_status": {
         "source_manifest": {
           "document_count": 2,
@@ -3485,7 +3485,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-02T04:03:13-05:00",
+      "updated_at": "2026-12-02T06:50:10-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -3783,7 +3783,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-02T04:03:13-05:00",
+      "updated_at": "2026-12-02T06:50:10-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -4094,7 +4094,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-02T04:03:13-05:00",
+      "updated_at": "2026-12-02T06:50:10-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -4328,7 +4328,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-02T04:03:13-05:00",
+      "updated_at": "2026-12-02T06:50:10-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -4479,7 +4479,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-02T04:03:13-05:00",
+      "updated_at": "2026-12-02T06:50:10-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -4928,7 +4928,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-02T04:03:13-05:00",
+      "updated_at": "2026-12-02T06:50:10-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -5085,7 +5085,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-02T04:03:13-05:00",
+      "updated_at": "2026-12-02T06:50:10-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -5159,7 +5159,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-02T04:03:13-05:00",
+      "updated_at": "2026-12-02T06:50:10-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -5235,7 +5235,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-02T04:03:13-05:00",
+      "updated_at": "2026-12-02T06:50:10-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -5385,7 +5385,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-02T04:03:13-05:00",
+      "updated_at": "2026-12-02T06:50:10-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -5536,7 +5536,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-02T04:03:13-05:00",
+      "updated_at": "2026-12-02T06:50:10-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -5610,7 +5610,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-02T04:03:13-05:00",
+      "updated_at": "2026-12-02T06:50:10-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -5774,7 +5774,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-02T04:03:13-05:00",
+      "updated_at": "2026-12-02T06:50:10-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -6238,7 +6238,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-02T04:03:13-05:00",
+      "updated_at": "2026-12-02T06:50:10-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -6316,7 +6316,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-02T04:03:13-05:00",
+      "updated_at": "2026-12-02T06:50:10-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -6389,7 +6389,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-02T04:03:13-05:00",
+      "updated_at": "2026-12-02T06:50:10-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -6461,7 +6461,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-02T04:03:13-05:00",
+      "updated_at": "2026-12-02T06:50:10-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -6537,7 +6537,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-02T04:03:13-05:00",
+      "updated_at": "2026-12-02T06:50:10-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -6832,7 +6832,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-02T04:03:13-05:00",
+      "updated_at": "2026-12-02T06:50:10-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -6910,7 +6910,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-02T04:03:13-05:00",
+      "updated_at": "2026-12-02T06:50:10-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -7071,7 +7071,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-02T04:03:13-05:00",
+      "updated_at": "2026-12-02T06:50:10-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -7220,7 +7220,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-02T04:03:13-05:00",
+      "updated_at": "2026-12-02T06:50:10-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -7296,7 +7296,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-02T04:03:13-05:00",
+      "updated_at": "2026-12-02T06:50:10-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -7371,7 +7371,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-02T04:03:13-05:00",
+      "updated_at": "2026-12-02T06:50:10-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -7447,7 +7447,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-02T04:03:13-05:00",
+      "updated_at": "2026-12-02T06:50:10-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -7524,7 +7524,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-02T04:03:13-05:00",
+      "updated_at": "2026-12-02T06:50:10-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -7599,7 +7599,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-02T04:03:13-05:00",
+      "updated_at": "2026-12-02T06:50:10-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -7676,7 +7676,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-02T04:03:13-05:00",
+      "updated_at": "2026-12-02T06:50:10-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -7829,7 +7829,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-02T04:03:13-05:00",
+      "updated_at": "2026-12-02T06:50:10-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -8158,42 +8158,42 @@
         "official_ir:803d1f8ca98bd68aae6deb5b",
         "official_ir:ca003e903ed7976318ac58bc"
       ],
-      "status": "collecting",
+      "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-02T04:00:21-05:00",
+      "updated_at": "2026-12-02T06:50:10-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
           {
-            "provider": "none",
+            "provider": "gemini_search",
             "ok": false,
-            "seconds": 0.0,
-            "documents": 0,
-            "model": null
+            "seconds": 0.212,
+            "error": "GeminiSearchUnavailable: Gemini Search Grounding quota blocked: {\"code\": \"too_many_requests\", \"status\": null, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \", \"details\": null}",
+            "category": "search_quota_blocked"
           },
           {
             "provider": "public_transcript",
             "ok": false,
-            "seconds": 0.129,
+            "seconds": 0.04,
             "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.earningscall.ai/stock/transcript/MRVL-2027-Q3",
             "reason": "no_eligible_official_documents"
           },
           {
             "provider": "direct_ir",
             "ok": true,
-            "seconds": 4.707,
+            "seconds": 5.839,
             "documents": 12,
             "partial": false
           },
           {
             "provider": "public_transcript",
             "ok": false,
-            "seconds": 0.096,
+            "seconds": 0.029,
             "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.earningscall.ai/stock/transcript/MRVL-2027-Q3"
           }
         ],
-        "ir_retrieval_last_at": "2026-12-02T04:00:21-05:00",
+        "ir_retrieval_last_at": "2026-12-02T06:45:54-05:00",
         "gemini_ir_research_notes": [],
         "gemini_ir_grounding": {},
         "gemini_ir_rejected_unofficial_urls": [],
@@ -8215,11 +8215,11 @@
           "has_performance_review": false,
           "has_presentation": false
         },
-        "last_collection_check_at": "2026-12-02T04:00:21-05:00",
-        "official_ir_checked_at": "2026-12-02T04:00:21-05:00",
-        "official_ir_check_count": 3,
+        "last_collection_check_at": "2026-12-02T06:45:54-05:00",
+        "official_ir_checked_at": "2026-12-02T06:45:54-05:00",
+        "official_ir_check_count": 4,
         "transcript_status": "NOT_FOUND_AFTER_RETRY",
-        "next_ir_retry_at": "2026-12-02T06:00:21-05:00"
+        "next_ir_retry_at": "2026-12-02T08:45:54-05:00"
       },
       "delivery": {}
     }
@@ -8228,13 +8228,13 @@
   "provider_health": {
     "gemini_search": {
       "status": "search_quota_blocked",
-      "last_failure_at": "2026-12-01T23:26:47-05:00",
-      "blocked_until": "2026-12-02T05:26:47-05:00",
+      "last_failure_at": "2026-12-02T06:45:54-05:00",
+      "blocked_until": "2026-12-02T12:45:54-05:00",
       "error": "GeminiSearchUnavailable: Gemini Search Grounding quota blocked: {\"code\": \"too_many_requests\", \"status\": null, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \", \"details\": null}"
     },
     "direct_ir": {
       "status": "healthy",
-      "last_success_at": "2026-12-02T04:00:21-05:00",
+      "last_success_at": "2026-12-02T06:45:54-05:00",
       "blocked_until": null
     },
     "public_transcript": {
@@ -91863,34 +91863,34 @@
               "ir_retrieval_provider": "direct_ir",
               "ir_retrieval_attempts": [
                 {
-                  "provider": "none",
+                  "provider": "gemini_search",
                   "ok": false,
-                  "seconds": 0.0,
-                  "documents": 0,
-                  "model": null
+                  "seconds": 0.212,
+                  "error": "GeminiSearchUnavailable: Gemini Search Grounding quota blocked: {\"code\": \"too_many_requests\", \"status\": null, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \", \"details\": null}",
+                  "category": "search_quota_blocked"
                 },
                 {
                   "provider": "public_transcript",
                   "ok": false,
-                  "seconds": 0.129,
+                  "seconds": 0.04,
                   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.earningscall.ai/stock/transcript/MRVL-2027-Q3",
                   "reason": "no_eligible_official_documents"
                 },
                 {
                   "provider": "direct_ir",
                   "ok": true,
-                  "seconds": 4.707,
+                  "seconds": 5.839,
                   "documents": 12,
                   "partial": false
                 },
                 {
                   "provider": "public_transcript",
                   "ok": false,
-                  "seconds": 0.096,
+                  "seconds": 0.029,
                   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.earningscall.ai/stock/transcript/MRVL-2027-Q3"
                 }
               ],
-              "ir_retrieval_last_at": "2026-12-02T04:00:21-05:00",
+              "ir_retrieval_last_at": "2026-12-02T06:45:54-05:00",
               "gemini_ir_research_notes": [],
               "gemini_ir_grounding": {},
               "gemini_ir_rejected_unofficial_urls": [],
@@ -91912,13 +91912,14 @@
                 "has_performance_review": false,
                 "has_presentation": false
               },
-              "last_collection_check_at": "2026-12-02T04:00:21-05:00",
-              "official_ir_checked_at": "2026-12-02T04:00:21-05:00",
-              "official_ir_check_count": 3,
+              "last_collection_check_at": "2026-12-02T06:45:54-05:00",
+              "official_ir_checked_at": "2026-12-02T06:45:54-05:00",
+              "official_ir_check_count": 4,
               "transcript_status": "NOT_FOUND_AFTER_RETRY",
-              "next_ir_retry_at": "2026-12-02T06:00:21-05:00"
+              "next_ir_retry_at": "2026-12-02T08:45:54-05:00"
             },
-            "deterministic_validation_issues": []
+            "deterministic_validation_issues": [],
+            "deterministic_report_issues": []
           }
         },
         "analysis": {
@@ -91990,6 +91991,160 @@
             ],
             "confidence": 85,
             "telegram_draft": "MRVL FY2027 Q3\n\n💡 投資結論與邏輯:\n• Data Center 業務成長加速，驅動獲利能力與長期盈餘基底顯著上修。\n• 管理層全面調升未來營收展望，顯示資料中心客製化與光通訊需求具備高度可見度。\n\n📊 關鍵數據與財測:\n• 營收與營運結構：本季營收達 $3,155.2M (YoY +52%, QoQ +15%)；其中 Data Center 營收 $2,650.4M (YoY +75%, QoQ +22%) 占總營收 84%，反映資料中心為主要成長引擎；Communications and other 營收為 $504.8M (YoY -9%, QoQ -11%)，顯示非 Data Center 領域尚待復甦。\n• 獲利與現金流：本季 GAAP 毛利率 52.8%，Non-GAAP 毛利率 58.4%；營運現金流達 $775.5M，資本支出為 $181.5M，季末現金及現金等價物升至 $3.9B，展現良好現金生成能力。\n• 下季與長期指引：下季營收指引中點為 $3,900M +/- 5% (隐含 QoQ +24%, YoY >75%)，Non-GAAP 毛利率指引 59.0%–60.0%，Non-GAAP EPS 指引 $1.47 +/- $0.09。全年部分，管理層將全會計年度 Data Center 營收成長預期由 ~60% 上調至 ~65%；下會計年度總營收目標上調至 ~$22B (YoY ~80%，較前次展望增加約 $2B)，其中 Data Center 營收成長目標由 ~80% 上調至 ~100%。\n• 外部市場共識未納入，本報告不判定 Beat/Miss。\n\n🧭 營運動能與法說攻防:\n• Data Center 產品線在雲端客戶拉貨帶動下展現強勁動能，推升營運槓桿與獲利表現；管理層上修未來展望反映客戶中長期需求能見度提高。\n• 本季未提供 Q&A Transcript，法說攻防細節與管理層特定答詢品質暫無法判定。\n\n⚠️ 風險、反證與待驗證:\n• 客戶集中度偏高為主要潛在風險，歷史資料顯示前十大客戶佔總營收 82%，需觀察 HyperscalerCapex 是否出現波動。\n• 非 Data Center 業務營收持續衰退，若未見止跌可能拖累整體獲利結構。\n• 後續待驗證指標為下季 Non-GAAP 毛利率能否順利回升至 59.0%-60.0% 指引區間，以及下會計年度 Data Center YoY 100% 成長目標的執行狀況。"
+          }
+        },
+        "audit": {
+          "payload": {
+            "overall_score": 80,
+            "unsupported_claims": [],
+            "numerical_errors": [],
+            "missing_material_points": [],
+            "causal_reasoning_errors": [],
+            "qa_interpretation_errors": [],
+            "accounting_guidance_errors": [],
+            "critical_issues": [
+              "deterministic_v5_gate:unverified_source_quotes",
+              "deterministic_v4_gate:interpretation",
+              "deterministic_v4_gate:numeric_provenance"
+            ],
+            "pass": false,
+            "corrected_telegram_draft": "MRVL FY2027 Q3\n\n💡 投資結論與邏輯:\n• Data Center 業務成長加速，驅動整體營收與獲利彈性顯著提升。\n• 管理層全面調升未來營收展望，顯示資料中心客製化與光通訊需求能見度延伸至下一個會計年度。\n\n📊 關鍵數據與財測:\n• 營收與需求動能：本季總營收達 $3,155.2M (YoY +52%, QoQ +15%)；其中 Data Center 營收達 $2,650.4M (YoY +75%, QoQ +22%)，占總營收 84%，反映資料中心為主要成長引擎；Communications and other 營收為 $504.8M (YoY -9%, QoQ -11%)，顯示非 Data Center 領域仍處於調整期。\n• 獲利與現金流：本季 GAAP 毛利率 52.8%，Non-GAAP 毛利率 58.4%；GAAP 營業利益 $643.9M，Non-GAAP 營業利益 $1,183.3M。營運現金流達 $775.5M，資本支出為 $181.5M，季末現金及現金等價物增加至 $3.9B，顯示營運現金生成能力良好。\n• 指引與展望上修：下季營收指引中點為 $3,900M +/- 5% (隱含 QoQ +24%, YoY >75%)，Non-GAAP 毛利率指引 59.0%–60.0%，Non-GAAP EPS 指引 $1.47 +/- $0.09 (GAAP EPS $0.89 +/- $0.09)。管理層將全年 Data Center 營收成長預期由 ~60% 上調至 ~65%；下會計年度總營收目標上調至 ~$22B (YoY ~80%，較前次展望增加約 $2B)，其中 Data Center 營收成長目標由 ~80% 上調至 ~100%。\n• 外部市場共識未納入，本報告不判定 Beat/Miss。\n\n🧭 營運動能與法說攻防:\n• Data Center 產品線受雲端客戶拉貨帶動，展現強勁營運槓桿；管理層上修展望反映客戶中長期需求能見度提高。\n• 本季未提供 Q&A Transcript，法說攻防細節與管理層特定答詢品質暫無法判定。\n\n⚠️ 風險、反證與待驗證:\n• 客戶集中度偏高為主要潛在風險，歷史數據顯示 Fiscal 2026 前十大客戶占總營收 82%，若 Hyperscaler Capex 出現波動將影響成長目標。\n• 非 Data Center 業務營收持續下滑，若未見止跌可能削弱整體營運彈性。\n• 後續驗證指標為下季 Non-GAAP 毛利率能否順利回升至 59.0%-60.0% 指引區間，以及下會計年度 Data Center YoY 100% 成長目標的執行進度。",
+            "structure_errors": [],
+            "bullet_format_errors": [],
+            "redundancy_errors": [],
+            "period_label_errors": [],
+            "interpretation_errors": [
+              "kpi_without_readthrough:指引與展望上修：下季營收指引中點為 $3,900M +/- 5% (隱含 QoQ +24%, YoY >75%)，Non-GAAP 毛利率指引 59.0%–60.0%，Non-GA"
+            ],
+            "customer_readthrough_errors": [],
+            "density_errors": [],
+            "numeric_provenance_errors": [
+              "unbacked_derived_rate:-11%",
+              "unbacked_derived_rate:-60%",
+              "unbacked_derived_rate:84%"
+            ],
+            "strong_claim_errors": []
+          }
+        },
+        "revision_analysis": {
+          "payload": {
+            "investment_thesis": [
+              {
+                "signal": "Data Center 業務成長加速，帶動整體營收與獲利彈性顯著提升",
+                "why_it_matters": " Data Center 佔營收比重大幅上升，帶動經營槓桿效應，成為盈餘能力提升的核心驅動源",
+                "fact_basis": [
+                  "Q3 FY27 Net revenue $3,155.2M，YoY 52%，QoQ 15%",
+                  "Q3 FY27 Data center revenue $2,650.4M，YoY 75%，QoQ 22%"
+                ],
+                "inference": "資料中心需求增加帶動混合毛利與營運槓桿，推升整體營運表現",
+                "confidence": "high"
+              },
+              {
+                "signal": "管理層調升長期營收展望預期",
+                "why_it_matters": "長期展望上調顯示資料中心相關需求的可見度延伸至下一個會計年度",
+                "fact_basis": [
+                  "FY27 Data Center 營收預期 YoY 成長 ~65%（前次預期 ~60%）",
+                  "FY28 全年營收預期 YoY 成長 ~80% 至 ~$22B（較前次展望增加約 $2B）",
+                  "FY28 Data Center 營收預期 YoY 成長 ~100%（前次預期 ~80%）"
+                ],
+                "inference": "客戶需求預期增加帶動專案規劃，推升中長期盈餘基底預期",
+                "confidence": "high"
+              }
+            ],
+            "earnings_power_bridge": {
+              "revenue_demand": [
+                "Q3 FY27 總營收達 $3,155.2M (YoY +52%, QoQ +15%)，其中 Data Center 營收達 $2,650.4M (YoY +75%, QoQ +22%)，占總營收比重達 84%",
+                "Communications and other 營收為 $504.8M，顯示非 Data Center 領域表現相對平緩"
+              ],
+              "margin_unit_economics": [
+                "Q3 FY27 GAAP 毛利率 52.8%，Non-GAAP 毛利率 58.4%",
+                "Q3 FY27 GAAP 營業利益 $643.9M，Non-GAAP 營業利益 $1,183.3M",
+                "Q4 FY27 指引預期 Non-GAAP 毛利率介於 59.0% 至 60.0% 之間，顯示毛利率預期維持在良好水平"
+              ],
+              "cash_capital_intensity": [
+                "Q3 FY27 營運現金流達 $775.5M",
+                "Q3 FY27 資本支出（Property and equipment 購買）為 $181.5M",
+                "截至 2026 年 10 月 31 日，現金與現金等價物達 $3.9B（較 2026 年 1 月 31 日增加 $1.3B），前 9 個月透過庫藏股與股利回饋股東 $761.6M"
+              ]
+            },
+            "guidance_assessment": [
+              "Q4 FY27 營收指引為 $3,900M +/- 5%",
+              "Q4 FY27 Non-GAAP 稀釋每股盈餘指引為 $1.47 +/- $0.09；GAAP 稀釋每股盈餘指引為 $0.89 +/- $0.09",
+              "Q4 FY27 Non-GAAP 毛利率指引介於 59.0% - 60.0%；GAAP 毛利率指引介於 55.3% - 56.3%",
+              "FY27 Data Center 營收成長目標由 ~60% YoY 上調至 ~65% YoY",
+              "FY28 總營收目標由前次展望上調約 $2B 至 ~$22B (YoY ~80%)，其中 Data Center 營收成長目標由 ~80% YoY 上調至 ~100% YoY",
+              "外部市場共識未納入，本報告不判定 Beat/Miss。"
+            ],
+            "demand_quality": [
+              "Data Center 營收單季達到 $2,650.4M，顯示資料中心客群需求規模顯著",
+              "歷史數據顯示 Fiscal 2026 前十名最大客戶占總營收 82%，顯示營收集中度偏高；本季財報未更新個別客戶擴張與 NRR 數據，無法獨立判定最新客戶集中度變化"
+            ],
+            "qa_readthrough": [],
+            "competitive_value_chain": [
+              "Data Center 業務動能強勁，但現有結構化數據未提供定價權、市占率變化或產品轉換成本之直接證據，不能單憑營收高成長判定護城河擴大"
+            ],
+            "risks_and_disconfirming_evidence": [
+              "客戶集中度風險：歷史資料顯示前十大客戶占總營收 82%，若主要 Hyperscaler 調整 Capex，將顯著影響 FY28 成長目標",
+              "非 Data Center 業務平緩：Communications and other 營收表現相對弱勢，若持續下行可能影響整體營運彈性",
+              "驗證指標：需觀察 Q4 FY27 Data Center 實際毛利率是否達 59.0%-60.0% 指引區間，以及 FY28 專案進度是否符合預期"
+            ],
+            "watch_items": [
+              "Q4 FY27 Data Center 實際營收與 Non-GAAP 毛利率達成狀況",
+              "Communications and other 業務營收後續變化",
+              "FY28 供應鏈產能與客戶專案量產進度"
+            ],
+            "confidence": 85,
+            "telegram_draft": "MRVL FY2027 Q3\n\n💡 投資結論與邏輯:\n• Data Center 業務成長加速，驅動整體營收與獲利彈性顯著提升。\n• 管理層調升未來營收展望預期，顯示資料中心需求能見度延伸至下一個會計年度。\n\n📊 關鍵數據與財測:\n• 營收與需求動能：本季總營收 $3,155.2M，顯示業務規模持續擴大；其中 Data Center 營收 $2,650.4M，占總營收 84%，反映資料中心為主要成長來源；Communications and other 營收 $504.8M，反映非 Data Center 領域表現相對平緩，仍不能證實全面性復甦。\n• 獲利與現金流：本季 GAAP 毛利率 52.8%，Non-GAAP 毛利率 58.4%；GAAP 營業利益 $643.9M，Non-GAAP 營業利益 $1,183.3M。營運現金流 $775.5M，不動產與設備購置支出 $181.5M，顯示現金生成能力維持運作，但仍不能單憑此證實長期資本效率改善。\n• 指引與展望預期：下季營收指引中點 $3,900M +/- 5%，Non-GAAP 毛利率指引 59.0%–60.0%，Non-GAAP EPS 指引 $1.47 +/- $0.09 (GAAP EPS $0.89 +/- $0.09)。全年部分，管理層將 Data Center 營收成長預期由 ~60% 上調至 ~65%；下會計年度總營收目標上調至 ~$22B，其中 Data Center 營收成長目標由 ~80% 上調至 ~100%，反映管理層樂觀預期，但指引屬於預估，仍不能當作已實現業績。\n• 外部市場共識未納入，本報告不判定 Beat/Miss。\n\n🧭 營運動能與法說攻防:\n• Data Center 產品線受雲端客戶拉貨帶動，展現營運槓桿；管理層上修展望反映客戶中長期需求預期提高。\n• 本季未提供 Q&A Transcript，法說攻防細節與管理層特定答詢品質暫無法判定。\n\n⚠️ 風險、反證與待驗證:\n• 客戶集中度偏高為主要潛在風險，歷史數據顯示前十大客戶占總營收 82%，若 Hyperscaler Capex 出現波動將影響成長目標。\n• 非 Data Center 業務營收相對疲弱，若未見改善可能削弱整體營運彈性。\n• 後續驗證指標為下季 Non-GAAP 毛利率能否達到 59.0%-60.0% 指引區間，以及下會計年度 Data Center 成長目標的執行進度。"
+          }
+        },
+        "revision_audit": {
+          "payload": {
+            "overall_score": 78,
+            "unsupported_claims": [
+              "facts.cards[86] 和 facts.cards[87] 包含無效 quote 指紋 (quote_not_found_in_official_ir:1a319c704db498a1df7b6a39)。"
+            ],
+            "numerical_errors": [],
+            "missing_material_points": [
+              "分析師產出遺漏了 Research Packet 中 materiality 5 的關鍵前瞻指引資訊：FY28 全年 Data Center 營收預期 YoY 成長 ~100%（前次預期 ~80%）未在分析師報告的 telegram_draft 關鍵數據指引段落中完整呈現其計算基底與邏輯。"
+            ],
+            "causal_reasoning_errors": [],
+            "qa_interpretation_errors": [],
+            "accounting_guidance_errors": [],
+            "critical_issues": [
+              "Quote Validation Failed: 含有 2 個無法從官方 IR 驗證的 Quote 指紋 (cards 86, 87)。",
+              "deterministic_v5_gate:unsupported_claims",
+              "deterministic_v5_gate:missing_material_points",
+              "deterministic_v5_gate:unverified_source_quotes",
+              "deterministic_v4_gate:structure",
+              "deterministic_v4_gate:bullet_format",
+              "deterministic_v4_gate:period_label",
+              "deterministic_v4_gate:density",
+              "deterministic_v4_gate:numeric_provenance"
+            ],
+            "pass": false,
+            "corrected_telegram_draft": "MRVL FY2027 Q3\n\n💡 投資結論與邏輯:\n• Data Center 業務成長加速，帶動整體營收與獲利槓桿效應顯著提升。\n• 管理層上修中長期營收展望，顯示資料中心需求能見度已延伸至下一個會計年度。\n\n📊 關鍵數據與財測:\n• 成長與需求動能：本季營收 $3,155.2M (YoY +52%, QoQ +15%) 顯示規模擴大；其中 Data Center 營收 $2,650.4M (YoY +75%, QoQ +22%) 占總營收 84%，反映資料中心為核心驅動源；Communications and other 營收 $504.8M (YoY -9%, QoQ -11%)，反映非 Data Center 領域表現疲弱，仍不能證實全面性復甦。\n• 獲利與單元經濟：本季 GAAP 毛利率 52.8%，Non-GAAP 毛利率 58.4%；GAAP 營業利益 $643.9M，Non-GAAP 營業利益 $1,183.3M，反映產品組合優化帶動營運槓桿。\n• 現金流與資本強度：本季營運現金流 $775.5M，不動產與設備購置支出 $181.5M，顯示現金生成能力維持高檔，但仍不能單憑此證實長期資本效率改善。\n• 指引與展望變更：下季營收指引中點 $3,900M +/- 5%，Non-GAAP 毛利率指引 59.0%–60.0%，Non-GAAP EPS 指引 $1.47 +/- $0.09 (GAAP EPS $0.89 +/- $0.09)。全年 Data Center 營收成長目標由 ~60% YoY 上調至 ~65% YoY；下會計年度 (FY28) 總營收目標上調至 ~$22B (YoY ~80%)，其中 Data Center 營收成長目標由 ~80% 上調至 ~100%，反映管理層樂觀預期，但指引屬於預估，仍不能當作已實現業績。\n• 外部市場共識未納入，本報告不判定 Beat/Miss。\n\n🧭 營운동能與法說攻防:\n• Data Center 產品線受雲端客戶需求拉動，展現營運槓桿；管理層上修展望反映客戶中長期需求預期提高。\n• 本季未提供 Q&A Transcript，法說攻防細節與管理層特定答詢品質暫無法判定。\n\n⚠️ 風險、反證與待驗證:\n• 客戶集中度偏高為主要潛在風險，歷史數據顯示前十大客戶占總營收 82%，若 Hyperscaler Capex 出現波動將影響 FY28 成長目標。\n• 非 Data Center 業務營收持續下行，若未見改善可能削弱整體營運彈性。\n• 後續驗證指標為下季 Non-GAAP 毛利率能否達到 59.0%-60.0% 指引區間，以及 FY28 Data Center 成長目標的執行進度。",
+            "structure_errors": [
+              "missing_v4_sections:🧭 營運動能與法說攻防"
+            ],
+            "bullet_format_errors": [
+              "non_bullet_content:🧭 營운동能與法說攻防:"
+            ],
+            "redundancy_errors": [],
+            "period_label_errors": [
+              "fiscal_period_label_repeated:FY2028:3"
+            ],
+            "interpretation_errors": [],
+            "customer_readthrough_errors": [],
+            "density_errors": [
+              "hard_data_section_too_dense:8",
+              "hard_data_too_many_clusters:7"
+            ],
+            "numeric_provenance_errors": [
+              "unbacked_derived_rate:-11%",
+              "unbacked_derived_rate:-60%",
+              "unbacked_derived_rate:84%"
+            ],
+            "strong_claim_errors": []
           }
         }
       },
