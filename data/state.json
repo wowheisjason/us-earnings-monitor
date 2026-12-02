@@ -2879,6 +2879,230 @@
         "format": "unknown",
         "index_url": "https://investors.delltechnologies.com/news-events/press-releases/detail/1661/dell-technologies-to-hold-conference-call-nov-24-to-discuss-third-quarter-fiscal-2027-financial-results"
       }
+    },
+    "sec_edgar:0001835632-26-000034:mrvl-20261031.htm": {
+      "source": "sec_edgar",
+      "source_id": "0001835632-26-000034:mrvl-20261031.htm",
+      "ticker": "MRVL",
+      "title": "Marvell Technology Form 10-Q — FORM 10-Q",
+      "published_at": "2026-12-01T21:15:04.000Z",
+      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/mrvl-20261031.htm",
+      "document_url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/mrvl-20261031.htm",
+      "fiscal_year": 2027,
+      "quarter": "Q3",
+      "period_end": "2026-10-31",
+      "document_kind": "other",
+      "metadata": {
+        "service": "sec_edgar",
+        "cik": "0001835632",
+        "accession": "0001835632-26-000034",
+        "form": "10-Q",
+        "document_type": "10-Q",
+        "filing_date": "2026-12-01",
+        "period_from_exhibit_filename": null
+      }
+    },
+    "sec_edgar:0001104659-26-133339:tm2630963d1_ex99-1.htm": {
+      "source": "sec_edgar",
+      "source_id": "0001104659-26-133339:tm2630963d1_ex99-1.htm",
+      "ticker": "MRVL",
+      "title": "Marvell Technology Form 8-K — Earnings Release / Exhibit EX-99.1 — EXHIBIT 99.1",
+      "published_at": "2026-12-01T21:06:11.000Z",
+      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133339/tm2630963d1_ex99-1.htm",
+      "document_url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133339/tm2630963d1_ex99-1.htm",
+      "fiscal_year": 2027,
+      "quarter": "Q3",
+      "period_end": "2026-10-31",
+      "document_kind": "financial_results",
+      "metadata": {
+        "service": "sec_edgar",
+        "cik": "0001835632",
+        "accession": "0001104659-26-133339",
+        "form": "8-K",
+        "document_type": "EX-99.1",
+        "filing_date": "2026-12-01",
+        "period_from_exhibit_filename": null
+      }
+    },
+    "official_ir:0f376f6dfd7f41fbccd24a55": {
+      "source": "official_ir",
+      "source_id": "0f376f6dfd7f41fbccd24a55",
+      "ticker": "MRVL",
+      "title": "Earnings Release HTML",
+      "published_at": "2026-12-01T00:00:00-04:00",
+      "url": "https://investor.marvell.com/news-events/press-releases/detail/1045/marvell-technology-inc-reports-third-quarter-of-fiscal-year-2027-financial-results-and-provides-update-on-lumentum-transaction",
+      "document_url": "https://investor.marvell.com/news-events/press-releases/detail/1045/marvell-technology-inc-reports-third-quarter-of-fiscal-year-2027-financial-results-and-provides-update-on-lumentum-transaction",
+      "fiscal_year": 2027,
+      "quarter": "Q3",
+      "period_end": "2026-10-31",
+      "document_kind": "financial_results",
+      "metadata": {
+        "service": "official_ir",
+        "format": "unknown",
+        "index_url": "https://investor.marvell.com/"
+      }
+    },
+    "official_ir:ac279e6dd28109dd5de3ee85": {
+      "source": "official_ir",
+      "source_id": "ac279e6dd28109dd5de3ee85",
+      "ticker": "MRVL",
+      "title": "PDF Q3 2027 Quarterly Results Earnings Release HTML PDF",
+      "published_at": "2026-12-01T00:00:00-04:00",
+      "url": "https://investor.marvell.com/_assets/_66a7e50d71ac3b2b30ddb5dd8cbb4a38/marvell/news/2026-12-01_Marvell_Technology_Inc_Reports_Third_Quarter_of_1045.pdf",
+      "document_url": "https://investor.marvell.com/_assets/_66a7e50d71ac3b2b30ddb5dd8cbb4a38/marvell/news/2026-12-01_Marvell_Technology_Inc_Reports_Third_Quarter_of_1045.pdf",
+      "fiscal_year": 2027,
+      "quarter": "Q3",
+      "period_end": "2026-10-31",
+      "document_kind": "financial_results",
+      "metadata": {
+        "service": "official_ir",
+        "format": "pdf",
+        "index_url": "https://investor.marvell.com/"
+      }
+    },
+    "official_ir:d196c6758e727f7fab749230": {
+      "source": "official_ir",
+      "source_id": "d196c6758e727f7fab749230",
+      "ticker": "MRVL",
+      "title": "Financial and Business Results PDF Q3 2027 Quarterly Results",
+      "published_at": "2026-12-01T00:00:00-04:00",
+      "url": "https://investor.marvell.com/_assets/_66a7e50d71ac3b2b30ddb5dd8cbb4a38/marvell/db/3734/35446/presentation/2026_12_01_Marvell_Q3_FY27_financial_business_results_FINAL.pdf",
+      "document_url": "https://investor.marvell.com/_assets/_66a7e50d71ac3b2b30ddb5dd8cbb4a38/marvell/db/3734/35446/presentation/2026_12_01_Marvell_Q3_FY27_financial_business_results_FINAL.pdf",
+      "fiscal_year": 2027,
+      "quarter": "Q3",
+      "period_end": "2026-10-31",
+      "document_kind": "other",
+      "metadata": {
+        "service": "official_ir",
+        "format": "pdf",
+        "index_url": "https://investor.marvell.com/"
+      }
+    },
+    "official_ir:faae598e82385aa6a0151069": {
+      "source": "official_ir",
+      "source_id": "faae598e82385aa6a0151069",
+      "ticker": "MRVL",
+      "title": "Additional Earnings Information PDF",
+      "published_at": "2026-12-01T00:00:00-04:00",
+      "url": "https://investor.marvell.com/_assets/_66a7e50d71ac3b2b30ddb5dd8cbb4a38/marvell/db/3734/35446/additional_earnings_information/MRVL_Q3%2727_Additional_Information_FINAL.pdf",
+      "document_url": "https://investor.marvell.com/_assets/_66a7e50d71ac3b2b30ddb5dd8cbb4a38/marvell/db/3734/35446/additional_earnings_information/MRVL_Q3%2727_Additional_Information_FINAL.pdf",
+      "fiscal_year": 2027,
+      "quarter": "Q3",
+      "period_end": "2026-10-31",
+      "document_kind": "financial_results",
+      "metadata": {
+        "service": "official_ir",
+        "format": "pdf",
+        "index_url": "https://investor.marvell.com/"
+      }
+    },
+    "official_ir:1a319c704db498a1df7b6a39": {
+      "source": "official_ir",
+      "source_id": "1a319c704db498a1df7b6a39",
+      "ticker": "MRVL",
+      "title": "10-Q HTML Q3 2027 Quarterly Results 10-Q HTML PDF XBRL Zip",
+      "published_at": "2026-12-01T00:00:00-04:00",
+      "url": "https://investor.marvell.com/sec-filings/all-sec-filings/content/0001835632-26-000034/mrvl-20261031.htm",
+      "document_url": "https://investor.marvell.com/sec-filings/all-sec-filings/content/0001835632-26-000034/mrvl-20261031.htm",
+      "fiscal_year": 2027,
+      "quarter": "Q3",
+      "period_end": "2026-10-31",
+      "document_kind": "other",
+      "metadata": {
+        "service": "official_ir",
+        "format": "htm",
+        "index_url": "https://investor.marvell.com/"
+      }
+    },
+    "official_ir:8da413dcf49b443af6f7186e": {
+      "source": "official_ir",
+      "source_id": "8da413dcf49b443af6f7186e",
+      "ticker": "MRVL",
+      "title": "PDF Q3 2027 Quarterly Results 10-Q HTML PDF XBRL Zip",
+      "published_at": "2026-12-01T00:00:00-04:00",
+      "url": "https://investor.marvell.com/sec-filings/all-sec-filings/content/0001835632-26-000034/0001835632-26-000034.pdf",
+      "document_url": "https://investor.marvell.com/sec-filings/all-sec-filings/content/0001835632-26-000034/0001835632-26-000034.pdf",
+      "fiscal_year": 2027,
+      "quarter": "Q3",
+      "period_end": "2026-10-31",
+      "document_kind": "other",
+      "metadata": {
+        "service": "official_ir",
+        "format": "pdf",
+        "index_url": "https://investor.marvell.com/"
+      }
+    },
+    "official_ir:84d122ffe7c86afa958902d9": {
+      "source": "official_ir",
+      "source_id": "84d122ffe7c86afa958902d9",
+      "ticker": "MRVL",
+      "title": "PDF Q3 2027 Earnings Release HTML PDF",
+      "published_at": "2026-12-01T00:00:00-04:00",
+      "url": "https://investor.marvell.com/_assets/_f8f97fd21c26b38792bb59ba5eabada4/marvell/news/2026-12-01_Marvell_Technology_Inc_Reports_Third_Quarter_of_1045.pdf",
+      "document_url": "https://investor.marvell.com/_assets/_f8f97fd21c26b38792bb59ba5eabada4/marvell/news/2026-12-01_Marvell_Technology_Inc_Reports_Third_Quarter_of_1045.pdf",
+      "fiscal_year": 2027,
+      "quarter": "Q3",
+      "period_end": "2026-10-31",
+      "document_kind": "financial_results",
+      "metadata": {
+        "service": "official_ir",
+        "format": "pdf",
+        "index_url": "https://investor.marvell.com/"
+      }
+    },
+    "official_ir:965ab2dea5e6406b61d6a82c": {
+      "source": "official_ir",
+      "source_id": "965ab2dea5e6406b61d6a82c",
+      "ticker": "MRVL",
+      "title": "Additional Earnings Information PDF",
+      "published_at": "2026-12-01T00:00:00-04:00",
+      "url": "https://investor.marvell.com/_assets/_f8f97fd21c26b38792bb59ba5eabada4/marvell/db/3734/35446/additional_earnings_information/MRVL_Q3%2727_Additional_Information_FINAL.pdf",
+      "document_url": "https://investor.marvell.com/_assets/_f8f97fd21c26b38792bb59ba5eabada4/marvell/db/3734/35446/additional_earnings_information/MRVL_Q3%2727_Additional_Information_FINAL.pdf",
+      "fiscal_year": 2027,
+      "quarter": "Q3",
+      "period_end": "2026-10-31",
+      "document_kind": "financial_results",
+      "metadata": {
+        "service": "official_ir",
+        "format": "pdf",
+        "index_url": "https://investor.marvell.com/"
+      }
+    },
+    "official_ir:803d1f8ca98bd68aae6deb5b": {
+      "source": "official_ir",
+      "source_id": "803d1f8ca98bd68aae6deb5b",
+      "ticker": "MRVL",
+      "title": "Financial Information Tools & Resources Financial Information Financial Results Income Statement Balance Sheet Cash Flow Tax Information",
+      "published_at": "2026-12-01T00:00:00-04:00",
+      "url": "https://investor.marvell.com/financial-information",
+      "document_url": "https://investor.marvell.com/financial-information",
+      "fiscal_year": 2027,
+      "quarter": "Q3",
+      "period_end": "2026-10-31",
+      "document_kind": "financial_results",
+      "metadata": {
+        "service": "official_ir",
+        "format": "unknown",
+        "index_url": "https://investor.marvell.com/news-events/press-releases/detail/1045/marvell-technology-inc-reports-third-quarter-of-fiscal-year-2027-financial-results-and-provides-update-on-lumentum-transaction"
+      }
+    },
+    "official_ir:ca003e903ed7976318ac58bc": {
+      "source": "official_ir",
+      "source_id": "ca003e903ed7976318ac58bc",
+      "ticker": "MRVL",
+      "title": "Financial Results",
+      "published_at": "2026-12-01T00:00:00-04:00",
+      "url": "https://investor.marvell.com/financial-information/financial-results",
+      "document_url": "https://investor.marvell.com/financial-information/financial-results",
+      "fiscal_year": 2027,
+      "quarter": "Q3",
+      "period_end": "2026-10-31",
+      "document_kind": "financial_results",
+      "metadata": {
+        "service": "official_ir",
+        "format": "unknown",
+        "index_url": "https://investor.marvell.com/news-events/press-releases/detail/1045/marvell-technology-inc-reports-third-quarter-of-fiscal-year-2027-financial-results-and-provides-update-on-lumentum-transaction"
+      }
     }
   },
   "events": {
@@ -2896,7 +3120,7 @@
       "status": "needs_human_review",
       "report_version": 1,
       "last_analyzed_document_count": 1,
-      "updated_at": "2026-12-01T12:50:28-05:00",
+      "updated_at": "2026-12-01T23:30:37-05:00",
       "collection_status": {
         "source_manifest": {
           "document_count": 2,
@@ -3261,7 +3485,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-01T12:50:28-05:00",
+      "updated_at": "2026-12-01T23:30:37-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -3559,7 +3783,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-01T12:50:28-05:00",
+      "updated_at": "2026-12-01T23:30:37-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -3870,7 +4094,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-01T12:50:28-05:00",
+      "updated_at": "2026-12-01T23:30:37-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -4104,7 +4328,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-01T12:50:28-05:00",
+      "updated_at": "2026-12-01T23:30:37-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -4255,7 +4479,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-01T12:50:28-05:00",
+      "updated_at": "2026-12-01T23:30:37-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -4704,7 +4928,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-01T12:50:28-05:00",
+      "updated_at": "2026-12-01T23:30:37-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -4861,7 +5085,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-01T12:50:28-05:00",
+      "updated_at": "2026-12-01T23:30:37-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -4935,7 +5159,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-01T12:50:28-05:00",
+      "updated_at": "2026-12-01T23:30:37-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -5011,7 +5235,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-01T12:50:28-05:00",
+      "updated_at": "2026-12-01T23:30:37-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -5161,7 +5385,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-01T12:50:28-05:00",
+      "updated_at": "2026-12-01T23:30:37-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -5312,7 +5536,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-01T12:50:28-05:00",
+      "updated_at": "2026-12-01T23:30:37-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -5386,7 +5610,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-01T12:50:28-05:00",
+      "updated_at": "2026-12-01T23:30:37-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -5550,7 +5774,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-01T12:50:28-05:00",
+      "updated_at": "2026-12-01T23:30:37-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -6014,7 +6238,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-01T12:50:28-05:00",
+      "updated_at": "2026-12-01T23:30:37-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -6092,7 +6316,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-01T12:50:28-05:00",
+      "updated_at": "2026-12-01T23:30:37-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -6165,7 +6389,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-01T12:50:28-05:00",
+      "updated_at": "2026-12-01T23:30:37-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -6237,7 +6461,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-01T12:50:28-05:00",
+      "updated_at": "2026-12-01T23:30:37-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -6313,7 +6537,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-01T12:50:28-05:00",
+      "updated_at": "2026-12-01T23:30:37-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -6608,7 +6832,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-01T12:50:28-05:00",
+      "updated_at": "2026-12-01T23:30:37-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -6686,7 +6910,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-01T12:50:28-05:00",
+      "updated_at": "2026-12-01T23:30:37-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -6764,10 +6988,10 @@
         "official_ir:2f47417b8390c026e26dd5f4",
         "official_ir:9082229c62a0fa388826830b"
       ],
-      "status": "needs_human_review",
-      "report_version": 0,
-      "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-01T12:50:28-05:00",
+      "status": "published",
+      "report_version": 1,
+      "last_analyzed_document_count": 7,
+      "updated_at": "2026-12-01T23:26:47-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -6828,7 +7052,11 @@
         "transcript_status": "NOT_FOUND_AFTER_RETRY",
         "next_ir_retry_at": "2026-11-18T14:32:38-05:00"
       },
-      "delivery": {}
+      "delivery": {
+        "status": "accepted",
+        "message_id": 699,
+        "report_version": 1
+      }
     },
     "Q_2026-11-04": {
       "event_id": "Q_2026-11-04",
@@ -6843,7 +7071,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-01T12:50:28-05:00",
+      "updated_at": "2026-12-01T23:30:37-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -6992,7 +7220,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-01T12:50:28-05:00",
+      "updated_at": "2026-12-01T23:30:37-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -7068,7 +7296,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-01T12:50:28-05:00",
+      "updated_at": "2026-12-01T23:30:37-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -7143,7 +7371,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-01T12:50:28-05:00",
+      "updated_at": "2026-12-01T23:30:37-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -7219,7 +7447,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-01T12:50:28-05:00",
+      "updated_at": "2026-12-01T23:30:37-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -7296,7 +7524,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-01T12:50:28-05:00",
+      "updated_at": "2026-12-01T23:30:37-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -7371,7 +7599,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-01T12:50:28-05:00",
+      "updated_at": "2026-12-01T23:30:37-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -7448,7 +7676,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-01T12:50:28-05:00",
+      "updated_at": "2026-12-01T23:30:37-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -7601,7 +7829,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-01T12:50:28-05:00",
+      "updated_at": "2026-12-01T23:30:37-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -7678,39 +7906,39 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-01T06:14:29-05:00",
+      "updated_at": "2026-12-01T23:26:47-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
           {
             "provider": "gemini_search",
             "ok": false,
-            "seconds": 0.0,
+            "seconds": 0.259,
             "error": "GeminiSearchUnavailable: Gemini Search Grounding quota blocked: {\"code\": \"too_many_requests\", \"status\": null, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \", \"details\": null}",
             "category": "search_quota_blocked"
           },
           {
             "provider": "public_transcript",
             "ok": false,
-            "seconds": 0.063,
+            "seconds": 0.217,
             "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.earningscall.ai/stock/transcript/CRWD-2027-Q3",
             "reason": "no_eligible_official_documents"
           },
           {
             "provider": "direct_ir",
             "ok": false,
-            "seconds": 1.182,
+            "seconds": 1.204,
             "documents": 0,
             "partial": false
           },
           {
             "provider": "public_transcript",
             "ok": false,
-            "seconds": 0.069,
+            "seconds": 0.064,
             "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.earningscall.ai/stock/transcript/CRWD-2027-Q3"
           }
         ],
-        "ir_retrieval_last_at": "2026-12-01T04:53:08-05:00",
+        "ir_retrieval_last_at": "2026-12-01T23:26:47-05:00",
         "gemini_ir_research_notes": [],
         "gemini_ir_grounding": {},
         "gemini_ir_rejected_unofficial_urls": [],
@@ -7731,12 +7959,12 @@
           "has_performance_review": false,
           "has_presentation": false
         },
-        "last_collection_check_at": "2026-12-01T04:53:08-05:00",
+        "last_collection_check_at": "2026-12-01T23:26:47-05:00",
         "official_ir_checked_at": "2026-11-24T04:57:30-05:00",
         "official_ir_check_count": 3,
         "transcript_status": "NOT_FOUND_AFTER_RETRY",
-        "next_ir_retry_at": "2026-12-01T16:53:08-05:00",
-        "official_ir_last_attempt_incomplete": "2026-12-01T04:53:08-05:00"
+        "next_ir_retry_at": "2026-12-02T11:26:47-05:00",
+        "official_ir_last_attempt_incomplete": "2026-12-01T23:26:47-05:00"
       },
       "delivery": {}
     },
@@ -7753,7 +7981,7 @@
       "status": "collecting",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-01T04:53:08-05:00",
+      "updated_at": "2026-12-01T23:26:47-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -7767,25 +7995,25 @@
           {
             "provider": "public_transcript",
             "ok": false,
-            "seconds": 0.109,
+            "seconds": 0.099,
             "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.earningscall.ai/stock/transcript/CRWD-2027-Q3",
             "reason": "no_eligible_official_documents"
           },
           {
             "provider": "direct_ir",
             "ok": false,
-            "seconds": 1.071,
+            "seconds": 1.061,
             "documents": 0,
             "partial": false
           },
           {
             "provider": "public_transcript",
             "ok": false,
-            "seconds": 0.031,
+            "seconds": 0.077,
             "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.earningscall.ai/stock/transcript/CRWD-2027-Q3"
           }
         ],
-        "ir_retrieval_last_at": "2026-12-01T04:53:08-05:00",
+        "ir_retrieval_last_at": "2026-12-01T23:26:47-05:00",
         "gemini_ir_research_notes": [],
         "gemini_ir_grounding": {},
         "gemini_ir_rejected_unofficial_urls": [],
@@ -7805,12 +8033,12 @@
           "has_performance_review": false,
           "has_presentation": false
         },
-        "last_collection_check_at": "2026-12-01T04:53:08-05:00",
+        "last_collection_check_at": "2026-12-01T23:26:47-05:00",
         "transcript_status": "NOT_FOUND_AFTER_RETRY",
-        "next_ir_retry_at": "2026-12-01T16:53:08-05:00",
+        "next_ir_retry_at": "2026-12-02T11:26:47-05:00",
         "official_ir_checked_at": "2026-11-24T18:28:35-05:00",
         "official_ir_check_count": 3,
-        "official_ir_last_attempt_incomplete": "2026-12-01T04:53:08-05:00"
+        "official_ir_last_attempt_incomplete": "2026-12-01T23:26:47-05:00"
       },
       "delivery": {}
     },
@@ -7908,19 +8136,105 @@
         "transcript_status": "FOUND"
       },
       "delivery": {}
+    },
+    "MRVL_2026-10-31_Q3": {
+      "event_id": "MRVL_2026-10-31_Q3",
+      "ticker": "MRVL",
+      "fiscal_year": 2027,
+      "quarter": "Q3",
+      "first_seen_at": "2026-12-01T23:26:47-05:00",
+      "period_end": "2026-10-31",
+      "documents": [
+        "sec_edgar:0001835632-26-000034:mrvl-20261031.htm",
+        "sec_edgar:0001104659-26-133339:tm2630963d1_ex99-1.htm",
+        "official_ir:0f376f6dfd7f41fbccd24a55",
+        "official_ir:ac279e6dd28109dd5de3ee85",
+        "official_ir:d196c6758e727f7fab749230",
+        "official_ir:faae598e82385aa6a0151069",
+        "official_ir:1a319c704db498a1df7b6a39",
+        "official_ir:8da413dcf49b443af6f7186e",
+        "official_ir:84d122ffe7c86afa958902d9",
+        "official_ir:965ab2dea5e6406b61d6a82c",
+        "official_ir:803d1f8ca98bd68aae6deb5b",
+        "official_ir:ca003e903ed7976318ac58bc"
+      ],
+      "status": "collecting",
+      "report_version": 0,
+      "last_analyzed_document_count": 0,
+      "updated_at": "2026-12-01T23:26:47-05:00",
+      "collection_status": {
+        "ir_retrieval_provider": "direct_ir",
+        "ir_retrieval_attempts": [
+          {
+            "provider": "gemini_search",
+            "ok": false,
+            "seconds": 0.0,
+            "error": "GeminiSearchUnavailable: Gemini Search Grounding quota blocked: {\"code\": \"too_many_requests\", \"status\": null, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \", \"details\": null}",
+            "category": "search_quota_blocked"
+          },
+          {
+            "provider": "public_transcript",
+            "ok": false,
+            "seconds": 0.044,
+            "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.earningscall.ai/stock/transcript/MRVL-2027-Q3",
+            "reason": "no_eligible_official_documents"
+          },
+          {
+            "provider": "direct_ir",
+            "ok": true,
+            "seconds": 2.779,
+            "documents": 12,
+            "partial": false
+          },
+          {
+            "provider": "public_transcript",
+            "ok": false,
+            "seconds": 0.062,
+            "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.earningscall.ai/stock/transcript/MRVL-2027-Q3"
+          }
+        ],
+        "ir_retrieval_last_at": "2026-12-01T23:26:47-05:00",
+        "gemini_ir_research_notes": [],
+        "gemini_ir_grounding": {},
+        "gemini_ir_rejected_unofficial_urls": [],
+        "source_manifest": {
+          "document_count": 12,
+          "kinds": {
+            "other": 4,
+            "financial_results": 8
+          },
+          "sources": {
+            "sec_edgar": 2,
+            "official_ir": 10
+          },
+          "has_primary_results": true,
+          "has_official_ir": true,
+          "has_transcript_or_qa": false,
+          "has_transcript_enrichment": false,
+          "has_financial_tables": false,
+          "has_performance_review": false,
+          "has_presentation": false
+        },
+        "last_collection_check_at": "2026-12-01T23:26:47-05:00",
+        "official_ir_checked_at": "2026-12-01T23:26:47-05:00",
+        "official_ir_check_count": 1,
+        "transcript_status": "EXPECTED_NOT_YET_AVAILABLE",
+        "next_ir_retry_at": "2026-12-01T23:41:47-05:00"
+      },
+      "delivery": {}
     }
   },
   "source_checks": {},
   "provider_health": {
     "gemini_search": {
       "status": "search_quota_blocked",
-      "last_failure_at": "2026-12-01T04:53:08-05:00",
-      "blocked_until": "2026-12-01T10:53:08-05:00",
+      "last_failure_at": "2026-12-01T23:26:47-05:00",
+      "blocked_until": "2026-12-02T05:26:47-05:00",
       "error": "GeminiSearchUnavailable: Gemini Search Grounding quota blocked: {\"code\": \"too_many_requests\", \"status\": null, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \", \"details\": null}"
     },
     "direct_ir": {
       "status": "healthy",
-      "last_success_at": "2026-12-01T04:53:08-05:00",
+      "last_success_at": "2026-12-01T23:26:47-05:00",
       "blocked_until": null
     },
     "public_transcript": {
@@ -45498,2055 +45812,6 @@
             ],
             "strong_claim_errors": [
               "strong_claim_without_direct_evidence:pricing_power"
-            ]
-          }
-        }
-      },
-      "evidence_repair_policy": 3,
-      "revision_contract_version": 2,
-      "audit_gate_version": 3
-    },
-    "AMD_2026-09-26_Q3": {
-      "pipeline_version": 6,
-      "evidence_fingerprint": "e6c90d320f814bfba39797c1a51e96c14e283248b463ea46ef74f75d4860acc7",
-      "stages": {
-        "v5_extract_batch_1": {
-          "payload": {
-            "processed_unit_ids": [
-              "sec_edgar:0000002488-26-000191:amd-20260926.htm#u1",
-              "sec_edgar:0000002488-26-000191:amd-20260926.htm#u2"
-            ],
-            "cards": []
-          }
-        },
-        "v5_extract_batch_2": {
-          "payload": {
-            "processed_unit_ids": [
-              "sec_edgar:0000002488-26-000191:amd-20260926.htm#u3",
-              "sec_edgar:0000002488-26-000191:amd-20260926.htm#u4"
-            ],
-            "cards": []
-          }
-        },
-        "v5_extract_batch_3": {
-          "payload": {
-            "processed_unit_ids": [
-              "sec_edgar:0000002488-26-000191:amd-20260926.htm#u5",
-              "sec_edgar:0000002488-26-000191:amd-20260926.htm#u6"
-            ],
-            "cards": [
-              {
-                "unit_id": "sec_edgar:0000002488-26-000191:amd-20260926.htm#u6",
-                "card_type": "fact",
-                "topic": "demand_revenue",
-                "fact_class": "objective_fact",
-                "statement": "Net revenue for the three months ended September 26, 2026 was $13,377 million compared to $9,246 million for the three months ended September 27, 2025.",
-                "materiality_candidate": 5,
-                "quote": "Net revenue\n$\n13,377\n$\n9,246",
-                "metric": "Net revenue",
-                "value": "13377",
-                "unit": "USD $M",
-                "period": "Q3 2026",
-                "comparison_value": "9246",
-                "comparison_period": "Q3 2025"
-              },
-              {
-                "unit_id": "sec_edgar:0000002488-26-000191:amd-20260926.htm#u6",
-                "card_type": "fact",
-                "topic": "margin_unit_economics",
-                "fact_class": "objective_fact",
-                "statement": "Gross profit for the three months ended September 26, 2026 was $7,210 million compared to $4,780 million for the three months ended September 27, 2025.",
-                "materiality_candidate": 4,
-                "quote": "Gross profit\n7,210\n4,780",
-                "metric": "Gross profit",
-                "value": "7210",
-                "unit": "USD $M",
-                "period": "Q3 2026",
-                "comparison_value": "4780",
-                "comparison_period": "Q3 2025"
-              },
-              {
-                "unit_id": "sec_edgar:0000002488-26-000191:amd-20260926.htm#u6",
-                "card_type": "fact",
-                "topic": "margin_unit_economics",
-                "fact_class": "objective_fact",
-                "statement": "Operating income for the three months ended September 26, 2026 was $2,832 million compared to $1,270 million for the three months ended September 27, 2025.",
-                "materiality_candidate": 4,
-                "quote": "Operating income\n2,832\n1,270",
-                "metric": "Operating income",
-                "value": "2832",
-                "unit": "USD $M",
-                "period": "Q3 2026",
-                "comparison_value": "1270",
-                "comparison_period": "Q3 2025"
-              },
-              {
-                "unit_id": "sec_edgar:0000002488-26-000191:amd-20260926.htm#u6",
-                "card_type": "fact",
-                "topic": "demand_revenue",
-                "fact_class": "objective_fact",
-                "statement": "Net income for the three months ended September 26, 2026 was $2,428 million compared to $1,243 million for the three months ended September 27, 2025.",
-                "materiality_candidate": 5,
-                "quote": "Net income\n$\n2,428\n$\n1,243",
-                "metric": "Net income",
-                "value": "2428",
-                "unit": "USD $M",
-                "period": "Q3 2026",
-                "comparison_value": "1243",
-                "comparison_period": "Q3 2025"
-              }
-            ]
-          }
-        },
-        "v5_extract_batch_4": {
-          "payload": {
-            "processed_unit_ids": [
-              "sec_edgar:0000002488-26-000191:amd-20260926.htm#structured"
-            ],
-            "cards": [
-              {
-                "unit_id": "sec_edgar:0000002488-26-000191:amd-20260926.htm#structured",
-                "card_type": "fact",
-                "topic": "demand_revenue",
-                "fact_class": "objective_fact",
-                "statement": "Revenue from contract with customer excluding assessed tax was 13,377 million USD for the period.",
-                "materiality_candidate": 5,
-                "quote": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax: 13,377 million USD",
-                "metric": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
-                "value": "13,377",
-                "unit": "usd"
-              },
-              {
-                "unit_id": "sec_edgar:0000002488-26-000191:amd-20260926.htm#structured",
-                "card_type": "fact",
-                "topic": "margin_unit_economics",
-                "fact_class": "objective_fact",
-                "statement": "Gross profit was 7,210 million USD for the period.",
-                "materiality_candidate": 4,
-                "quote": "us-gaap:GrossProfit: 7,210 million USD",
-                "metric": "us-gaap:GrossProfit",
-                "value": "7,210",
-                "unit": "usd"
-              },
-              {
-                "unit_id": "sec_edgar:0000002488-26-000191:amd-20260926.htm#structured",
-                "card_type": "fact",
-                "topic": "margin_unit_economics",
-                "fact_class": "objective_fact",
-                "statement": "Operating income loss was 2,832 million USD for the period.",
-                "materiality_candidate": 4,
-                "quote": "us-gaap:OperatingIncomeLoss: 2,832 million USD",
-                "metric": "us-gaap:OperatingIncomeLoss",
-                "value": "2,832",
-                "unit": "usd"
-              },
-              {
-                "unit_id": "sec_edgar:0000002488-26-000191:amd-20260926.htm#structured",
-                "card_type": "fact",
-                "topic": "demand_revenue",
-                "fact_class": "objective_fact",
-                "statement": "Net income loss was 2,428 million USD for the period.",
-                "materiality_candidate": 5,
-                "quote": "us-gaap:NetIncomeLoss: 2,428 million USD",
-                "metric": "us-gaap:NetIncomeLoss",
-                "value": "2,428",
-                "unit": "usd"
-              }
-            ]
-          }
-        },
-        "v5_evidence_repair_v3_4": {
-          "payload": {
-            "cards": [
-              {
-                "unit_id": "sec_edgar:0000002488-26-000191:amd-20260926.htm#structured",
-                "card_type": "fact",
-                "topic": "demand_revenue",
-                "fact_class": "objective_fact",
-                "statement": "Net revenue was 13,377 million USD for the three months ended September 26, 2026.",
-                "materiality_candidate": 5,
-                "quote": "Net revenue\n$\n13,377",
-                "metric": "us-gaap:Revenues",
-                "value": "13,377",
-                "unit": "usd",
-                "card_id": "c1:sec_edgar:0000002488-26-000191:amd-20260926.htm#structured",
-                "document_key": "sec_edgar:0000002488-26-000191:amd-20260926.htm",
-                "source": "sec_edgar",
-                "provenance": "primary_or_official",
-                "position": 0,
-                "evidence": {
-                  "document_key": "sec_edgar:0000002488-26-000191:amd-20260926.htm",
-                  "quote": "Net revenue\n$\n13,377"
-                }
-              },
-              {
-                "unit_id": "sec_edgar:0000002488-26-000191:amd-20260926.htm#structured",
-                "card_type": "fact",
-                "topic": "margin_unit_economics",
-                "fact_class": "objective_fact",
-                "statement": "Gross profit was 7,210 million USD for the three months ended September 26, 2026.",
-                "materiality_candidate": 4,
-                "quote": "Gross profit\n7,210",
-                "metric": "us-gaap:GrossProfit",
-                "value": "7,210",
-                "unit": "usd",
-                "card_id": "c2:sec_edgar:0000002488-26-000191:amd-20260926.htm#structured",
-                "document_key": "sec_edgar:0000002488-26-000191:amd-20260926.htm",
-                "source": "sec_edgar",
-                "provenance": "primary_or_official",
-                "position": 0,
-                "evidence": {
-                  "document_key": "sec_edgar:0000002488-26-000191:amd-20260926.htm",
-                  "quote": "Gross profit\n7,210"
-                }
-              },
-              {
-                "unit_id": "sec_edgar:0000002488-26-000191:amd-20260926.htm#structured",
-                "card_type": "fact",
-                "topic": "margin_unit_economics",
-                "fact_class": "objective_fact",
-                "statement": "Operating income was 2,832 million USD for the three months ended September 26, 2026.",
-                "materiality_candidate": 4,
-                "quote": "Operating income\n2,832",
-                "metric": "us-gaap:OperatingIncomeLoss",
-                "value": "2,832",
-                "unit": "usd",
-                "card_id": "c3:sec_edgar:0000002488-26-000191:amd-20260926.htm#structured",
-                "document_key": "sec_edgar:0000002488-26-000191:amd-20260926.htm",
-                "source": "sec_edgar",
-                "provenance": "primary_or_official",
-                "position": 0,
-                "evidence": {
-                  "document_key": "sec_edgar:0000002488-26-000191:amd-20260926.htm",
-                  "quote": "Operating income\n2,832"
-                }
-              },
-              {
-                "unit_id": "sec_edgar:0000002488-26-000191:amd-20260926.htm#structured",
-                "card_type": "fact",
-                "topic": "demand_revenue",
-                "fact_class": "objective_fact",
-                "statement": "Net income was 2,428 million USD for the three months ended September 26, 2026.",
-                "materiality_candidate": 5,
-                "quote": "Net income\n$\n2,428",
-                "metric": "us-gaap:NetIncomeLoss",
-                "value": "2,428",
-                "unit": "usd",
-                "card_id": "c4:sec_edgar:0000002488-26-000191:amd-20260926.htm#structured",
-                "document_key": "sec_edgar:0000002488-26-000191:amd-20260926.htm",
-                "source": "sec_edgar",
-                "provenance": "primary_or_official",
-                "position": 0,
-                "evidence": {
-                  "document_key": "sec_edgar:0000002488-26-000191:amd-20260926.htm",
-                  "quote": "Net income\n$\n2,428"
-                }
-              }
-            ],
-            "processed_unit_ids": [
-              "sec_edgar:0000002488-26-000191:amd-20260926.htm#structured"
-            ],
-            "replace_only_invalid_cards": true
-          }
-        },
-        "v5_extract_batch_5": {
-          "payload": {
-            "processed_unit_ids": [
-              "official_ir:50e36827f339577a87ad816d#u1",
-              "official_ir:50e36827f339577a87ad816d#u2"
-            ],
-            "cards": [
-              {
-                "unit_id": "official_ir:50e36827f339577a87ad816d#u1",
-                "card_type": "fact",
-                "topic": "demand_revenue",
-                "fact_class": "objective_fact",
-                "statement": "Third quarter revenue was $13,377 million, up 45% year-over-year.",
-                "materiality_candidate": 5,
-                "quote": "Revenue ($M)\n$13,377\n$9,246\nUp 45%",
-                "metric": "revenue",
-                "value": 13377,
-                "unit": "USD_M",
-                "period": "Q3'26",
-                "comparison_value": 9246,
-                "comparison_period": "Q3'25",
-                "reported_change": "Up 45%"
-              },
-              {
-                "unit_id": "official_ir:50e36827f339577a87ad816d#u1",
-                "card_type": "fact",
-                "topic": "margin_unit_economics",
-                "fact_class": "objective_fact",
-                "statement": "Third quarter GAAP gross margin was 54% and non-GAAP gross margin was 56%.",
-                "materiality_candidate": 4,
-                "quote": "Third quarter revenue was $13.4 billion, gross margin was 54%, operating income was $2.8 billion, net income was $2.4 billion and diluted earnings per share was $1.46. On a non-GAAP\n(*)\nbasis, gross margin was 56%",
-                "metric": "gross_margin",
-                "value": 54,
-                "unit": "percent",
-                "period": "Q3'26"
-              },
-              {
-                "unit_id": "official_ir:50e36827f339577a87ad816d#u1",
-                "card_type": "fact",
-                "topic": "demand_revenue",
-                "fact_class": "objective_fact",
-                "statement": "Data Center segment revenue was $8.5 billion, up 97% year-over-year.",
-                "materiality_candidate": 5,
-                "quote": "Data Center segment revenue was a record $8.5 billion, up 97% year-over-year",
-                "metric": "segment_revenue",
-                "value": 8500,
-                "unit": "USD_B",
-                "period": "Q3'26",
-                "reported_change": "Up 97%"
-              },
-              {
-                "unit_id": "official_ir:50e36827f339577a87ad816d#u2",
-                "card_type": "guidance",
-                "topic": "guidance",
-                "fact_class": "company_guidance",
-                "statement": "For the fourth quarter of 2026, AMD expects revenue to be approximately $17 billion, plus or minus 3%.",
-                "materiality_candidate": 5,
-                "quote": "For the fourth quarter of 2026, AMD expects revenue to be approximately $17 billion, plus or minus 3%.",
-                "metric": "revenue",
-                "period": "Q4'26",
-                "guidance_type": "range",
-                "midpoint": 17000,
-                "unit": "USD_B"
-              }
-            ]
-          }
-        },
-        "v5_extract_batch_6": {
-          "payload": {
-            "processed_unit_ids": [
-              "official_ir:50e36827f339577a87ad816d#u3",
-              "official_ir:50e36827f339577a87ad816d#u4"
-            ],
-            "cards": [
-              {
-                "unit_id": "official_ir:50e36827f339577a87ad816d#u3",
-                "card_type": "fact",
-                "topic": "margin_unit_economics",
-                "fact_class": "objective_fact",
-                "statement": "GAAP gross margin was 54% for the three months ended September 26, 2026, compared to 54% for June 27, 2026 and 52% for September 27, 2025.",
-                "materiality_candidate": 3,
-                "quote": "GAAP gross margin\n54\n%\n54\n%\n52\n%",
-                "metric": "GAAP gross margin",
-                "value": "54",
-                "unit": "%",
-                "period": "Q3 2026",
-                "comparison_value": "52",
-                "comparison_period": "Q3 2025"
-              },
-              {
-                "unit_id": "official_ir:50e36827f339577a87ad816d#u3",
-                "card_type": "fact",
-                "topic": "margin_unit_economics",
-                "fact_class": "objective_fact",
-                "statement": "Non-GAAP gross margin was 56% for the three months ended September 26, 2026, compared to 56% for June 27, 2026 and 54% for September 27, 2025.",
-                "materiality_candidate": 3,
-                "quote": "Non-GAAP gross margin\n56\n%\n56\n%\n54\n%",
-                "metric": "Non-GAAP gross margin",
-                "value": "56",
-                "unit": "%",
-                "period": "Q3 2026",
-                "comparison_value": "54",
-                "comparison_period": "Q3 2025"
-              }
-            ]
-          }
-        },
-        "v5_extract_batch_7": {
-          "payload": {
-            "processed_unit_ids": [
-              "official_ir:50e36827f339577a87ad816d#u5",
-              "official_ir:50e36827f339577a87ad816d#u6"
-            ],
-            "cards": [
-              {
-                "unit_id": "official_ir:50e36827f339577a87ad816d#u6",
-                "card_type": "fact",
-                "topic": "demand_revenue",
-                "fact_class": "objective_fact",
-                "statement": "Net revenue for the third quarter of 2026 was $13,377 million.",
-                "materiality_candidate": 5,
-                "quote": "Net revenue\n$\n13,377",
-                "metric": "Net revenue",
-                "value": "13,377",
-                "unit": "USD_M",
-                "period": "Q3 2026",
-                "comparison_value": "9,246",
-                "comparison_period": "Q3 2025"
-              },
-              {
-                "unit_id": "official_ir:50e36827f339577a87ad816d#u6",
-                "card_type": "fact",
-                "topic": "margin_unit_economics",
-                "fact_class": "objective_fact",
-                "statement": "Gross margin for the third quarter of 2026 was 54%.",
-                "materiality_candidate": 4,
-                "quote": "Gross margin\n54\n%\n54\n%\n52\n%",
-                "metric": "Gross margin",
-                "value": "54",
-                "unit": "percent",
-                "period": "Q3 2026",
-                "comparison_value": "52",
-                "comparison_period": "Q3 2025"
-              }
-            ]
-          }
-        },
-        "v5_extract_batch_8": {
-          "payload": {
-            "processed_unit_ids": [
-              "official_ir:50e36827f339577a87ad816d#u7",
-              "official_ir:50e36827f339577a87ad816d#u8"
-            ],
-            "cards": [
-              {
-                "unit_id": "official_ir:50e36827f339577a87ad816d#u7",
-                "card_type": "fact",
-                "topic": "demand_revenue",
-                "fact_class": "objective_fact",
-                "statement": "Data Center Segment net revenue was $8,546 million for the three months ended September 26, 2026.",
-                "materiality_candidate": 5,
-                "quote": "Data Center Segment\n$\n8,546",
-                "metric": "Data Center Segment net revenue",
-                "value": "8546",
-                "unit": "USD_M",
-                "period": "Q3 2026",
-                "comparison_value": "4341",
-                "comparison_period": "Q3 2025",
-                "metric_type": "revenue"
-              },
-              {
-                "unit_id": "official_ir:50e36827f339577a87ad816d#u7",
-                "card_type": "fact",
-                "topic": "demand_revenue",
-                "fact_class": "objective_fact",
-                "statement": "Total net revenue was $13,377 million for the three months ended September 26, 2026.",
-                "materiality_candidate": 5,
-                "quote": "Total net revenue\n$\n13,377",
-                "metric": "Total net revenue",
-                "value": "13377",
-                "unit": "USD_M",
-                "period": "Q3 2026",
-                "comparison_value": "9246",
-                "comparison_period": "Q3 2025",
-                "metric_type": "revenue"
-              },
-              {
-                "unit_id": "official_ir:50e36827f339577a87ad816d#u7",
-                "card_type": "fact",
-                "topic": "demand_revenue",
-                "fact_class": "objective_fact",
-                "statement": "Total operating income was $2,832 million for the three months ended September 26, 2026.",
-                "materiality_candidate": 5,
-                "quote": "Total operating income\n$\n2,832",
-                "metric": "Total operating income",
-                "value": "2832",
-                "unit": "USD_M",
-                "period": "Q3 2026",
-                "comparison_value": "1270",
-                "comparison_period": "Q3 2025",
-                "metric_type": "operating_income"
-              },
-              {
-                "unit_id": "official_ir:50e36827f339577a87ad816d#u8",
-                "card_type": "fact",
-                "topic": "cash_capex",
-                "fact_class": "objective_fact",
-                "statement": "Free cash flow was $554 million for the three months ended September 26, 2026.",
-                "materiality_candidate": 5,
-                "quote": "Free cash flow\n$\n554",
-                "metric": "Free cash flow",
-                "value": "554",
-                "unit": "USD_M",
-                "period": "Q3 2026",
-                "comparison_value": "1530",
-                "comparison_period": "Q3 2025",
-                "metric_type": "standard_fcf"
-              }
-            ]
-          }
-        },
-        "v5_extract_batch_9": {
-          "payload": {
-            "processed_unit_ids": [
-              "official_ir:50e36827f339577a87ad816d#u9",
-              "official_ir:fcb9e77270940ced63a108ca#u1"
-            ],
-            "cards": []
-          }
-        },
-        "v5_extract_batch_10": {
-          "payload": {
-            "processed_unit_ids": [
-              "official_ir:d1d89f8a269c8feb08af83b5#u1",
-              "official_ir:d1d89f8a269c8feb08af83b5#u2"
-            ],
-            "cards": []
-          }
-        },
-        "v5_extract_batch_11": {
-          "payload": {
-            "processed_unit_ids": [
-              "official_ir:16d65984b95824f3e986f1aa#u1",
-              "official_ir:16d65984b95824f3e986f1aa#u2"
-            ],
-            "cards": []
-          }
-        },
-        "v5_extract_batch_12": {
-          "payload": {
-            "processed_unit_ids": [
-              "official_ir:2f47417b8390c026e26dd5f4#u1",
-              "official_ir:9082229c62a0fa388826830b#u1"
-            ],
-            "cards": []
-          }
-        },
-        "facts": {
-          "payload": {
-            "research_pipeline_version": 5,
-            "coverage": {
-              "documents": [
-                {
-                  "document_key": "sec_edgar:0000002488-26-000191:amd-20260926.htm",
-                  "title": "AMD Form 10-Q — 10-Q",
-                  "document_kind": "other",
-                  "selection_mode": "full",
-                  "raw_chars": 274579,
-                  "extracted_chars": 24000,
-                  "source_truncated": false,
-                  "raw_paragraphs": 3,
-                  "relevant_paragraphs": 3,
-                  "unit_count": 7,
-                  "transcript": false
-                },
-                {
-                  "document_key": "official_ir:50e36827f339577a87ad816d",
-                  "title": "AMD Reports Third Quarter 2026 Financial Results",
-                  "document_kind": "financial_results",
-                  "selection_mode": "full",
-                  "raw_chars": 33267,
-                  "extracted_chars": 33267,
-                  "source_truncated": false,
-                  "raw_paragraphs": 1,
-                  "relevant_paragraphs": 1,
-                  "unit_count": 9,
-                  "transcript": false
-                },
-                {
-                  "document_key": "official_ir:fcb9e77270940ced63a108ca",
-                  "title": "AMD to Report Fiscal Third Quarter 2026 Financial Results",
-                  "document_kind": "financial_results",
-                  "selection_mode": "full",
-                  "raw_chars": 2717,
-                  "extracted_chars": 2717,
-                  "source_truncated": false,
-                  "raw_paragraphs": 1,
-                  "relevant_paragraphs": 1,
-                  "unit_count": 1,
-                  "transcript": false
-                },
-                {
-                  "document_key": "official_ir:d1d89f8a269c8feb08af83b5",
-                  "title": "Financial Information Financial Information Financial Results SEC Filings",
-                  "document_kind": "financial_results",
-                  "selection_mode": "full",
-                  "raw_chars": 4859,
-                  "extracted_chars": 4859,
-                  "source_truncated": false,
-                  "raw_paragraphs": 1,
-                  "relevant_paragraphs": 1,
-                  "unit_count": 2,
-                  "transcript": false
-                },
-                {
-                  "document_key": "official_ir:16d65984b95824f3e986f1aa",
-                  "title": "Financial Results",
-                  "document_kind": "financial_results",
-                  "selection_mode": "full",
-                  "raw_chars": 4859,
-                  "extracted_chars": 4859,
-                  "source_truncated": false,
-                  "raw_paragraphs": 1,
-                  "relevant_paragraphs": 1,
-                  "unit_count": 2,
-                  "transcript": false
-                },
-                {
-                  "document_key": "official_ir:2f47417b8390c026e26dd5f4",
-                  "title": "ir.amd.com AMD to Report Fiscal Third Quarter 2026 Financial Results Webcasts of the presentations can be accessed on AMD’s Investor Relations website: ir.amd.com .",
-                  "document_kind": "presentation",
-                  "selection_mode": "full",
-                  "raw_chars": 1631,
-                  "extracted_chars": 1631,
-                  "source_truncated": false,
-                  "raw_paragraphs": 1,
-                  "relevant_paragraphs": 1,
-                  "unit_count": 1,
-                  "transcript": false
-                },
-                {
-                  "document_key": "official_ir:9082229c62a0fa388826830b",
-                  "title": "Accessibility Statement AMD to Report Fiscal Third Quarter 2026 Financial Results Terms and Conditions Privacy Trademarks Supply Chain Transparency Fair & Open Competition UK Tax Strategy Accessibilit",
-                  "document_kind": "financial_results",
-                  "selection_mode": "full",
-                  "raw_chars": 3294,
-                  "extracted_chars": 3294,
-                  "source_truncated": false,
-                  "raw_paragraphs": 1,
-                  "relevant_paragraphs": 1,
-                  "unit_count": 1,
-                  "transcript": false
-                }
-              ],
-              "expected_unit_ids": [
-                "sec_edgar:0000002488-26-000191:amd-20260926.htm#u1",
-                "sec_edgar:0000002488-26-000191:amd-20260926.htm#u2",
-                "sec_edgar:0000002488-26-000191:amd-20260926.htm#u3",
-                "sec_edgar:0000002488-26-000191:amd-20260926.htm#u4",
-                "sec_edgar:0000002488-26-000191:amd-20260926.htm#u5",
-                "sec_edgar:0000002488-26-000191:amd-20260926.htm#u6",
-                "sec_edgar:0000002488-26-000191:amd-20260926.htm#structured",
-                "official_ir:50e36827f339577a87ad816d#u1",
-                "official_ir:50e36827f339577a87ad816d#u2",
-                "official_ir:50e36827f339577a87ad816d#u3",
-                "official_ir:50e36827f339577a87ad816d#u4",
-                "official_ir:50e36827f339577a87ad816d#u5",
-                "official_ir:50e36827f339577a87ad816d#u6",
-                "official_ir:50e36827f339577a87ad816d#u7",
-                "official_ir:50e36827f339577a87ad816d#u8",
-                "official_ir:50e36827f339577a87ad816d#u9",
-                "official_ir:fcb9e77270940ced63a108ca#u1",
-                "official_ir:d1d89f8a269c8feb08af83b5#u1",
-                "official_ir:d1d89f8a269c8feb08af83b5#u2",
-                "official_ir:16d65984b95824f3e986f1aa#u1",
-                "official_ir:16d65984b95824f3e986f1aa#u2",
-                "official_ir:2f47417b8390c026e26dd5f4#u1",
-                "official_ir:9082229c62a0fa388826830b#u1"
-              ],
-              "expected_unit_count": 23,
-              "transcript_unit_count": 0,
-              "qa_unit_count": 0,
-              "source_truncated_documents": [],
-              "processed_unit_ids": [
-                "sec_edgar:0000002488-26-000191:amd-20260926.htm#u1",
-                "sec_edgar:0000002488-26-000191:amd-20260926.htm#u2",
-                "sec_edgar:0000002488-26-000191:amd-20260926.htm#u3",
-                "sec_edgar:0000002488-26-000191:amd-20260926.htm#u4",
-                "sec_edgar:0000002488-26-000191:amd-20260926.htm#u5",
-                "sec_edgar:0000002488-26-000191:amd-20260926.htm#u6",
-                "sec_edgar:0000002488-26-000191:amd-20260926.htm#structured",
-                "official_ir:50e36827f339577a87ad816d#u1",
-                "official_ir:50e36827f339577a87ad816d#u2",
-                "official_ir:50e36827f339577a87ad816d#u3",
-                "official_ir:50e36827f339577a87ad816d#u4",
-                "official_ir:50e36827f339577a87ad816d#u5",
-                "official_ir:50e36827f339577a87ad816d#u6",
-                "official_ir:50e36827f339577a87ad816d#u7",
-                "official_ir:50e36827f339577a87ad816d#u8",
-                "official_ir:50e36827f339577a87ad816d#u9",
-                "official_ir:fcb9e77270940ced63a108ca#u1",
-                "official_ir:d1d89f8a269c8feb08af83b5#u1",
-                "official_ir:d1d89f8a269c8feb08af83b5#u2",
-                "official_ir:16d65984b95824f3e986f1aa#u1",
-                "official_ir:16d65984b95824f3e986f1aa#u2",
-                "official_ir:2f47417b8390c026e26dd5f4#u1",
-                "official_ir:9082229c62a0fa388826830b#u1"
-              ],
-              "processed_unit_count": 23,
-              "missing_unit_ids": [],
-              "unexpected_unit_ids": [],
-              "coverage_ratio": 1.0,
-              "complete": true
-            },
-            "research_packet": {
-              "packet_version": 5,
-              "coverage": {
-                "expected_unit_count": 23,
-                "processed_unit_count": 23,
-                "coverage_ratio": 1.0,
-                "complete": true,
-                "transcript_unit_count": 0,
-                "qa_unit_count": 0,
-                "missing_unit_ids": [],
-                "source_truncated_documents": []
-              },
-              "topic_inventory": {
-                "cash_capex": 1,
-                "demand_revenue": 10,
-                "guidance": 1,
-                "margin_unit_economics": 8
-              },
-              "selection": {
-                "raw_card_count": 20,
-                "deduped_card_count": 20,
-                "selected_card_count": 20,
-                "omitted_low_materiality_card_count": 0,
-                "selected_topic_counts": {
-                  "cash_capex": 1,
-                  "demand_revenue": 10,
-                  "guidance": 1,
-                  "margin_unit_economics": 6
-                }
-              },
-              "cards": [
-                {
-                  "card_id": "c1:official_ir:50e36827f339577a87ad816d#u1",
-                  "card_type": "fact",
-                  "topic": "demand_revenue",
-                  "statement": "Third quarter revenue was $13,377 million, up 45% year-over-year.",
-                  "metric": "revenue",
-                  "value": 13377,
-                  "unit": "USD_M",
-                  "period": "Q3'26",
-                  "comparison_value": 9246,
-                  "comparison_period": "Q3'25",
-                  "reported_change": "Up 45%",
-                  "materiality_candidate": 5,
-                  "fact_class": "objective_fact",
-                  "source": "official_ir",
-                  "provenance": "primary_or_official",
-                  "unit_id": "official_ir:50e36827f339577a87ad816d#u1",
-                  "document_key": "official_ir:50e36827f339577a87ad816d",
-                  "quote": "Revenue ($M)\n$13,377\n$9,246\nUp 45%"
-                },
-                {
-                  "card_id": "c3:official_ir:50e36827f339577a87ad816d#u1",
-                  "card_type": "fact",
-                  "topic": "demand_revenue",
-                  "statement": "Data Center segment revenue was $8.5 billion, up 97% year-over-year.",
-                  "metric": "segment_revenue",
-                  "value": 8500,
-                  "unit": "USD_B",
-                  "period": "Q3'26",
-                  "reported_change": "Up 97%",
-                  "materiality_candidate": 5,
-                  "fact_class": "objective_fact",
-                  "source": "official_ir",
-                  "provenance": "primary_or_official",
-                  "unit_id": "official_ir:50e36827f339577a87ad816d#u1",
-                  "document_key": "official_ir:50e36827f339577a87ad816d",
-                  "quote": "Data Center segment revenue was a record $8.5 billion, up 97% year-over-year"
-                },
-                {
-                  "card_id": "c1:official_ir:50e36827f339577a87ad816d#u6",
-                  "card_type": "fact",
-                  "topic": "demand_revenue",
-                  "statement": "Net revenue for the third quarter of 2026 was $13,377 million.",
-                  "metric": "Net revenue",
-                  "value": "13,377",
-                  "unit": "USD_M",
-                  "period": "Q3 2026",
-                  "comparison_value": "9,246",
-                  "comparison_period": "Q3 2025",
-                  "materiality_candidate": 5,
-                  "fact_class": "objective_fact",
-                  "source": "official_ir",
-                  "provenance": "primary_or_official",
-                  "unit_id": "official_ir:50e36827f339577a87ad816d#u6",
-                  "document_key": "official_ir:50e36827f339577a87ad816d",
-                  "quote": "Net revenue\n$\n13,377"
-                },
-                {
-                  "card_id": "c1:official_ir:50e36827f339577a87ad816d#u7",
-                  "card_type": "fact",
-                  "topic": "demand_revenue",
-                  "statement": "Data Center Segment net revenue was $8,546 million for the three months ended September 26, 2026.",
-                  "metric": "Data Center Segment net revenue",
-                  "value": "8546",
-                  "unit": "USD_M",
-                  "period": "Q3 2026",
-                  "comparison_value": "4341",
-                  "comparison_period": "Q3 2025",
-                  "materiality_candidate": 5,
-                  "fact_class": "objective_fact",
-                  "source": "official_ir",
-                  "provenance": "primary_or_official",
-                  "unit_id": "official_ir:50e36827f339577a87ad816d#u7",
-                  "document_key": "official_ir:50e36827f339577a87ad816d",
-                  "quote": "Data Center Segment\n$\n8,546",
-                  "metric_type": "revenue"
-                },
-                {
-                  "card_id": "c2:official_ir:50e36827f339577a87ad816d#u7",
-                  "card_type": "fact",
-                  "topic": "demand_revenue",
-                  "statement": "Total net revenue was $13,377 million for the three months ended September 26, 2026.",
-                  "metric": "Total net revenue",
-                  "value": "13377",
-                  "unit": "USD_M",
-                  "period": "Q3 2026",
-                  "comparison_value": "9246",
-                  "comparison_period": "Q3 2025",
-                  "materiality_candidate": 5,
-                  "fact_class": "objective_fact",
-                  "source": "official_ir",
-                  "provenance": "primary_or_official",
-                  "unit_id": "official_ir:50e36827f339577a87ad816d#u7",
-                  "document_key": "official_ir:50e36827f339577a87ad816d",
-                  "quote": "Total net revenue\n$\n13,377",
-                  "metric_type": "revenue"
-                },
-                {
-                  "card_id": "c3:official_ir:50e36827f339577a87ad816d#u7",
-                  "card_type": "fact",
-                  "topic": "demand_revenue",
-                  "statement": "Total operating income was $2,832 million for the three months ended September 26, 2026.",
-                  "metric": "Total operating income",
-                  "value": "2832",
-                  "unit": "USD_M",
-                  "period": "Q3 2026",
-                  "comparison_value": "1270",
-                  "comparison_period": "Q3 2025",
-                  "materiality_candidate": 5,
-                  "fact_class": "objective_fact",
-                  "source": "official_ir",
-                  "provenance": "primary_or_official",
-                  "unit_id": "official_ir:50e36827f339577a87ad816d#u7",
-                  "document_key": "official_ir:50e36827f339577a87ad816d",
-                  "quote": "Total operating income\n$\n2,832",
-                  "metric_type": "operating_income"
-                },
-                {
-                  "card_id": "c1:sec_edgar:0000002488-26-000191:amd-20260926.htm#structured",
-                  "card_type": "fact",
-                  "topic": "demand_revenue",
-                  "statement": "Net revenue was 13,377 million USD for the three months ended September 26, 2026.",
-                  "metric": "us-gaap:Revenues",
-                  "value": "13,377",
-                  "unit": "usd",
-                  "materiality_candidate": 5,
-                  "fact_class": "objective_fact",
-                  "source": "sec_edgar",
-                  "provenance": "primary_or_official",
-                  "unit_id": "sec_edgar:0000002488-26-000191:amd-20260926.htm#structured",
-                  "document_key": "sec_edgar:0000002488-26-000191:amd-20260926.htm",
-                  "quote": "Net revenue\n$\n13,377"
-                },
-                {
-                  "card_id": "c4:sec_edgar:0000002488-26-000191:amd-20260926.htm#structured",
-                  "card_type": "fact",
-                  "topic": "demand_revenue",
-                  "statement": "Net income was 2,428 million USD for the three months ended September 26, 2026.",
-                  "metric": "us-gaap:NetIncomeLoss",
-                  "value": "2,428",
-                  "unit": "usd",
-                  "materiality_candidate": 5,
-                  "fact_class": "objective_fact",
-                  "source": "sec_edgar",
-                  "provenance": "primary_or_official",
-                  "unit_id": "sec_edgar:0000002488-26-000191:amd-20260926.htm#structured",
-                  "document_key": "sec_edgar:0000002488-26-000191:amd-20260926.htm",
-                  "quote": "Net income\n$\n2,428"
-                },
-                {
-                  "card_id": "c1:sec_edgar:0000002488-26-000191:amd-20260926.htm#u6",
-                  "card_type": "fact",
-                  "topic": "demand_revenue",
-                  "statement": "Net revenue for the three months ended September 26, 2026 was $13,377 million compared to $9,246 million for the three months ended September 27, 2025.",
-                  "metric": "Net revenue",
-                  "value": "13377",
-                  "unit": "USD $M",
-                  "period": "Q3 2026",
-                  "comparison_value": "9246",
-                  "comparison_period": "Q3 2025",
-                  "materiality_candidate": 5,
-                  "fact_class": "objective_fact",
-                  "source": "sec_edgar",
-                  "provenance": "primary_or_official",
-                  "unit_id": "sec_edgar:0000002488-26-000191:amd-20260926.htm#u6",
-                  "document_key": "sec_edgar:0000002488-26-000191:amd-20260926.htm",
-                  "quote": "Net revenue\n$\n13,377\n$\n9,246"
-                },
-                {
-                  "card_id": "c4:sec_edgar:0000002488-26-000191:amd-20260926.htm#u6",
-                  "card_type": "fact",
-                  "topic": "demand_revenue",
-                  "statement": "Net income for the three months ended September 26, 2026 was $2,428 million compared to $1,243 million for the three months ended September 27, 2025.",
-                  "metric": "Net income",
-                  "value": "2428",
-                  "unit": "USD $M",
-                  "period": "Q3 2026",
-                  "comparison_value": "1243",
-                  "comparison_period": "Q3 2025",
-                  "materiality_candidate": 5,
-                  "fact_class": "objective_fact",
-                  "source": "sec_edgar",
-                  "provenance": "primary_or_official",
-                  "unit_id": "sec_edgar:0000002488-26-000191:amd-20260926.htm#u6",
-                  "document_key": "sec_edgar:0000002488-26-000191:amd-20260926.htm",
-                  "quote": "Net income\n$\n2,428\n$\n1,243"
-                },
-                {
-                  "card_id": "c4:official_ir:50e36827f339577a87ad816d#u2",
-                  "card_type": "guidance",
-                  "topic": "guidance",
-                  "statement": "For the fourth quarter of 2026, AMD expects revenue to be approximately $17 billion, plus or minus 3%.",
-                  "metric": "revenue",
-                  "unit": "USD_B",
-                  "period": "Q4'26",
-                  "midpoint": 17000,
-                  "materiality_candidate": 5,
-                  "fact_class": "company_guidance",
-                  "source": "official_ir",
-                  "provenance": "primary_or_official",
-                  "unit_id": "official_ir:50e36827f339577a87ad816d#u2",
-                  "document_key": "official_ir:50e36827f339577a87ad816d",
-                  "quote": "For the fourth quarter of 2026, AMD expects revenue to be approximately $17 billion, plus or minus 3%.",
-                  "guidance_type": "range"
-                },
-                {
-                  "card_id": "c2:official_ir:50e36827f339577a87ad816d#u1",
-                  "card_type": "fact",
-                  "topic": "margin_unit_economics",
-                  "statement": "Third quarter GAAP gross margin was 54% and non-GAAP gross margin was 56%.",
-                  "metric": "gross_margin",
-                  "value": 54,
-                  "unit": "percent",
-                  "period": "Q3'26",
-                  "materiality_candidate": 4,
-                  "fact_class": "objective_fact",
-                  "source": "official_ir",
-                  "provenance": "primary_or_official",
-                  "unit_id": "official_ir:50e36827f339577a87ad816d#u1",
-                  "document_key": "official_ir:50e36827f339577a87ad816d",
-                  "quote": "Third quarter revenue was $13.4 billion, gross margin was 54%, operating income was $2.8 billion, net income was $2.4 billion and diluted earnings per share was $1.46. On a non-GAAP\n(*)\nbasis, gross margin was 56%"
-                },
-                {
-                  "card_id": "c2:official_ir:50e36827f339577a87ad816d#u6",
-                  "card_type": "fact",
-                  "topic": "margin_unit_economics",
-                  "statement": "Gross margin for the third quarter of 2026 was 54%.",
-                  "metric": "Gross margin",
-                  "value": "54",
-                  "unit": "percent",
-                  "period": "Q3 2026",
-                  "comparison_value": "52",
-                  "comparison_period": "Q3 2025",
-                  "materiality_candidate": 4,
-                  "fact_class": "objective_fact",
-                  "source": "official_ir",
-                  "provenance": "primary_or_official",
-                  "unit_id": "official_ir:50e36827f339577a87ad816d#u6",
-                  "document_key": "official_ir:50e36827f339577a87ad816d",
-                  "quote": "Gross margin\n54\n%\n54\n%\n52\n%"
-                },
-                {
-                  "card_id": "c2:sec_edgar:0000002488-26-000191:amd-20260926.htm#structured",
-                  "card_type": "fact",
-                  "topic": "margin_unit_economics",
-                  "statement": "Gross profit was 7,210 million USD for the three months ended September 26, 2026.",
-                  "metric": "us-gaap:GrossProfit",
-                  "value": "7,210",
-                  "unit": "usd",
-                  "materiality_candidate": 4,
-                  "fact_class": "objective_fact",
-                  "source": "sec_edgar",
-                  "provenance": "primary_or_official",
-                  "unit_id": "sec_edgar:0000002488-26-000191:amd-20260926.htm#structured",
-                  "document_key": "sec_edgar:0000002488-26-000191:amd-20260926.htm",
-                  "quote": "Gross profit\n7,210"
-                },
-                {
-                  "card_id": "c3:sec_edgar:0000002488-26-000191:amd-20260926.htm#structured",
-                  "card_type": "fact",
-                  "topic": "margin_unit_economics",
-                  "statement": "Operating income was 2,832 million USD for the three months ended September 26, 2026.",
-                  "metric": "us-gaap:OperatingIncomeLoss",
-                  "value": "2,832",
-                  "unit": "usd",
-                  "materiality_candidate": 4,
-                  "fact_class": "objective_fact",
-                  "source": "sec_edgar",
-                  "provenance": "primary_or_official",
-                  "unit_id": "sec_edgar:0000002488-26-000191:amd-20260926.htm#structured",
-                  "document_key": "sec_edgar:0000002488-26-000191:amd-20260926.htm",
-                  "quote": "Operating income\n2,832"
-                },
-                {
-                  "card_id": "c2:sec_edgar:0000002488-26-000191:amd-20260926.htm#u6",
-                  "card_type": "fact",
-                  "topic": "margin_unit_economics",
-                  "statement": "Gross profit for the three months ended September 26, 2026 was $7,210 million compared to $4,780 million for the three months ended September 27, 2025.",
-                  "metric": "Gross profit",
-                  "value": "7210",
-                  "unit": "USD $M",
-                  "period": "Q3 2026",
-                  "comparison_value": "4780",
-                  "comparison_period": "Q3 2025",
-                  "materiality_candidate": 4,
-                  "fact_class": "objective_fact",
-                  "source": "sec_edgar",
-                  "provenance": "primary_or_official",
-                  "unit_id": "sec_edgar:0000002488-26-000191:amd-20260926.htm#u6",
-                  "document_key": "sec_edgar:0000002488-26-000191:amd-20260926.htm",
-                  "quote": "Gross profit\n7,210\n4,780"
-                },
-                {
-                  "card_id": "c3:sec_edgar:0000002488-26-000191:amd-20260926.htm#u6",
-                  "card_type": "fact",
-                  "topic": "margin_unit_economics",
-                  "statement": "Operating income for the three months ended September 26, 2026 was $2,832 million compared to $1,270 million for the three months ended September 27, 2025.",
-                  "metric": "Operating income",
-                  "value": "2832",
-                  "unit": "USD $M",
-                  "period": "Q3 2026",
-                  "comparison_value": "1270",
-                  "comparison_period": "Q3 2025",
-                  "materiality_candidate": 4,
-                  "fact_class": "objective_fact",
-                  "source": "sec_edgar",
-                  "provenance": "primary_or_official",
-                  "unit_id": "sec_edgar:0000002488-26-000191:amd-20260926.htm#u6",
-                  "document_key": "sec_edgar:0000002488-26-000191:amd-20260926.htm",
-                  "quote": "Operating income\n2,832\n1,270"
-                },
-                {
-                  "card_id": "c1:official_ir:50e36827f339577a87ad816d#u3",
-                  "card_type": "fact",
-                  "topic": "margin_unit_economics",
-                  "statement": "GAAP gross margin was 54% for the three months ended September 26, 2026, compared to 54% for June 27, 2026 and 52% for September 27, 2025.",
-                  "metric": "GAAP gross margin",
-                  "value": "54",
-                  "unit": "%",
-                  "period": "Q3 2026",
-                  "comparison_value": "52",
-                  "comparison_period": "Q3 2025",
-                  "materiality_candidate": 3,
-                  "fact_class": "objective_fact",
-                  "source": "official_ir",
-                  "provenance": "primary_or_official",
-                  "unit_id": "official_ir:50e36827f339577a87ad816d#u3",
-                  "document_key": "official_ir:50e36827f339577a87ad816d",
-                  "quote": "GAAP gross margin\n54\n%\n54\n%\n52\n%"
-                },
-                {
-                  "card_id": "c2:official_ir:50e36827f339577a87ad816d#u3",
-                  "card_type": "fact",
-                  "topic": "margin_unit_economics",
-                  "statement": "Non-GAAP gross margin was 56% for the three months ended September 26, 2026, compared to 56% for June 27, 2026 and 54% for September 27, 2025.",
-                  "metric": "Non-GAAP gross margin",
-                  "value": "56",
-                  "unit": "%",
-                  "period": "Q3 2026",
-                  "comparison_value": "54",
-                  "comparison_period": "Q3 2025",
-                  "materiality_candidate": 3,
-                  "fact_class": "objective_fact",
-                  "source": "official_ir",
-                  "provenance": "primary_or_official",
-                  "unit_id": "official_ir:50e36827f339577a87ad816d#u3",
-                  "document_key": "official_ir:50e36827f339577a87ad816d",
-                  "quote": "Non-GAAP gross margin\n56\n%\n56\n%\n54\n%"
-                },
-                {
-                  "card_id": "c4:official_ir:50e36827f339577a87ad816d#u8",
-                  "card_type": "fact",
-                  "topic": "cash_capex",
-                  "statement": "Free cash flow was $554 million for the three months ended September 26, 2026.",
-                  "metric": "Free cash flow",
-                  "value": "554",
-                  "unit": "USD_M",
-                  "period": "Q3 2026",
-                  "comparison_value": "1530",
-                  "comparison_period": "Q3 2025",
-                  "materiality_candidate": 5,
-                  "fact_class": "objective_fact",
-                  "source": "official_ir",
-                  "provenance": "primary_or_official",
-                  "unit_id": "official_ir:50e36827f339577a87ad816d#u8",
-                  "document_key": "official_ir:50e36827f339577a87ad816d",
-                  "quote": "Free cash flow\n$\n554",
-                  "metric_type": "standard_fcf"
-                }
-              ]
-            },
-            "cards": [
-              {
-                "unit_id": "sec_edgar:0000002488-26-000191:amd-20260926.htm#u6",
-                "card_type": "fact",
-                "topic": "demand_revenue",
-                "fact_class": "objective_fact",
-                "statement": "Net revenue for the three months ended September 26, 2026 was $13,377 million compared to $9,246 million for the three months ended September 27, 2025.",
-                "materiality_candidate": 5,
-                "quote": "Net revenue\n$\n13,377\n$\n9,246",
-                "metric": "Net revenue",
-                "value": "13377",
-                "unit": "USD $M",
-                "period": "Q3 2026",
-                "comparison_value": "9246",
-                "comparison_period": "Q3 2025",
-                "card_id": "c1:sec_edgar:0000002488-26-000191:amd-20260926.htm#u6",
-                "document_key": "sec_edgar:0000002488-26-000191:amd-20260926.htm",
-                "source": "sec_edgar",
-                "provenance": "primary_or_official",
-                "position": 6,
-                "evidence": {
-                  "document_key": "sec_edgar:0000002488-26-000191:amd-20260926.htm",
-                  "quote": "Net revenue\n$\n13,377\n$\n9,246"
-                }
-              },
-              {
-                "unit_id": "sec_edgar:0000002488-26-000191:amd-20260926.htm#u6",
-                "card_type": "fact",
-                "topic": "margin_unit_economics",
-                "fact_class": "objective_fact",
-                "statement": "Gross profit for the three months ended September 26, 2026 was $7,210 million compared to $4,780 million for the three months ended September 27, 2025.",
-                "materiality_candidate": 4,
-                "quote": "Gross profit\n7,210\n4,780",
-                "metric": "Gross profit",
-                "value": "7210",
-                "unit": "USD $M",
-                "period": "Q3 2026",
-                "comparison_value": "4780",
-                "comparison_period": "Q3 2025",
-                "card_id": "c2:sec_edgar:0000002488-26-000191:amd-20260926.htm#u6",
-                "document_key": "sec_edgar:0000002488-26-000191:amd-20260926.htm",
-                "source": "sec_edgar",
-                "provenance": "primary_or_official",
-                "position": 6,
-                "evidence": {
-                  "document_key": "sec_edgar:0000002488-26-000191:amd-20260926.htm",
-                  "quote": "Gross profit\n7,210\n4,780"
-                }
-              },
-              {
-                "unit_id": "sec_edgar:0000002488-26-000191:amd-20260926.htm#u6",
-                "card_type": "fact",
-                "topic": "margin_unit_economics",
-                "fact_class": "objective_fact",
-                "statement": "Operating income for the three months ended September 26, 2026 was $2,832 million compared to $1,270 million for the three months ended September 27, 2025.",
-                "materiality_candidate": 4,
-                "quote": "Operating income\n2,832\n1,270",
-                "metric": "Operating income",
-                "value": "2832",
-                "unit": "USD $M",
-                "period": "Q3 2026",
-                "comparison_value": "1270",
-                "comparison_period": "Q3 2025",
-                "card_id": "c3:sec_edgar:0000002488-26-000191:amd-20260926.htm#u6",
-                "document_key": "sec_edgar:0000002488-26-000191:amd-20260926.htm",
-                "source": "sec_edgar",
-                "provenance": "primary_or_official",
-                "position": 6,
-                "evidence": {
-                  "document_key": "sec_edgar:0000002488-26-000191:amd-20260926.htm",
-                  "quote": "Operating income\n2,832\n1,270"
-                }
-              },
-              {
-                "unit_id": "sec_edgar:0000002488-26-000191:amd-20260926.htm#u6",
-                "card_type": "fact",
-                "topic": "demand_revenue",
-                "fact_class": "objective_fact",
-                "statement": "Net income for the three months ended September 26, 2026 was $2,428 million compared to $1,243 million for the three months ended September 27, 2025.",
-                "materiality_candidate": 5,
-                "quote": "Net income\n$\n2,428\n$\n1,243",
-                "metric": "Net income",
-                "value": "2428",
-                "unit": "USD $M",
-                "period": "Q3 2026",
-                "comparison_value": "1243",
-                "comparison_period": "Q3 2025",
-                "card_id": "c4:sec_edgar:0000002488-26-000191:amd-20260926.htm#u6",
-                "document_key": "sec_edgar:0000002488-26-000191:amd-20260926.htm",
-                "source": "sec_edgar",
-                "provenance": "primary_or_official",
-                "position": 6,
-                "evidence": {
-                  "document_key": "sec_edgar:0000002488-26-000191:amd-20260926.htm",
-                  "quote": "Net income\n$\n2,428\n$\n1,243"
-                }
-              },
-              {
-                "unit_id": "sec_edgar:0000002488-26-000191:amd-20260926.htm#structured",
-                "card_type": "fact",
-                "topic": "demand_revenue",
-                "fact_class": "objective_fact",
-                "statement": "Net revenue was 13,377 million USD for the three months ended September 26, 2026.",
-                "materiality_candidate": 5,
-                "quote": "Net revenue\n$\n13,377",
-                "metric": "us-gaap:Revenues",
-                "value": "13,377",
-                "unit": "usd",
-                "card_id": "c1:sec_edgar:0000002488-26-000191:amd-20260926.htm#structured",
-                "document_key": "sec_edgar:0000002488-26-000191:amd-20260926.htm",
-                "source": "sec_edgar",
-                "provenance": "primary_or_official",
-                "position": 0,
-                "evidence": {
-                  "document_key": "sec_edgar:0000002488-26-000191:amd-20260926.htm",
-                  "quote": "Net revenue\n$\n13,377"
-                }
-              },
-              {
-                "unit_id": "sec_edgar:0000002488-26-000191:amd-20260926.htm#structured",
-                "card_type": "fact",
-                "topic": "margin_unit_economics",
-                "fact_class": "objective_fact",
-                "statement": "Gross profit was 7,210 million USD for the three months ended September 26, 2026.",
-                "materiality_candidate": 4,
-                "quote": "Gross profit\n7,210",
-                "metric": "us-gaap:GrossProfit",
-                "value": "7,210",
-                "unit": "usd",
-                "card_id": "c2:sec_edgar:0000002488-26-000191:amd-20260926.htm#structured",
-                "document_key": "sec_edgar:0000002488-26-000191:amd-20260926.htm",
-                "source": "sec_edgar",
-                "provenance": "primary_or_official",
-                "position": 0,
-                "evidence": {
-                  "document_key": "sec_edgar:0000002488-26-000191:amd-20260926.htm",
-                  "quote": "Gross profit\n7,210"
-                }
-              },
-              {
-                "unit_id": "sec_edgar:0000002488-26-000191:amd-20260926.htm#structured",
-                "card_type": "fact",
-                "topic": "margin_unit_economics",
-                "fact_class": "objective_fact",
-                "statement": "Operating income was 2,832 million USD for the three months ended September 26, 2026.",
-                "materiality_candidate": 4,
-                "quote": "Operating income\n2,832",
-                "metric": "us-gaap:OperatingIncomeLoss",
-                "value": "2,832",
-                "unit": "usd",
-                "card_id": "c3:sec_edgar:0000002488-26-000191:amd-20260926.htm#structured",
-                "document_key": "sec_edgar:0000002488-26-000191:amd-20260926.htm",
-                "source": "sec_edgar",
-                "provenance": "primary_or_official",
-                "position": 0,
-                "evidence": {
-                  "document_key": "sec_edgar:0000002488-26-000191:amd-20260926.htm",
-                  "quote": "Operating income\n2,832"
-                }
-              },
-              {
-                "unit_id": "sec_edgar:0000002488-26-000191:amd-20260926.htm#structured",
-                "card_type": "fact",
-                "topic": "demand_revenue",
-                "fact_class": "objective_fact",
-                "statement": "Net income was 2,428 million USD for the three months ended September 26, 2026.",
-                "materiality_candidate": 5,
-                "quote": "Net income\n$\n2,428",
-                "metric": "us-gaap:NetIncomeLoss",
-                "value": "2,428",
-                "unit": "usd",
-                "card_id": "c4:sec_edgar:0000002488-26-000191:amd-20260926.htm#structured",
-                "document_key": "sec_edgar:0000002488-26-000191:amd-20260926.htm",
-                "source": "sec_edgar",
-                "provenance": "primary_or_official",
-                "position": 0,
-                "evidence": {
-                  "document_key": "sec_edgar:0000002488-26-000191:amd-20260926.htm",
-                  "quote": "Net income\n$\n2,428"
-                }
-              },
-              {
-                "unit_id": "official_ir:50e36827f339577a87ad816d#u1",
-                "card_type": "fact",
-                "topic": "demand_revenue",
-                "fact_class": "objective_fact",
-                "statement": "Third quarter revenue was $13,377 million, up 45% year-over-year.",
-                "materiality_candidate": 5,
-                "quote": "Revenue ($M)\n$13,377\n$9,246\nUp 45%",
-                "metric": "revenue",
-                "value": 13377,
-                "unit": "USD_M",
-                "period": "Q3'26",
-                "comparison_value": 9246,
-                "comparison_period": "Q3'25",
-                "reported_change": "Up 45%",
-                "card_id": "c1:official_ir:50e36827f339577a87ad816d#u1",
-                "document_key": "official_ir:50e36827f339577a87ad816d",
-                "source": "official_ir",
-                "provenance": "primary_or_official",
-                "position": 1,
-                "evidence": {
-                  "document_key": "official_ir:50e36827f339577a87ad816d",
-                  "quote": "Revenue ($M)\n$13,377\n$9,246\nUp 45%"
-                }
-              },
-              {
-                "unit_id": "official_ir:50e36827f339577a87ad816d#u1",
-                "card_type": "fact",
-                "topic": "margin_unit_economics",
-                "fact_class": "objective_fact",
-                "statement": "Third quarter GAAP gross margin was 54% and non-GAAP gross margin was 56%.",
-                "materiality_candidate": 4,
-                "quote": "Third quarter revenue was $13.4 billion, gross margin was 54%, operating income was $2.8 billion, net income was $2.4 billion and diluted earnings per share was $1.46. On a non-GAAP\n(*)\nbasis, gross margin was 56%",
-                "metric": "gross_margin",
-                "value": 54,
-                "unit": "percent",
-                "period": "Q3'26",
-                "card_id": "c2:official_ir:50e36827f339577a87ad816d#u1",
-                "document_key": "official_ir:50e36827f339577a87ad816d",
-                "source": "official_ir",
-                "provenance": "primary_or_official",
-                "position": 1,
-                "evidence": {
-                  "document_key": "official_ir:50e36827f339577a87ad816d",
-                  "quote": "Third quarter revenue was $13.4 billion, gross margin was 54%, operating income was $2.8 billion, net income was $2.4 billion and diluted earnings per share was $1.46. On a non-GAAP\n(*)\nbasis, gross margin was 56%"
-                }
-              },
-              {
-                "unit_id": "official_ir:50e36827f339577a87ad816d#u1",
-                "card_type": "fact",
-                "topic": "demand_revenue",
-                "fact_class": "objective_fact",
-                "statement": "Data Center segment revenue was $8.5 billion, up 97% year-over-year.",
-                "materiality_candidate": 5,
-                "quote": "Data Center segment revenue was a record $8.5 billion, up 97% year-over-year",
-                "metric": "segment_revenue",
-                "value": 8500,
-                "unit": "USD_B",
-                "period": "Q3'26",
-                "reported_change": "Up 97%",
-                "card_id": "c3:official_ir:50e36827f339577a87ad816d#u1",
-                "document_key": "official_ir:50e36827f339577a87ad816d",
-                "source": "official_ir",
-                "provenance": "primary_or_official",
-                "position": 1,
-                "evidence": {
-                  "document_key": "official_ir:50e36827f339577a87ad816d",
-                  "quote": "Data Center segment revenue was a record $8.5 billion, up 97% year-over-year"
-                }
-              },
-              {
-                "unit_id": "official_ir:50e36827f339577a87ad816d#u2",
-                "card_type": "guidance",
-                "topic": "guidance",
-                "fact_class": "company_guidance",
-                "statement": "For the fourth quarter of 2026, AMD expects revenue to be approximately $17 billion, plus or minus 3%.",
-                "materiality_candidate": 5,
-                "quote": "For the fourth quarter of 2026, AMD expects revenue to be approximately $17 billion, plus or minus 3%.",
-                "metric": "revenue",
-                "period": "Q4'26",
-                "guidance_type": "range",
-                "midpoint": 17000,
-                "unit": "USD_B",
-                "card_id": "c4:official_ir:50e36827f339577a87ad816d#u2",
-                "document_key": "official_ir:50e36827f339577a87ad816d",
-                "source": "official_ir",
-                "provenance": "primary_or_official",
-                "position": 2,
-                "evidence": {
-                  "document_key": "official_ir:50e36827f339577a87ad816d",
-                  "quote": "For the fourth quarter of 2026, AMD expects revenue to be approximately $17 billion, plus or minus 3%."
-                }
-              },
-              {
-                "unit_id": "official_ir:50e36827f339577a87ad816d#u3",
-                "card_type": "fact",
-                "topic": "margin_unit_economics",
-                "fact_class": "objective_fact",
-                "statement": "GAAP gross margin was 54% for the three months ended September 26, 2026, compared to 54% for June 27, 2026 and 52% for September 27, 2025.",
-                "materiality_candidate": 3,
-                "quote": "GAAP gross margin\n54\n%\n54\n%\n52\n%",
-                "metric": "GAAP gross margin",
-                "value": "54",
-                "unit": "%",
-                "period": "Q3 2026",
-                "comparison_value": "52",
-                "comparison_period": "Q3 2025",
-                "card_id": "c1:official_ir:50e36827f339577a87ad816d#u3",
-                "document_key": "official_ir:50e36827f339577a87ad816d",
-                "source": "official_ir",
-                "provenance": "primary_or_official",
-                "position": 3,
-                "evidence": {
-                  "document_key": "official_ir:50e36827f339577a87ad816d",
-                  "quote": "GAAP gross margin\n54\n%\n54\n%\n52\n%"
-                }
-              },
-              {
-                "unit_id": "official_ir:50e36827f339577a87ad816d#u3",
-                "card_type": "fact",
-                "topic": "margin_unit_economics",
-                "fact_class": "objective_fact",
-                "statement": "Non-GAAP gross margin was 56% for the three months ended September 26, 2026, compared to 56% for June 27, 2026 and 54% for September 27, 2025.",
-                "materiality_candidate": 3,
-                "quote": "Non-GAAP gross margin\n56\n%\n56\n%\n54\n%",
-                "metric": "Non-GAAP gross margin",
-                "value": "56",
-                "unit": "%",
-                "period": "Q3 2026",
-                "comparison_value": "54",
-                "comparison_period": "Q3 2025",
-                "card_id": "c2:official_ir:50e36827f339577a87ad816d#u3",
-                "document_key": "official_ir:50e36827f339577a87ad816d",
-                "source": "official_ir",
-                "provenance": "primary_or_official",
-                "position": 3,
-                "evidence": {
-                  "document_key": "official_ir:50e36827f339577a87ad816d",
-                  "quote": "Non-GAAP gross margin\n56\n%\n56\n%\n54\n%"
-                }
-              },
-              {
-                "unit_id": "official_ir:50e36827f339577a87ad816d#u6",
-                "card_type": "fact",
-                "topic": "demand_revenue",
-                "fact_class": "objective_fact",
-                "statement": "Net revenue for the third quarter of 2026 was $13,377 million.",
-                "materiality_candidate": 5,
-                "quote": "Net revenue\n$\n13,377",
-                "metric": "Net revenue",
-                "value": "13,377",
-                "unit": "USD_M",
-                "period": "Q3 2026",
-                "comparison_value": "9,246",
-                "comparison_period": "Q3 2025",
-                "card_id": "c1:official_ir:50e36827f339577a87ad816d#u6",
-                "document_key": "official_ir:50e36827f339577a87ad816d",
-                "source": "official_ir",
-                "provenance": "primary_or_official",
-                "position": 6,
-                "evidence": {
-                  "document_key": "official_ir:50e36827f339577a87ad816d",
-                  "quote": "Net revenue\n$\n13,377"
-                }
-              },
-              {
-                "unit_id": "official_ir:50e36827f339577a87ad816d#u6",
-                "card_type": "fact",
-                "topic": "margin_unit_economics",
-                "fact_class": "objective_fact",
-                "statement": "Gross margin for the third quarter of 2026 was 54%.",
-                "materiality_candidate": 4,
-                "quote": "Gross margin\n54\n%\n54\n%\n52\n%",
-                "metric": "Gross margin",
-                "value": "54",
-                "unit": "percent",
-                "period": "Q3 2026",
-                "comparison_value": "52",
-                "comparison_period": "Q3 2025",
-                "card_id": "c2:official_ir:50e36827f339577a87ad816d#u6",
-                "document_key": "official_ir:50e36827f339577a87ad816d",
-                "source": "official_ir",
-                "provenance": "primary_or_official",
-                "position": 6,
-                "evidence": {
-                  "document_key": "official_ir:50e36827f339577a87ad816d",
-                  "quote": "Gross margin\n54\n%\n54\n%\n52\n%"
-                }
-              },
-              {
-                "unit_id": "official_ir:50e36827f339577a87ad816d#u7",
-                "card_type": "fact",
-                "topic": "demand_revenue",
-                "fact_class": "objective_fact",
-                "statement": "Data Center Segment net revenue was $8,546 million for the three months ended September 26, 2026.",
-                "materiality_candidate": 5,
-                "quote": "Data Center Segment\n$\n8,546",
-                "metric": "Data Center Segment net revenue",
-                "value": "8546",
-                "unit": "USD_M",
-                "period": "Q3 2026",
-                "comparison_value": "4341",
-                "comparison_period": "Q3 2025",
-                "metric_type": "revenue",
-                "card_id": "c1:official_ir:50e36827f339577a87ad816d#u7",
-                "document_key": "official_ir:50e36827f339577a87ad816d",
-                "source": "official_ir",
-                "provenance": "primary_or_official",
-                "position": 7,
-                "evidence": {
-                  "document_key": "official_ir:50e36827f339577a87ad816d",
-                  "quote": "Data Center Segment\n$\n8,546"
-                }
-              },
-              {
-                "unit_id": "official_ir:50e36827f339577a87ad816d#u7",
-                "card_type": "fact",
-                "topic": "demand_revenue",
-                "fact_class": "objective_fact",
-                "statement": "Total net revenue was $13,377 million for the three months ended September 26, 2026.",
-                "materiality_candidate": 5,
-                "quote": "Total net revenue\n$\n13,377",
-                "metric": "Total net revenue",
-                "value": "13377",
-                "unit": "USD_M",
-                "period": "Q3 2026",
-                "comparison_value": "9246",
-                "comparison_period": "Q3 2025",
-                "metric_type": "revenue",
-                "card_id": "c2:official_ir:50e36827f339577a87ad816d#u7",
-                "document_key": "official_ir:50e36827f339577a87ad816d",
-                "source": "official_ir",
-                "provenance": "primary_or_official",
-                "position": 7,
-                "evidence": {
-                  "document_key": "official_ir:50e36827f339577a87ad816d",
-                  "quote": "Total net revenue\n$\n13,377"
-                }
-              },
-              {
-                "unit_id": "official_ir:50e36827f339577a87ad816d#u7",
-                "card_type": "fact",
-                "topic": "demand_revenue",
-                "fact_class": "objective_fact",
-                "statement": "Total operating income was $2,832 million for the three months ended September 26, 2026.",
-                "materiality_candidate": 5,
-                "quote": "Total operating income\n$\n2,832",
-                "metric": "Total operating income",
-                "value": "2832",
-                "unit": "USD_M",
-                "period": "Q3 2026",
-                "comparison_value": "1270",
-                "comparison_period": "Q3 2025",
-                "metric_type": "operating_income",
-                "card_id": "c3:official_ir:50e36827f339577a87ad816d#u7",
-                "document_key": "official_ir:50e36827f339577a87ad816d",
-                "source": "official_ir",
-                "provenance": "primary_or_official",
-                "position": 7,
-                "evidence": {
-                  "document_key": "official_ir:50e36827f339577a87ad816d",
-                  "quote": "Total operating income\n$\n2,832"
-                }
-              },
-              {
-                "unit_id": "official_ir:50e36827f339577a87ad816d#u8",
-                "card_type": "fact",
-                "topic": "cash_capex",
-                "fact_class": "objective_fact",
-                "statement": "Free cash flow was $554 million for the three months ended September 26, 2026.",
-                "materiality_candidate": 5,
-                "quote": "Free cash flow\n$\n554",
-                "metric": "Free cash flow",
-                "value": "554",
-                "unit": "USD_M",
-                "period": "Q3 2026",
-                "comparison_value": "1530",
-                "comparison_period": "Q3 2025",
-                "metric_type": "standard_fcf",
-                "card_id": "c4:official_ir:50e36827f339577a87ad816d#u8",
-                "document_key": "official_ir:50e36827f339577a87ad816d",
-                "source": "official_ir",
-                "provenance": "primary_or_official",
-                "position": 8,
-                "evidence": {
-                  "document_key": "official_ir:50e36827f339577a87ad816d",
-                  "quote": "Free cash flow\n$\n554"
-                }
-              }
-            ],
-            "facts": [
-              {
-                "metric": "Net revenue",
-                "value": "13377",
-                "unit": "USD $M",
-                "period": "Q3 2026",
-                "comparison_value": "9246",
-                "comparison_period": "Q3 2025",
-                "reported_change": null,
-                "evidence": {
-                  "document_key": "sec_edgar:0000002488-26-000191:amd-20260926.htm",
-                  "quote": "Net revenue\n$\n13,377\n$\n9,246"
-                }
-              },
-              {
-                "metric": "Gross profit",
-                "value": "7210",
-                "unit": "USD $M",
-                "period": "Q3 2026",
-                "comparison_value": "4780",
-                "comparison_period": "Q3 2025",
-                "reported_change": null,
-                "evidence": {
-                  "document_key": "sec_edgar:0000002488-26-000191:amd-20260926.htm",
-                  "quote": "Gross profit\n7,210\n4,780"
-                }
-              },
-              {
-                "metric": "Operating income",
-                "value": "2832",
-                "unit": "USD $M",
-                "period": "Q3 2026",
-                "comparison_value": "1270",
-                "comparison_period": "Q3 2025",
-                "reported_change": null,
-                "evidence": {
-                  "document_key": "sec_edgar:0000002488-26-000191:amd-20260926.htm",
-                  "quote": "Operating income\n2,832\n1,270"
-                }
-              },
-              {
-                "metric": "Net income",
-                "value": "2428",
-                "unit": "USD $M",
-                "period": "Q3 2026",
-                "comparison_value": "1243",
-                "comparison_period": "Q3 2025",
-                "reported_change": null,
-                "evidence": {
-                  "document_key": "sec_edgar:0000002488-26-000191:amd-20260926.htm",
-                  "quote": "Net income\n$\n2,428\n$\n1,243"
-                }
-              },
-              {
-                "metric": "us-gaap:Revenues",
-                "value": "13,377",
-                "unit": "usd",
-                "period": null,
-                "comparison_value": null,
-                "comparison_period": null,
-                "reported_change": null,
-                "evidence": {
-                  "document_key": "sec_edgar:0000002488-26-000191:amd-20260926.htm",
-                  "quote": "Net revenue\n$\n13,377"
-                }
-              },
-              {
-                "metric": "us-gaap:GrossProfit",
-                "value": "7,210",
-                "unit": "usd",
-                "period": null,
-                "comparison_value": null,
-                "comparison_period": null,
-                "reported_change": null,
-                "evidence": {
-                  "document_key": "sec_edgar:0000002488-26-000191:amd-20260926.htm",
-                  "quote": "Gross profit\n7,210"
-                }
-              },
-              {
-                "metric": "us-gaap:OperatingIncomeLoss",
-                "value": "2,832",
-                "unit": "usd",
-                "period": null,
-                "comparison_value": null,
-                "comparison_period": null,
-                "reported_change": null,
-                "evidence": {
-                  "document_key": "sec_edgar:0000002488-26-000191:amd-20260926.htm",
-                  "quote": "Operating income\n2,832"
-                }
-              },
-              {
-                "metric": "us-gaap:NetIncomeLoss",
-                "value": "2,428",
-                "unit": "usd",
-                "period": null,
-                "comparison_value": null,
-                "comparison_period": null,
-                "reported_change": null,
-                "evidence": {
-                  "document_key": "sec_edgar:0000002488-26-000191:amd-20260926.htm",
-                  "quote": "Net income\n$\n2,428"
-                }
-              },
-              {
-                "metric": "revenue",
-                "value": 13377,
-                "unit": "USD_M",
-                "period": "Q3'26",
-                "comparison_value": 9246,
-                "comparison_period": "Q3'25",
-                "reported_change": "Up 45%",
-                "evidence": {
-                  "document_key": "official_ir:50e36827f339577a87ad816d",
-                  "quote": "Revenue ($M)\n$13,377\n$9,246\nUp 45%"
-                }
-              },
-              {
-                "metric": "gross_margin",
-                "value": 54,
-                "unit": "percent",
-                "period": "Q3'26",
-                "comparison_value": null,
-                "comparison_period": null,
-                "reported_change": null,
-                "evidence": {
-                  "document_key": "official_ir:50e36827f339577a87ad816d",
-                  "quote": "Third quarter revenue was $13.4 billion, gross margin was 54%, operating income was $2.8 billion, net income was $2.4 billion and diluted earnings per share was $1.46. On a non-GAAP\n(*)\nbasis, gross margin was 56%"
-                }
-              },
-              {
-                "metric": "segment_revenue",
-                "value": 8500,
-                "unit": "USD_B",
-                "period": "Q3'26",
-                "comparison_value": null,
-                "comparison_period": null,
-                "reported_change": "Up 97%",
-                "evidence": {
-                  "document_key": "official_ir:50e36827f339577a87ad816d",
-                  "quote": "Data Center segment revenue was a record $8.5 billion, up 97% year-over-year"
-                }
-              },
-              {
-                "metric": "GAAP gross margin",
-                "value": "54",
-                "unit": "%",
-                "period": "Q3 2026",
-                "comparison_value": "52",
-                "comparison_period": "Q3 2025",
-                "reported_change": null,
-                "evidence": {
-                  "document_key": "official_ir:50e36827f339577a87ad816d",
-                  "quote": "GAAP gross margin\n54\n%\n54\n%\n52\n%"
-                }
-              },
-              {
-                "metric": "Non-GAAP gross margin",
-                "value": "56",
-                "unit": "%",
-                "period": "Q3 2026",
-                "comparison_value": "54",
-                "comparison_period": "Q3 2025",
-                "reported_change": null,
-                "evidence": {
-                  "document_key": "official_ir:50e36827f339577a87ad816d",
-                  "quote": "Non-GAAP gross margin\n56\n%\n56\n%\n54\n%"
-                }
-              },
-              {
-                "metric": "Net revenue",
-                "value": "13,377",
-                "unit": "USD_M",
-                "period": "Q3 2026",
-                "comparison_value": "9,246",
-                "comparison_period": "Q3 2025",
-                "reported_change": null,
-                "evidence": {
-                  "document_key": "official_ir:50e36827f339577a87ad816d",
-                  "quote": "Net revenue\n$\n13,377"
-                }
-              },
-              {
-                "metric": "Gross margin",
-                "value": "54",
-                "unit": "percent",
-                "period": "Q3 2026",
-                "comparison_value": "52",
-                "comparison_period": "Q3 2025",
-                "reported_change": null,
-                "evidence": {
-                  "document_key": "official_ir:50e36827f339577a87ad816d",
-                  "quote": "Gross margin\n54\n%\n54\n%\n52\n%"
-                }
-              },
-              {
-                "metric": "Data Center Segment net revenue",
-                "value": "8546",
-                "unit": "USD_M",
-                "period": "Q3 2026",
-                "comparison_value": "4341",
-                "comparison_period": "Q3 2025",
-                "reported_change": null,
-                "evidence": {
-                  "document_key": "official_ir:50e36827f339577a87ad816d",
-                  "quote": "Data Center Segment\n$\n8,546"
-                }
-              },
-              {
-                "metric": "Total net revenue",
-                "value": "13377",
-                "unit": "USD_M",
-                "period": "Q3 2026",
-                "comparison_value": "9246",
-                "comparison_period": "Q3 2025",
-                "reported_change": null,
-                "evidence": {
-                  "document_key": "official_ir:50e36827f339577a87ad816d",
-                  "quote": "Total net revenue\n$\n13,377"
-                }
-              },
-              {
-                "metric": "Total operating income",
-                "value": "2832",
-                "unit": "USD_M",
-                "period": "Q3 2026",
-                "comparison_value": "1270",
-                "comparison_period": "Q3 2025",
-                "reported_change": null,
-                "evidence": {
-                  "document_key": "official_ir:50e36827f339577a87ad816d",
-                  "quote": "Total operating income\n$\n2,832"
-                }
-              },
-              {
-                "metric": "Free cash flow",
-                "value": "554",
-                "unit": "USD_M",
-                "period": "Q3 2026",
-                "comparison_value": "1530",
-                "comparison_period": "Q3 2025",
-                "reported_change": null,
-                "evidence": {
-                  "document_key": "official_ir:50e36827f339577a87ad816d",
-                  "quote": "Free cash flow\n$\n554"
-                }
-              }
-            ],
-            "guidance": [
-              {
-                "metric": "revenue",
-                "period": "Q4'26",
-                "guidance_type": "range",
-                "value": null,
-                "low": null,
-                "midpoint": 17000,
-                "high": null,
-                "unit": "USD_B",
-                "previous_low": null,
-                "previous_midpoint": null,
-                "previous_high": null,
-                "change": null,
-                "evidence": {
-                  "document_key": "official_ir:50e36827f339577a87ad816d",
-                  "quote": "For the fourth quarter of 2026, AMD expects revenue to be approximately $17 billion, plus or minus 3%."
-                }
-              }
-            ],
-            "cash_flow_and_capex": [
-              {
-                "metric": "Free cash flow",
-                "value": "554",
-                "unit": "USD_M",
-                "period": "Q3 2026",
-                "comparison_value": "1530",
-                "comparison_period": "Q3 2025",
-                "reported_change": null,
-                "evidence": {
-                  "document_key": "official_ir:50e36827f339577a87ad816d",
-                  "quote": "Free cash flow\n$\n554"
-                },
-                "metric_type": "standard_fcf",
-                "reconciliation": []
-              }
-            ],
-            "qa": [],
-            "market_consensus": [],
-            "quote_validation_issues": [],
-            "extraction_batch_count": 12,
-            "collection_status": {
-              "ir_retrieval_provider": "direct_ir",
-              "ir_retrieval_attempts": [
-                {
-                  "provider": "none",
-                  "ok": false,
-                  "seconds": 0.0,
-                  "documents": 0,
-                  "model": null
-                },
-                {
-                  "provider": "public_transcript",
-                  "ok": false,
-                  "seconds": 0.123,
-                  "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.earningscall.ai/stock/transcript/AMD-2026-Q3",
-                  "reason": "no_eligible_official_documents"
-                },
-                {
-                  "provider": "direct_ir",
-                  "ok": true,
-                  "seconds": 0.842,
-                  "documents": 7,
-                  "partial": false
-                },
-                {
-                  "provider": "public_transcript",
-                  "ok": false,
-                  "seconds": 0.099,
-                  "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.earningscall.ai/stock/transcript/AMD-2026-Q3"
-                }
-              ],
-              "ir_retrieval_last_at": "2026-11-18T02:32:38-05:00",
-              "gemini_ir_research_notes": [],
-              "gemini_ir_grounding": {},
-              "gemini_ir_rejected_unofficial_urls": [],
-              "source_manifest": {
-                "document_count": 7,
-                "kinds": {
-                  "other": 1,
-                  "financial_results": 5,
-                  "presentation": 1
-                },
-                "sources": {
-                  "sec_edgar": 1,
-                  "official_ir": 6
-                },
-                "has_primary_results": true,
-                "has_official_ir": true,
-                "has_transcript_or_qa": false,
-                "has_transcript_enrichment": false,
-                "has_financial_tables": false,
-                "has_performance_review": false,
-                "has_presentation": true
-              },
-              "last_collection_check_at": "2026-11-18T02:32:38-05:00",
-              "official_ir_checked_at": "2026-11-18T02:32:38-05:00",
-              "official_ir_check_count": 23,
-              "transcript_status": "NOT_FOUND_AFTER_RETRY",
-              "next_ir_retry_at": "2026-11-18T14:32:38-05:00"
-            },
-            "deterministic_validation_issues": [],
-            "deterministic_report_issues": []
-          }
-        },
-        "analysis": {
-          "payload": {
-            "investment_thesis": [
-              {
-                "signal": "Data Center segment revenue grew 97% year-over-year to $8.5B, driving total revenue up 45% year-over-year to $13,377M in Q3.",
-                "why_it_matters": "Demonstrates rapid expansion in core high-performance compute revenue, changing the near-term earnings power.",
-                "fact_basis": [
-                  "Total revenue of $13,377M up 45% year-over-year from $9,246M.",
-                  "Data Center segment revenue of $8.5 billion (or $8,546M), up 97% year-over-year."
-                ],
-                "inference": "The massive scaling in Data Center reflects strong adoption, though structural pricing power and specific mix drivers require further evidence.",
-                "confidence": "high"
-              }
-            ],
-            "earnings_power_bridge": {
-              "revenue_demand": [
-                "Total net revenue reached $13,377M for Q3'26, compared to $9,246M in Q3'25.",
-                "Data Center segment revenue was $8,546M (reported as $8.5 billion), up from $4,341M in Q3'25."
-              ],
-              "margin_unit_economics": [
-                "GAAP gross margin was 54% and non-GAAP gross margin was 56% for Q3'26, compared to 54% in Q2'26 and 52% (GAAP) / 54% (Non-GAAP) in Q3'25.",
-                "Gross profit rose to $7,210M from $4,780M year-over-year.",
-                "Operating income increased to $2,832M from $1,270M year-over-year."
-              ],
-              "cash_capital_intensity": [
-                "Free cash flow was $554M for Q3'26, down from $1,530M in Q3'25."
-              ]
-            },
-            "guidance_assessment": [
-              "For the fourth quarter of 2026, AMD expects revenue to be approximately $17 billion, plus or minus 3%."
-            ],
-            "demand_quality": [
-              "Evidence is insufficient to determine specific customer concentration, large-customer cohorts, or NRR/RPO breakdowns beyond aggregate segment growth."
-            ],
-            "qa_readthrough": [],
-            "competitive_value_chain": [
-              "Direct evidence is insufficient to conclude structural pricing power or control-point status despite strong segment revenue growth."
-            ],
-            "risks_and_disconfirming_evidence": [
-              "Free cash flow declined year-over-year to $554M despite higher operating income, pointing to potential working capital or capital intensity headwinds that require monitoring."
-            ],
-            "watch_items": [
-              "Monitor Q4'26 revenue delivery against the $17 billion guidance range.",
-              "Track future free cash flow conversion trends relative to operating income growth."
-            ],
-            "confidence": 85,
-            "telegram_draft": "AMD FY2026 Q3\n\n💡 投資結論與邏輯:\n• Data Center 業務強勁成長帶動整體營收規模擴大，營運表現反映出實質需求擴張。\n• 獲利水準隨營收規模顯著提升，但現金流表現與營收成長幅度存在落差，需持續追蹤資本密集度與現金轉換率。\n\n📊 關鍵數據與財測:\n• Q3 營收達 $13,377M，較去年同期成長 45%；Data Center 區塊營收達 $8,546M（約 $8.5B），年成長 97%。\n• Q3 GAAP 毛利率為 54%，Non-GAAP 毛利率為 56%；營業利益達 $2,832M，淨利達 $2,428M。\n• 現金流方面，Q3 自由現金流為 $554M，低於去年同期的 $1,530M。\n• 外部市場共識未納入，本報告不判定 Beat/Miss。\n• 下季財測：公司預期 Q4 營收約為 $17B，上下浮動 3%。\n\n🧭 營運動能與法說攻防:\n• 營運動能主要由 Data Center 區塊的大幅成長所驅動，毛利率維持相對穩定。\n• Research Packet 未提供經證實的 Q&A 逐字記錄，故不進行管理層問答攻防解讀。\n\n⚠️ 風險、反證與待驗證:\n• 自由現金流自去年同期的 $1,530M 下滑至 $554M，反映出營運規模擴大同時伴隨的資金佔用或資本支出增加風險。\n• 現階段數據尚不足以直接推論公司具備長期的定價能力或市場控制點。"
-          }
-        },
-        "audit": {
-          "payload": {
-            "overall_score": 85,
-            "unsupported_claims": [],
-            "numerical_errors": [],
-            "missing_material_points": [],
-            "causal_reasoning_errors": [],
-            "qa_interpretation_errors": [],
-            "accounting_guidance_errors": [],
-            "critical_issues": [
-              "deterministic_v4_gate:structure",
-              "deterministic_v4_gate:strong_claim"
-            ],
-            "pass": false,
-            "corrected_telegram_draft": "AMD FY2026 Q3\n\n1. 💡 投資結論與邏輯:\n• Data Center 業務強勁成長帶動整體營收規模擴大，營運表現反映出實質需求擴張。\n• 獲利水準隨營收規模顯著提升，但自由現金流與營業利益的落差顯示資本密集度或營運資金變動需持續追蹤。\n\n2. 📊 關鍵數據與財測:\n• Q3 營收達 $13,377M（年增 45%），Data Center 區塊營收達 $8,546M（年增 97%），反映高效能運算需求擴張，但具體產品組合與毛利率細節仍待更多驗證。\n• Q3 GAAP 毛利率為 54%，Non-GAAP 毛利率為 56%；營業利益達 $2,832M，淨利達 $2,428M，顯示規模經濟推升獲利，但結構性定價能力尚無直接證據。\n• Q3 自由現金流為 $554M，較去年同期之 $1,530M 下滑，反映營運擴張伴隨的資金佔用或資本支出影響。\n• 外部市場共識未納入，本報告不判定 Beat/Miss。\n• 下季財測：公司預期 Q4 營收約為 $17B，上下浮動 3%。\n\n3. 🧭 營運動能與法說攻防:\n• 營運動能主要由 Data Center 區塊的大幅成長所驅動，毛利率維持相對穩定。\n• Research Packet 未提供經證實的 Q&A 逐字記錄，故不進行管理層問答攻防解讀。\n\n4. ⚠️ 風險、反證與待驗證:\n• 自由現金流自去年同期的 $1,530M 下滑至 $554M，反映出營運規模擴大同時伴隨的資金佔用或資本支出增加風險。\n• 現階段數據尚不足以直接推論公司具備長期的定價能力或市場控制點。\n• 需持續監控 Q4 營收財測達成情況及現金流轉換率。",
-            "structure_errors": [
-              "missing_v4_sections:💡 投資結論與邏輯,📊 關鍵數據與財測,🧭 營運動能與法說攻防,⚠️ 風險、反證與待驗證"
-            ],
-            "bullet_format_errors": [],
-            "redundancy_errors": [],
-            "period_label_errors": [],
-            "interpretation_errors": [],
-            "customer_readthrough_errors": [],
-            "density_errors": [],
-            "numeric_provenance_errors": [],
-            "strong_claim_errors": [
-              "strong_claim_without_direct_evidence:pricing_power",
-              "strong_claim_without_direct_evidence:bottleneck_control"
-            ]
-          }
-        },
-        "revision_analysis": {
-          "payload": {
-            "investment_thesis": [
-              {
-                "signal": "Data Center segment revenue grew 97% year-over-year to $8,546M, driving total revenue up 45% year-over-year to $13,377M in Q3.",
-                "why_it_matters": "Demonstrates rapid expansion in core high-performance compute revenue, changing the near-term earnings power.",
-                "fact_basis": [
-                  "Total revenue of $13,377M up 45% year-over-year from $9,246M.",
-                  "Data Center segment revenue of $8,546M, up 97% year-over-year."
-                ],
-                "inference": "The massive scaling in Data Center reflects strong adoption, though structural pricing power and specific mix drivers require further evidence.",
-                "confidence": "high"
-              }
-            ],
-            "earnings_power_bridge": {
-              "revenue_demand": [
-                "Total net revenue reached $13,377M for Q3, compared to $9,246M in Q3 of the prior year.",
-                "Data Center segment revenue was $8,546M, up from $4,341M in the prior year period."
-              ],
-              "margin_unit_economics": [
-                "GAAP gross margin was 54% and non-GAAP gross margin was 56% for Q3, compared to 54% in Q2 and 52% (GAAP) / 54% (Non-GAAP) in the prior year period.",
-                "Gross profit rose to $7,210M from $4,780M year-over-year.",
-                "Operating income increased to $2,832M from $1,270M year-over-year."
-              ],
-              "cash_capital_intensity": [
-                "Free cash flow was $554M for Q3, down from $1,530M in the prior year period."
-              ]
-            },
-            "guidance_assessment": [
-              "For the fourth quarter, AMD expects revenue to be approximately $17 billion, plus or minus 3%."
-            ],
-            "demand_quality": [
-              "Evidence is insufficient to determine specific customer concentration, large-customer cohorts, or NRR/RPO breakdowns beyond aggregate segment growth."
-            ],
-            "qa_readthrough": [],
-            "competitive_value_chain": [
-              "Direct evidence is insufficient to conclude structural pricing power or control-point status despite strong segment revenue growth."
-            ],
-            "risks_and_disconfirming_evidence": [
-              "Free cash flow declined year-over-year to $554M despite higher operating income, pointing to potential working capital or capital intensity headwinds that require monitoring."
-            ],
-            "watch_items": [
-              "Monitor Q4 revenue delivery against the $17 billion guidance range.",
-              "Track future free cash flow conversion trends relative to operating income growth."
-            ],
-            "confidence": 85,
-            "telegram_draft": "AMD FY2026 Q3\n\n1. 💡 投資結論與邏輯:\n• 核心業務強勁擴張帶動整體營收與獲利顯著成長，營運表現反映出市場實際需求的增長。\n• 獲利水準隨規模擴大而提升，但現金流表現與營業利益存在落差，顯示資本密集度與資金變動仍需持續驗證。\n\n2. 📊 關鍵數據與財測:\n• Q3 營收達 $13,377M（年增 45%），Data Center 區塊營收達 $8,546M（年增 97%），顯示高效能運算需求擴張，但具體產品組合與單價細節仍待更多驗證。\n• Q3 GAAP 毛利率為 54%，Non-GAAP 毛利率為 56%；營業利益達 $2,832M，淨利達 $2,428M，顯示規模經濟推升獲利，但結構性定價能力尚無直接證據。\n• Q3 自由現金流為 $554M，較去年同期之 $1,530M 下滑，反映營運擴張伴隨的資金佔用或資本支出影響。\n• 外部市場共識未納入，本報告不判定 Beat/Miss。\n• 下季財測：公司預期 Q4 營收約為 $17B，上下浮動 3%。\n\n3. 🧭 營運動能與法說攻防:\n• 營運動能主要由 Data Center 區塊的大幅成長所驅動，毛利率維持相對穩定。\n• Research Packet 未提供經證實的 Q&A 逐字記錄，故不進行管理層問答攻防解讀。\n\n4. ⚠️ 風險、反證與待驗證:\n• 自由現金流自去年同期的 $1,530M 下滑至 $554M，反映出營運規模擴大同時伴隨的資金佔用或資本支出增加風險。\n• 現階段數據尚不足以直接推論公司具備長期的定價能力或市場控制點。\n• 需持續監控 Q4 營收財測達成情況及現金流轉換率。"
-          }
-        },
-        "revision_audit": {
-          "payload": {
-            "overall_score": 85,
-            "unsupported_claims": [],
-            "numerical_errors": [],
-            "missing_material_points": [],
-            "causal_reasoning_errors": [],
-            "qa_interpretation_errors": [],
-            "accounting_guidance_errors": [],
-            "critical_issues": [
-              "deterministic_v4_gate:structure",
-              "deterministic_v4_gate:strong_claim"
-            ],
-            "pass": false,
-            "corrected_telegram_draft": "AMD FY2026 Q3\n\n1. 💡 投資結論與邏輯:\n• 核心業務強勁擴張帶動整體營收與獲利顯著成長，營運表現反映出高效能運算需求的實際增長。\n• 獲利水準隨規模擴大而提升，但自由現金流與營業利益出現背離，顯示資本密集度與資金變動仍需持續追蹤。\n\n2. 📊 關鍵數據與財測:\n• Q3 營收 $13,377M（年增 45%），Data Center 區塊營收 $8,546M（年增 97%），反映高速運算需求擴張，但具體產品組合與單價細節仍待驗證。\n• Q3 GAAP 毛利率 54%，Non-GAAP 毛利率 56%；營業利益 $2,832M，淨利 $2,428M，顯示規模經濟推升獲利，但結構性定價能力尚無直接證據。\n• Q3 自由現金流 $554M，較去年同期 $1,530M 下滑，反映營運擴張伴隨的資金佔用或資本支出影響。\n• 外部市場共識未納入，本報告不判定 Beat/Miss。\n• 下季財測：公司預期 Q4 營收約為 $17B，上下浮動 3%。\n\n3. 🧭 營運動能與法說攻防:\n• 營運動能主要由 Data Center 區塊的大幅成長所驅動，毛利率維持相對穩定。\n• Research Packet 未提供經證實的 Q&A 逐字記錄，故不進行管理層問答攻防解讀。\n\n4. ⚠️ 風險、反證與待驗證:\n• 自由現金流自去年同期的 $1,530M 下滑至 $554M，反映出營運規模擴大同時伴隨的資金佔用或資本支出增加風險。\n• 現階段數據尚不足以直接推論公司具備長期的定價能力或市場控制點。\n• 需持續監控 Q4 營收財測達成情況及現金流轉換率。",
-            "structure_errors": [
-              "missing_v4_sections:💡 投資結論與邏輯,📊 關鍵數據與財測,🧭 營運動能與法說攻防,⚠️ 風險、反證與待驗證"
-            ],
-            "bullet_format_errors": [],
-            "redundancy_errors": [],
-            "period_label_errors": [],
-            "interpretation_errors": [],
-            "customer_readthrough_errors": [],
-            "density_errors": [],
-            "numeric_provenance_errors": [],
-            "strong_claim_errors": [
-              "strong_claim_without_direct_evidence:pricing_power",
-              "strong_claim_without_direct_evidence:bottleneck_control"
             ]
           }
         }
