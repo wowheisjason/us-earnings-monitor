@@ -1,0 +1,45 @@
+name: Optics delivery Credo Q2 FY27 optics ramp v1
+on:
+  push:
+    branches: [codex/optics-delivery-credo-q2fy27-optics-ramp-20261201-v1]
+    paths: [.github/workflows/optics-delivery-credo-q2fy27-optics-ramp-20261201-v1.yml]
+permissions:
+  contents: read
+concurrency:
+  group: optics-delivery-credo-q2fy27-optics-ramp-20261201-v1
+  cancel-in-progress: false
+jobs:
+  deliver:
+    if: github.run_attempt == 1
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send verified optics report
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python - <<'PY'
+          import os,json,urllib.request,base64
+          token=os.environ.get("TELEGRAM_BOT_TOKEN")
+          chat=os.environ.get("TELEGRAM_CHAT_ID")
+          if not token or not chat:
+              raise SystemExit("Telegram credentials unavailable")
+          message=base64.b64decode("QUnlhYnpgJroqIrph43lpKfpgLLlsZXvvZxDcmVkbyAyMDBHL2xhbmUgRFNQ5pS25YWl44CBU2lQaOWkmuWuouaItumHj+eUouiIh1plcm9GbGFw6KqN6K2JCgox77yJ6YeN5aSn6K6K5YyW5Y+K6YCa55+l55CG55SxCkNyZWRv77yITkFTREFROkNSRE/vvInlnKgyMDI2LzEyLzHnvo7lnIvmmYLplpPvvIjml6XmnKzmmYLplpMxMi8y77yJ55qEUTIgRlkyMDI35rOV6Kqq77yM6aaW5qyh56K66KqN77yaMjAwRy9sYW5l5YWJRFNQ5bey6KqN5YiX5pS25YWl44CB55+95YWJ5a2QUElD5q2j55Sx5aSa5YCL57WC56uv5a6i5oi26YCy6KGM6YeP55Si54is5Z2h77yM5LiUWmVyb0ZsYXDlhYnmqKHntYTlt7LlrozmiJAx5a625Li76KaBR1BV5L6b5oeJ5ZWG44CBMeWutuWkp+Wei2h5cGVyc2NhbGVy5Y+KMuWutm5lb2Nsb3Vk55qE6LOH5qC86KqN6K2J44CC6YCZ55Sx5YWI5YmN55qE55Si5ZOB5bGV56S677yP6Kit6KiI5bCO5YWl6Leo5Yiw54ef5pS244CB6YeP55Si5Y+K6KqN6K2J77yM6Laz5Lul5pS56K6K5YWJ5a245qWt5YuZ5pS25YWl6IiH56u254it5Yik5pa344CCCgoy77yJ5bey56K66KqN5LqL5a+mCuKAoiDkuovku7bmnJ/plpPvvJrmiKroh7MyMDI2LzEwLzMx55qERlkyMDI35LiK5Y2K5bm077yPUTLvvJvlhazlkYrlj4rms5Xoqqrml6XvvJoyMDI2LzEyLzHnvo7lnIvmmYLplpPjgIIK4oCiIFEy57i954ef5pS2NS40MDLlhITnvo7lhYPvvIzlraPlop4xMi44JeOAgeW5tOWinjEwMS41Je+8m1Ez57i954ef5pS25oyH5byVNi40NeKAkzYuNTXlhITnvo7lhYPjgILnuL3nh5/mlLblkKtBRUPjgIFyZXRpbWVy44CB5YWJ5a24562J77yM5LiN6IO95YWo5q245Zug5YWJ5a2444CCCuKAoiDnrqHnkIblsaTnqLHvvIzkuIrljYrlubTlt7Loqo3liJfpppbnrYYyMDBHL2xhbmXlhYlEU1DmlLblhaXvvJvnn73lhYnlrZBQSUPmraPnlLHlpJrlgIvntYLnq6/lrqLmiLbph4/nlKLniKzlnaHjgIIK4oCiIFplcm9GbGFw77yIWkbvvInlhYnmqKHntYToh6rkuIrlraPku6Xkvoblt7LlrozmiJAx5a625Li76KaBR1BV5L6b5oeJ5ZWG44CBMeWutmh5cGVyc2NhbGVy5Y+KMuWutm5lb2Nsb3Vk6KqN6K2J77yb5pyq5L6G5pW45a2j6aCQ6KiI5YaN5a6M5oiQMuWutmh5cGVyc2NhbGVy5Y+KNOWutm5lb2Nsb3Vk6KqN6K2J44CC5a6i5oi25pyq5YW35ZCN77yM5bey6KqN6K2J5LiN562J5pa85YWo6YOo5bey5aSn6YeP5Ye66LKo44CCCuKAoiBGWTIwMjflhYnlrbjmlLblhaXpoJDoqIjmiJDplbfpgL4xMOWAje+8m+euoeeQhuWxpOmgkOacn1pG5YWJ5a245ZyoRlkyMDI3IFE06YGU5YiwMTDlhITnvo7lhYPlubTljJbmlLblhaXopo/mqKHjgILpgJnmmK/mjIflvJXogIzpnZ7lr6bnuL7jgIIK4oCiIOWIneacn1pG5pS+6YeP5LulODAwR+eCuuS4u++8mzEuNlTpoJDoqIhGWTIwMjjlvLfli4HniKzlnaHjgIIK4oCiIENyZWRv5a6j56ix5YW2U2lQaCBEUjjku6Uy6aGG6Zu35bCE5a6M5oiQOOmAmumBk++8jOebuOi8g+WCs+e1sUVNTOaetuani+a4m+WwkTc1Jembt+WwhOaVuO+8m+mAmeaYr+WFrOWPuOaetuani+avlOi8g++8jOacque2k+eNqOeri+aIkOacrO+8j+iJr+eOh+mpl+itieOAggrlrpjmlrlTRUPvvJpodHRwczovL3d3dy5zZWMuZ292L0FyY2hpdmVzL2VkZ2FyL2RhdGEvMTgwNzc5NC8wMDAxNjI4MjgwMjYwNzY0NzMvY3JlZG9xMjIwMjdleC05OTEuaHRtCuWumOaWuUlS77yP5rOV6Kqq6YeN5pKt77yaaHR0cHM6Ly9pbnZlc3RvcnMuY3JlZG9zZW1pLmNvbS9vdmVydmlldy8K6YCQ5a2X56i/5Lqk5Y+J5qC45bCN77yaCmh0dHBzOi8vc3RvY2thbmFseXNpcy5jb20vc3RvY2tzL2NyZG8vdHJhbnNjcmlwdHMvNzQyMzU1LXEyLTIwMjcvCmh0dHBzOi8vd3d3LmludmVzdGluZy5jb20vbmV3cy90cmFuc2NyaXB0cy9lYXJuaW5ncy1jYWxsLXRyYW5zY3JpcHQtY3JlZG8tYmVhdHMtcTItMjAyNy1lc3RpbWF0ZXMtc2hhcmVzLXNsaWRlLTkzQ0gtNTA1OTk1MwoKM++8ieS+m+aHiemPiOiIh+ertueIremXnOS/ggrigKIgQ3JlZG/vvI9DUkRP77ya55u05o6l5Y+X55uK77yb5L6b5oeJ5YWJRFNQ44CBU2lQaCBQSUPjgIFaRuWPr+aPkuaLlOWFieaooee1hOOAgUFFQ++8j0FMQ+WPiui7n+mrlOmBmea4rOOAggrigKIg5Y6fRHVzdCBQaG90b25pY3PmioDooZPoiIflnJjpmorlt7LntI3lhaVDcmVkb++8jFNpUGjmlLblhaXlsaxDcmVkb+WQiOS9tealreWLmeOAggrigKIgTWFydmVsbO+8j01SVkzjgIFCcm9hZGNvbe+8j0FWR0/jgIFDaXNjby1BY2FjaWHvvI9DU0NP5Zyo5YWJRFNQ6IiH57O757Wx5pa55qGI56u254it77ybQ29oZXJlbnTvvI9DT0hS44CBTHVtZW50dW3vvI9MSVRF5Y+K5aSn5Z6L5YWJ5qih57WE5bug5ZyoUElD44CB6Zu35bCE44CB5qih57WE5bGk57Sa5Y+v6IO956u254it5oiW5LqS6KOc44CC5YWs5ZGK5pyq5o+Q5L6b5biC5Y2g6L2J56e744CCCuKAoiBHUFXkvpvmh4nllYbjgIFoeXBlcnNjYWxlcuOAgW5lb2Nsb3Vk44CB5pm25ZyT5Luj5bel44CB5bCB6KOd6IiH6Zu35bCE5L6b5oeJ5ZWG5Z2H5pyq5YW35ZCN77yM5LiN54yc5risTlZJRElB5oiW54m55a6a5Y+w5pel5L6b5oeJ5ZWG44CCCgo077yJ5ZCI55CG5o6o6KuWCjIwMEcvbGFuZSBEU1DmlLblhaXoiIflpJrlrqLmiLZTaVBo6YeP55Si6aGv56S6Q3JlZG/lt7Lot6jpgY7ml6nmnJ/pqZforYnpmo7mrrXvvJvlm5vlgIvlrozmiJDoqo3orYnnmoTlrqLmiLblj6/mlK/mkpBGWTIwMjfkuIvljYrlubQ4MDBHIFpG5pS25YWl54is5Z2h44CC6Iul5YW26aSY5YWt5YCL6KqN6K2J6IiHRlkyMDI4IDEuNlTlsI7lhaXmjInmnJ/okL3lr6bvvIzlhYnlrbjlj6/og73miJDngrpBRUPkuYvlpJbnmoTnrKzkuozmiJDplbflvJXmk47jgIIK5L2GWkbmmK/lj6/mj5Lmi5TlhYnmqKHntYTvvIzkuI3og73oppbngrpDUE/ph4/nlKLjgIJDcmVkb+eahE5QT++8j0NQWOWPiuWujOaVtOWFieW8leaTjuS7jeWxrOW+jOe6jOmWi+eZvOOAguWFqembt+WwhFNpUGjmnrbmp4voi6XmlL7ph4/vvIzlj6/og73pmY3kvY7llq7mqKHntYRFTUzmlbjph4/kuKbmj5Dpq5hDV+mbt+WwhOiIh1NpUGggUElD6ZyA5rGC77yM5L2G5bCa5LiN6IO95o6o6KuW5pW06auURU1M6ZyA5rGC5Y+N6L2J44CCCgo177yJ5oqV6LOH5qmf5pyD5Y+K6aKo6ZqqCuapn+acg++8mkNSRE/lhYnlrbjmlLblhaXnlLHlhYPku7bmk7Toh7PlrozmlbTmqKHntYTvvIzlrqLmiLboqo3orYnlop7liqDvvJtaRuW5tOWMljEw5YSE576O5YWD6Iul6JC95a+m77yM5pS25YWl57WE5ZCI6IiH56u254it5Zyw5L2N5pyD5piO6aGv5pS56K6K44CCU2lQaOaetuani+eahOmbt+WwhOaVuOa4m+WwkeWPr+iDveaUueWWhOaIkOacrOOAgeWKn+iAl+WPiuS+m+aHieW9iOaAp+OAggrpoqjpmqrvvJoxMOWEhOe+juWFg+eCuueuoeeQhuWxpOmgkOa4rO+8m1pG5Yid5pyf5q+b5Yip546H6LyD5L2O77yM566h55CG5bGk6aCQ5pyfUTPvvI9RNOeUouWTgee1hOWQiOWwh+Wjk+S9juavm+WIqe+8m1Ey5Zau5LiA5a6i5oi257SE5Y2g57i954ef5pS2NTAl77yM6ZuG5Lit5bqm6auY77yb5YWt5YCL5b6F6KqN6K2J5a6i5oi25Y+v6IO95bu26YGy5oiW5LiN5pS+6YeP77ybRU1M44CBTFBP44CB5YW25LuWU2lQaCBEU1Dlj4rmqKHntYTnq7bniK3lj6/og73lo5Plg7njgILmnKrmn6XljbPmmYLkvLDlgLzvvIzkuI3liKTmlrfmmK/lkKblt7Llj43mmKDjgIIKCjbvvInlvoXpqZforYnoiIfljrvph40K6L+96LmkWkblr6bpmpvlraPluqbmlLblhaXjgIExMOWEhOe+juWFg+W5tOWMlumWgOaqu+OAgeW3suiqjeitieWuouaItueahOmHj+eUouWHuuiyqOOAgeWFtumkmOWFreWutuiqjeitieOAgTIwMEcvbGFuZSBEU1Dmlbjph4/jgIFGWTIwMjggMS42VOavlOS+i+OAgVpG5q+b5Yip5pS55ZaE77yM5Lul5Y+KMumbt+WwhFNpUGjmnrbmp4vnmoTlr6bpmpvoia/njofoiIflhYnmupDkvpvmh4npj4jjgIIK5Y676YeN77yaUTEgRlkyMDI35bey5oqr6ZyyRlkyMDI35YWJ5a245pS25YWl6YC+NuWEhOe+juWFg+WPilNpUGjpppbnrYbmlLblhaXvvIzmnKzmrKHkuI3ph43loLHvvJvmlrDlop7nmoTmmK8yMDBHL2xhbmUgRFNQ5pS25YWl44CBU2lQaOWkmue1guerr+WuouaItumHj+eUouOAgeWbm+WAi+WujOaIkOiqjeitieiIh1pG5bm05YyWMTDlhITnvo7lhYPmmYLplpPpu57jgII=").decode("utf-8")
+          payload=json.dumps({"chat_id":chat,"text":message,"link_preview_options":{"is_disabled":True}},ensure_ascii=False).encode("utf-8")
+          req=urllib.request.Request("https://api.telegram.org/bot"+token+"/sendMessage",data=payload,headers={"Content-Type":"application/json"})
+          try:
+              with urllib.request.urlopen(req,timeout=30) as response:
+                  result=json.load(response)
+          except Exception:
+              raise SystemExit("Telegram delivery failed or unknown; do not retry blindly")
+          mid=result.get("result",{}).get("message_id")
+          if result.get("ok") is not True or type(mid) is not int or mid<=0:
+              raise SystemExit("Telegram receipt invalid")
+          receipt={"accepted":True,"message_id":mid,"event":"credo-q2fy27-optics-ramp-20261201","version":1}
+          with open("telegram-receipt.json","w") as f: json.dump(receipt,f)
+          print(json.dumps(receipt))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: optics-telegram-receipt-credo-q2fy27-optics-ramp-v1
+          path: telegram-receipt.json
