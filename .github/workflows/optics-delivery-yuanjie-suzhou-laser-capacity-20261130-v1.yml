@@ -1,0 +1,73 @@
+name: Optics delivery yuanjie suzhou laser capacity 20261130 v1
+on:
+  push:
+    branches: [codex/optics-delivery-yuanjie-suzhou-laser-capacity-20261130-v1]
+    paths: [.github/workflows/optics-delivery-yuanjie-suzhou-laser-capacity-20261130-v1.yml]
+permissions:
+  contents: read
+concurrency:
+  group: optics-delivery-yuanjie-suzhou-laser-capacity-20261130-v1
+  cancel-in-progress: false
+jobs:
+  deliver:
+    if: github.run_attempt == 1
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send verified optics report
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python - <<'PY'
+          import os,json,urllib.request
+          token=os.environ.get("TELEGRAM_BOT_TOKEN")
+          chat=os.environ.get("TELEGRAM_CHAT_ID")
+          if not token or not chat:
+              raise SystemExit("Telegram credentials unavailable")
+          message="""AI光通訊重大進展｜源杰科技蘇州雷射晶片擴產（事件日2026/11/30；公告日12/1）
+
+1）重大變化／達標原因
+源杰科技（688498.SH）董事會核准在蘇州新建高速半導體雷射晶片產線，投資上限人民幣12億元、建設期12個月。這是具董事會核准、金額與工期的實質擴產，不是展示；且投資上限約為公司2026年前三季營收16.09億元的74.6%（計算值），足以影響未來產能、資本負擔與競爭位置，達通知門檻。
+
+2）已確認事實
+• 項目以租賃廠房建設半導體雷射晶片產線，位於蘇州工業園區；目前僅「前期籌備」，仍須備案、環評、規劃及施工許可。12個月是預計建設期，未公布開工日、量產日、設計產能、良率或產品組合；不能視為已投產。
+• 12/2業績說明會的公司說法：現有70mW／100mW CW產品用於800G／1.6T矽光方案，100G EML用於400G／800G模組；CW與EML需求旺盛，InP等原料目前供應正常。此為管理層陳述，尚非獨立需求驗證，也未證明蘇州新線將如何分配CW與EML。
+• 舊事件背景（非本次新觸發）：11/14公司披露B客戶17.44億元（未稅）大功率雷射晶片訂單；客戶未公開，交付與收入認列受產能爬坡影響，不可猜測客戶或把訂單全數視為收入。
+
+官方公告（12/1）：https://static.cninfo.com.cn/finalpage/2026-12-01/1225696673.PDF
+上交所公告頁：https://www.sse.com.cn/assortment/stock/list/info/announcement/index.shtml?productId=688498
+12/2法說補充（證券時報，管理層引述）：https://www.stcn.com/article/detail/4363857.html
+
+3）受影響供應商／角色
+• 源杰科技（688498.SH）：InP高速／高功率雷射晶片供應商，直接受益與承擔擴產風險。
+• Coherent（COHR）、Lumentum（LITE）、三菱電機（6503.T）、住友電工（5802.T）：美日InP／雷射／光元件供應鏈的競爭或互補參照；本公告未揭露與其交易關係。
+• 聯亞（3081.TWO）、環宇-KY（4991.TWO）：台灣InP磊晶／光電晶片相關業者，僅屬間接需求與價格競爭曝險；未被公告列為供應商或客戶。
+CW外置雷射可搭配矽光／CPO；EML多用於可插拔模組，兩者架構不可混同。
+
+4）合理推論
+若許可、設備導入、良率及客戶認證順利，最快也須經建設與爬坡後才可能增加可售產能；租賃廠房可能縮短導入，但12個月不等於量產。新增供給可提高源杰交付能力並承接既有訂單，長期可能壓低進口替代市場的價格／交期溢價；短期則可能因折舊、利息、試產損耗與低利用率壓低毛利。上述影響取決於實際產品組合、認證與稼動率。
+
+5）投資機會與風險
+機會：源杰若把訂單能見度轉成合格量產，營收容量與客戶響應可改善；InP材料、MOCVD、測試及封裝需求可能受益，但供應商未具名，不能直接歸因。風險：資金來自自有資金、貸款或自籌，可能提高槓桿；多個同業同步擴產可能在2027–2029造成過剩與降價；另有許可延誤、良率、認證、客戶集中、地緣政治及CW／EML替代路線風險。未查即時估值，不判斷股價是否已反映。
+
+6）待驗證／追蹤
+追蹤備案與環評、開工及設備進場日、實際資本支出、月／年設計產能、CW與EML占比、良率、客戶認證、首批量產出貨與收入認列，以及InP基板／磊晶交期與價格。去重：已核對既有Telegram事件分支，未發現源杰／688498／本蘇州產線事件；這是版本1。未把11/14訂單重複當作新事件。"""
+          payload=json.dumps({"chat_id":chat,"text":message,"link_preview_options":{"is_disabled":True}}).encode()
+          req=urllib.request.Request("https://api.telegram.org/bot"+token+"/sendMessage",data=payload,headers={"Content-Type":"application/json"})
+          try:
+              with urllib.request.urlopen(req,timeout=30) as response:
+                  result=json.load(response)
+          except Exception:
+              raise SystemExit("Telegram delivery failed or unknown; do not retry blindly")
+          mid=result.get("result",{}).get("message_id")
+          if result.get("ok") is not True or type(mid) is not int or mid<=0:
+              raise SystemExit("Telegram receipt invalid")
+          receipt={"accepted":True,"message_id":mid,"event":"yuanjie-suzhou-laser-capacity-20261130","version":1}
+          with open("telegram-receipt.json","w") as f:
+              json.dump(receipt,f)
+          print(json.dumps(receipt))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: optics-telegram-receipt-yuanjie-suzhou-laser-capacity-20261130-v1
+          path: telegram-receipt.json
