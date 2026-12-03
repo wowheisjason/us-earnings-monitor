@@ -1,0 +1,46 @@
+name: Optics Telegram delivery - STMicro PICadvanced v1
+on:
+  push:
+    branches: [codex/optics-delivery-stmicro-picadvanced-acquisition-20261203-v1]
+    paths: [.github/workflows/optics-delivery-stmicro-picadvanced-acquisition-20261203-v1.yml]
+permissions:
+  contents: read
+concurrency:
+  group: optics-delivery-stmicro-picadvanced-acquisition-20261203-v1
+  cancel-in-progress: false
+jobs:
+  deliver:
+    if: github.run_attempt == 1
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send verified optics report
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python - <<'PY'
+          import os,json,urllib.request
+          token=os.environ.get("TELEGRAM_BOT_TOKEN")
+          chat=os.environ.get("TELEGRAM_CHAT_ID")
+          if not token or not chat:
+              raise SystemExit("Telegram credentials unavailable")
+          message="AI光通訊重大進展｜STMicroelectronics 收購 PICadvanced\n事件鍵：stmicro-picadvanced-acquisition-20261203｜版本1\n\n1) 重大變化與門檻\n2026/12/3，STMicroelectronics（NYSE: STM；Euronext Paris: STMPA）簽約收購葡萄牙 PICadvanced，預計2026年底前完成、仍待慣常交割條件。這不是展示或一般合作：ST明確把既有300mm矽光子／BiCMOS量產平台延伸到PIC與EIC設計、光學封裝開發、電光驗證、測試及快速原型，服務模式可由純晶圓代工擴至完整ASIC光引擎方案，涵蓋可插拔、NPO與CPO，足以改變其競爭定位，達通知門檻。\n\n2) 已確認事實\n【新事實】ST已簽署收購協議；價格、PICadvanced營收、訂單與客戶未披露；公告日與事件日均為2026/12/3；預計交割日為2026年底前，而非已完成收購。PICadvanced成立於2014年，具PIC/EIC設計、光學封裝、電光驗證、測試與原型能力；雙方此前已有矽光子開發合作。\n【既有背景，非本次新量產】ST的PIC100與B55X在法國Crolles以300mm晶圓製造。ST於2026/3/9稱PIC100已進入領先超大規模客戶的量產，支援800G／1.6T，並計畫2027年產能增至逾4倍，擴產由客戶長期產能預留承諾支撐。ST於2026/7/23管理層指引資料中心營收2026年逾10億美元、2027年在現有動能與合作持續下逾20億美元；這是公司整體資料中心指引，不能歸因於本收購。\n\n3) 供應鏈與競爭關係\n直接受益者為STM：由SiPh/BiCMOS製造平台向設計導入、封裝開發、驗證與量產工業化延伸；PICadvanced為未上市標的。AWS是ST先前已公開的PIC100合作方及多年商業合作客戶，但本次公告未稱AWS是此交易或新增方案客戶，不作推定。\nGlobalFoundries（GFS）與Tower Semiconductor（TSEM）屬矽光子／SiGe foundry平台比較對象；Marvell（MRVL）、Coherent（COHR）、Lumentum（LITE）與Broadcom（AVGO）在光引擎、光元件或交換／連接方案不同層級競爭或互補。沒有證據顯示任何客戶因此轉單。\n本交易屬矽光子設計／封裝／驗證能力整合，不能推論InP、EML或CW雷射短缺，也不代表SiPh全面取代EML；外部雷射與光元件仍視架構而定。\n\n4) 合理推論\n若交割與整合順利，ST可縮短客戶由設計選型、原型、驗證到300mm量產的週期，提高平台黏著度與單案價值量，並以「純foundry至完整ASIC」覆蓋更多客戶。營收傳導較可能先見於設計服務、驗證與新design-in，再取決於800G／1.6T模組及後續NPO/CPO認證量產；本公告沒有可量化增量營收或毛利，因此不得把2027指引上修歸因於交易。\n\n5) 投資機會與風險\n機會：STM在已有量產、擴產承諾與資料中心客戶基礎上補齊下游設計與工業化能力，競爭差異化增強；對只提供單點設計或foundry服務者形成壓力。互補供應商仍可能受益於更多光引擎design-in。\n風險：收購價格與標的財務未公開、交易尚未交割；人才整合、客戶認證、量產良率、CPO導入時程與客戶自研皆可能延後變現。若2027擴產快於需求，折舊與利用率會壓迫毛利；完整方案也可能與既有模組或設計夥伴競合。未查即時估值，不宣稱已反映或低估。\n\n6) 待驗證／追蹤\n追蹤正式交割與合併範圍、PICadvanced營收與客戶揭露、首個完整ASIC光引擎design win、800G／1.6T驗證與出貨、PIC100利用率及2027逾4倍產能落實、PIC100 TSV/NPO/CPO由開發轉為認證與量產、資料中心營收與毛利貢獻。\n\n去重：已查既有光通訊投遞分支；未見本事件或PICadvanced既有版本。既有ST 2026/10/29財報事件為不同里程碑。本次為首次通知。\n\n官方收購公告（2026/12/3 PDF）：\nhttps://newsroom.st.com/wp-content/uploads/2026/12/C3429C-Dec-3-2026-ST-to-acquire-PICadvanced-PR_FINAL-FOR-PUBLICATION.pdf\n官方PIC100量產／擴產（2026/3/9）：\nhttps://newsroom.st.com/media-center/press-item.html/t4761.html\n官方Q2資料中心營收指引（2026/7/23）：\nhttps://newsroom.st.com/media-center/press-item.html/c3403.html\n交叉驗證 Reuters（2026/12/3）：\nhttps://www.reuters.com/business/stmicro-to-buy-portugals-picadvanced-bolster-silicon-photonics-ai-2026-12-03/"
+          payload=json.dumps({"chat_id":chat,"text":message,"link_preview_options":{"is_disabled":True}}).encode()
+          req=urllib.request.Request("https://api.telegram.org/bot"+token+"/sendMessage",data=payload,headers={"Content-Type":"application/json"})
+          try:
+              with urllib.request.urlopen(req,timeout=30) as response:
+                  result=json.load(response)
+          except Exception:
+              raise SystemExit("Telegram delivery failed or unknown; do not retry blindly")
+          mid=result.get("result",{}).get("message_id")
+          if result.get("ok") is not True or type(mid) is not int or mid<=0:
+              raise SystemExit("Telegram receipt invalid")
+          receipt={"accepted":True,"message_id":mid,"event":"stmicro-picadvanced-acquisition-20261203","version":1}
+          with open("telegram-receipt.json","w") as f:
+              json.dump(receipt,f)
+          print(json.dumps(receipt))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: optics-telegram-receipt-stmicro-picadvanced-acquisition-20261203-v1
+          path: telegram-receipt.json
