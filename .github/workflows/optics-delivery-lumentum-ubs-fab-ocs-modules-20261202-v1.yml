@@ -1,0 +1,48 @@
+name: Optics Telegram delivery - Lumentum UBS update v1
+on:
+  push:
+    branches: [codex/optics-delivery-lumentum-ubs-fab-ocs-modules-20261202-v1]
+    paths: [.github/workflows/optics-delivery-lumentum-ubs-fab-ocs-modules-20261202-v1.yml]
+permissions:
+  contents: read
+concurrency:
+  group: optics-delivery-lumentum-ubs-fab-ocs-modules-20261202-v1
+  cancel-in-progress: false
+jobs:
+  deliver:
+    if: github.run_attempt == 1
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send verified optics report
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python - <<'PY'
+          import os,json,urllib.request
+          token=os.environ.get("TELEGRAM_BOT_TOKEN")
+          chat=os.environ.get("TELEGRAM_CHAT_ID")
+          if not token or not chat:
+              raise SystemExit("Telegram credentials unavailable")
+          message="AI光通訊重大進展｜Lumentum 雷射產出、OCS 與模組客戶採用同步轉強\n事件鍵：lumentum-ubs-fab-ocs-modules-20261202｜版本1\n\n1) 重大變化與門檻\nLumentum（NASDAQ: LITE）執行長在2026/12/2 UBS會議披露三項新營運證據：雷射晶圓廠實際產出高於2–3個月前預期，涵蓋NVIDIA scale-up雷射、pump laser與EML；單一大型OCS客戶的內部供應份額正被Lumentum大幅取代；最大模組客戶採購量創公司歷來新高，第二客戶因安全／供應確定性轉向Lumentum並降低中國供應。這些不是展示，分別涉及有效產能、具名終端應用及實質客戶採用，足以改變2027–2028營收與競爭地位判斷，達通知門檻。\n\n2) 已確認事實\n• 事件日2026/12/2；Marvell於12/3以Form 425提交逐字稿。以下均為管理層說法，非客戶獨立確認。\n• 公司稱各雷射產品線產出超過預期，晶圓廠表現高於2–3個月前估計，帶來2027、2028年較多近端上行空間；但未揭露wafer starts、良率、顆數、ASP、產能增幅或新增營收，因此不能量化。\n• 公司明確列出NVIDIA scale-up雷射、pump laser及EML。NVIDIA早於2026/3/2官方確認非獨家多年合作、數十億美元採購承諾及未來先進雷射產能權；本次新資訊是Lumentum稱相關雷射產出優於內部預期，不是新增訂單。\n• OCS：一名未具名大型客戶已有內部供應；Lumentum稱正積極取得份額、可能拿到絕大多數份額。沒有客戶或第三方驗證，亦未披露出貨量／金額。\n• 模組：公司稱最大客戶採購量為歷來最高；第二客戶在僅兩家供應商的帳戶中，基於安全與供應確定性轉向Lumentum、降低中國供應。兩客戶均未具名，不能猜測。\n• 「sold out」是相對當時估計的晶圓廠容量；產出提高代表Lumentum自身有效供給優於原估，不等於整條InP／EML鏈短缺，也不代表需求轉弱。\n\n官方SEC/Marvell逐字稿（提交日2026/12/3）：\nhttps://investor.marvell.com/sec-filings/all-sec-filings/content/0001104659-26-133996/tm2630233d8_425.htm\nNVIDIA官方合作公告（2026/3/2）：\nhttps://nvidianews.nvidia.com/news/nvidia-announces-strategic-partnership-with-lumentum-to-develop-state-of-the-art-optics-technology\n\n3) 受影響供應鏈\nLumentum（LITE）為直接受益者：InP雷射、EML、pump laser、光模組及MEMS OCS。NVIDIA（NVDA）是已公開先進雷射合作／採購方，但OCS與兩個模組客戶身分未公開。Marvell（MRVL）為待完成交易的收購方；交割前兩家公司仍獨立。Coherent（COHR）、Broadcom（AVGO）及客戶自研供應在雷射、模組、OCS或平台層競爭／互補；目前沒有具名競爭者失單證據。中國模組供應商只可判斷在一個未具名帳戶受壓，不能外推全市場。\n\n4) 合理推論\n若較高產出可持續、產品合格率與需求／價格不變，Lumentum可把既有需求更快轉成出貨，改善固定成本吸收與毛利；OCS及模組份額提升可擴大營收與客戶黏著度。客戶要求board／tray級turnkey光學平台，也支持Marvell數位訊號鏈與Lumentum光元件整合的商業邏輯。成立條件包括產出改善不是短期產品組合效應、客戶採用轉為可重複訂單、併購獲批且不引發多源化。EML、外置CW雷射、可插拔模組、NPO/CPO與OCS用途不同，不能混為同一量產路線。\n\n5) 投資機會與風險\n機會催化劑：LITE後續財報量化雷射出貨／毛利、OCS份額及模組客戶貢獻；NVIDIA合作轉為認列；第二模組客戶擴大量；晶圓廠良率與合格產出續升。\n風險：所有新營運證據仍是管理層定性說法；無產能、訂單或營收數字；客戶集中、內部供應反攻、價格壓力、模組低毛利歷史、供應鏈安全政策變化、產能過剩及Marvell交易監管／整合風險。未查即時價格，不判斷已反映或低估。\n\n6) 待驗證與去重\n追蹤wafer starts、良率、合格雷射顆數、EML／pump／CW產品組合、NVIDIA採購轉出貨、OCS收入與外部／內部份額、兩個模組客戶的季度量、毛利及客戶確認。可存取的既有11/2通知涵蓋第二筆NPO／CPO逾50億美元承諾與併購條款；12/2 Marvell財報通知涵蓋800G／1.6T及scale-up光學指引。本次新增的是Lumentum 12/2首次披露的晶圓廠產出改善、NVIDIA產品線及OCS／模組客戶採用，並非同稿重刊。"
+          if len(message) > 4096:
+              raise SystemExit("Telegram message too long")
+          payload=json.dumps({"chat_id":chat,"text":message,"link_preview_options":{"is_disabled":True}}).encode()
+          req=urllib.request.Request("https://api.telegram.org/bot"+token+"/sendMessage",data=payload,headers={"Content-Type":"application/json"})
+          try:
+              with urllib.request.urlopen(req,timeout=30) as response:
+                  result=json.load(response)
+          except Exception:
+              raise SystemExit("Telegram delivery failed or unknown; do not retry blindly")
+          mid=result.get("result",{}).get("message_id")
+          if result.get("ok") is not True or type(mid) is not int or mid<=0:
+              raise SystemExit("Telegram receipt invalid")
+          receipt={"accepted":True,"message_id":mid,"event":"lumentum-ubs-fab-ocs-modules-20261202","version":1}
+          with open("telegram-receipt.json","w") as f:
+              json.dump(receipt,f)
+          print(json.dumps(receipt))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: optics-telegram-receipt-lumentum-ubs-fab-ocs-modules-20261202-v1
+          path: telegram-receipt.json
