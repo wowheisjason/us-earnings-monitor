@@ -1,0 +1,45 @@
+name: Optics delivery JCET XDIPE 3.2T v1 send
+on:
+  push:
+    branches: [codex/optics-delivery-jcet-xdipe-3p2t-deliveries-20261203-v1]
+    paths: [.github/workflows/optics-delivery-jcet-xdipe-3p2t-deliveries-20261203-v1-send.yml]
+permissions:
+  contents: read
+concurrency:
+  group: optics-delivery-jcet-xdipe-3p2t-deliveries-20261203-v1-send
+  cancel-in-progress: false
+jobs:
+  deliver:
+    if: github.run_attempt == 1
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send verified optics report
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python - <<'PY'
+          import os,json,urllib.request
+          token=os.environ.get("TELEGRAM_BOT_TOKEN")
+          chat=os.environ.get("TELEGRAM_CHAT_ID")
+          if not token or not chat:
+              raise SystemExit("Telegram credentials unavailable")
+          message="AI光通訊重大進展｜長電科技3.2T光引擎由樣品驗證推進至三客戶多批次交付\n事件／公告日：2026/12/3；大規模量產日：未公布。\n\n1) 重大變化與門檻\n長電科技（JCET，上海600584）在自辦APDC大會表示，XDIPE-B 2.5D光電封裝已向3家「頭部客戶」完成多款、多批次3.2T光引擎封裝交付。相較公司2026/8官方說法仍為客戶系統驗證、尚無大規模量產及實際業績，這是從樣品／驗證推進到多客戶重複交付的新里程碑，足以提高其在AI光引擎封裝的競爭地位，達通知門檻；但不等於終端CPO交換器量產或重大營收。\n\n2) 已確認事實\n• 2026/12/3，JCET發布XDIPE光電集成封裝平台。XDIPE-B採RDL中介層2.5D架構，面向NPO、CPO；公司應用事業部張小平稱已為3家未具名客戶完成多款、多批次3.2T光引擎封裝交付，並共同開發6.4T。\n• XDIPE-F（FC 2D）相關產品進入小批量生產；XDIPE-D（D2W 3D）與多家客戶開發6.4T／7.2T；XDIPE-H仍內部開發。不同路線與成熟度不可混為一談。\n• 官方2026半年報稱矽光引擎僅「完成客戶樣品交付並通過驗證」；8/21業績說明會又明確稱客戶產品仍在算力中心系統驗證，尚未大規模量產及產生實際業績。此次沒有披露顆數、訂單額、ASP、良率、營收認列或量產時程。\n證據層級：3.2T交付為公司管理層公開說法，兩家媒體現場報導互相印證表述，但沒有客戶具名確認。\n\n3) 供應鏈與競爭\n• JCET（600584.SS）：OSAT／光電異質整合封裝，直接受益者。\n• 台積電（2330.TW／TSM）的COUPE、日月光投控（3711.TW／ASX，含矽品）及Amkor（AMKR）：先進光電封裝競爭者；目前無證據顯示JCET取得其既有客戶或市占。\n• 光引擎／光模組廠與交換器ASIC／xPU業者是潛在客戶或互補夥伴，客戶未公開，禁止猜測。此事件不代表InP、EML或CW雷射供應短缺，也不代表可插拔光模組被CPO取代。\n\n4) 合理推論\n多客戶、多批次較單次樣品更能支持製程可重複與客戶導入，但仍可能是工程批或NRE，不是量產證據。若3家客戶完成系統級可靠性與光學測試並轉為量產，2027年後先進封裝營收組合與產能利用率可能改善；毛利能否受益取決於良率、主動對準／光測成本、價格與出貨規模。6.4T／7.2T只屬開發管線。\n\n5) 投資機會與風險\n機會：量產轉單可提高JCET在中國AI光互連封裝的卡位與客戶黏著；後續催化劑是具名客戶認證、量產訂單、收入揭露及光測產能啟用。\n風險：交付可能仍為低量工程批；客戶系統驗證延後、CPO部署慢於可插拔方案、良率／散熱／可靠性未達標、光學測試與耦合成本侵蝕毛利，以及競爭者擴產。未查即時估值，不判斷股價是否反映。\n\n6) 待驗證／追蹤\n追蹤3.2T出貨顆數與季度收入、三客戶量產資格、量產與營收認列日、良率及光測產能；6.4T／7.2T首次流片／認證／量產；終端交換器或AI資料中心客戶的獨立確認。\n\n官方半年報（2026/8/21）：\nhttps://static.cninfo.com.cn/finalpage/2026-08-21/1225487900.PDF\n官方上證業績說明會（2026/8/21）：\nhttps://roadshow.sseinfo.com/activityDetails/40462\n香港科技園官方活動頁（2026/12/3）：\nhttps://www.hkstp.org/en/park-life/news-and-events\n現場報導（證券時報，2026/12/3）：\nhttps://www.stcn.com/article/detail/4365807.html\n現場報導（每日經濟新聞，2026/12/3）：\nhttps://www.nbd.com.cn/articles/2026-12-03/4667597.html\n\n去重：未發現同事件／版本既有分支；已排除既有Lumentum、ST／PICadvanced與聯亞通知，及本次佳凌證據不足候選。"
+          payload=json.dumps({"chat_id":chat,"text":message,"link_preview_options":{"is_disabled":True}}).encode()
+          req=urllib.request.Request("https://api.telegram.org/bot"+token+"/sendMessage",data=payload,headers={"Content-Type":"application/json"})
+          try:
+              with urllib.request.urlopen(req,timeout=30) as response:
+                  result=json.load(response)
+          except Exception:
+              raise SystemExit("Telegram delivery failed or unknown; do not retry blindly")
+          mid=result.get("result",{}).get("message_id")
+          if result.get("ok") is not True or type(mid) is not int or mid<=0:
+              raise SystemExit("Telegram receipt invalid")
+          receipt={"accepted":True,"message_id":mid,"event":"jcet-xdipe-3p2t-deliveries-20261203","version":1}
+          with open("telegram-receipt.json","w") as f: json.dump(receipt,f)
+          print(json.dumps(receipt))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: optics-telegram-receipt-jcet-xdipe-3p2t-20261203-v1
+          path: telegram-receipt.json
