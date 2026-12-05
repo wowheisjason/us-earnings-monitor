@@ -1,0 +1,45 @@
+name: Optics delivery Calin V-groove CPO small-volume shipments v1
+on:
+  push:
+    branches: [codex/optics-delivery-calin-vgroove-cpo-small-volume-shipments-20261203-v1]
+    paths: [.github/workflows/optics-delivery-calin-vgroove-cpo-small-volume-shipments-20261203-v1.yml]
+permissions:
+  contents: read
+concurrency:
+  group: optics-delivery-calin-vgroove-cpo-small-volume-shipments-20261203-v1
+  cancel-in-progress: false
+jobs:
+  deliver:
+    if: github.run_attempt == 1
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send verified optics report
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python - <<'PY'
+          import os,json,urllib.request,base64
+          token=os.environ.get("TELEGRAM_BOT_TOKEN")
+          chat=os.environ.get("TELEGRAM_CHAT_ID")
+          if not token or not chat:
+              raise SystemExit("Telegram credentials unavailable")
+          message=base64.b64decode("QUnlhYnpgJroqIrph43lpKfpgLLlsZXvvZzkvbPlh4wgQ1BPIFYtZ3Jvb3ZlIOmAmumBjuS4reWci+WuouaItuiqjeitieS4pumWi+Wni+Wwj+aJuemHj+WHuuiyqAoKMe+8iemHjeWkp+iuiuWMluWPiumAmuefpemWgOaquwrkvbPlh4znp5HmioDvvIg0OTc2LlRX77yJ5pa8MjAyNi8xMi8z5rOV6Kqq5pyD5Y+K5pyD5b6M6Kqq5piO77yM6YGL55So5qih6YCg546755KD6KO95L2c55qE55+95YWJ5a2QVuWei+a6neanve+8iFYtZ3Jvb3Zl77yJ5bey6YCa6YGO5LiA5a625Lit5ZyL5YWJ6YCa6KiK57O757Wx5bug6KqN6K2J5Lim6ZaL5aeL5bCP5om56YeP5Ye66LKo77yb5Y+w54Gj44CB5q2Q576O5a6i5oi25LuN5Zyo6KqN6K2J44CC6YCZ5piv55Sx5qij5ZOB77yP6YCB5qij6Leo5YWl44CM5a6i5oi26KqN6K2J77yL5ZWG5qWt5Ye66LKo44CN55qE6YeM56iL56KR77yM5LiU566h55CG5bGk6KaP5YqDMjAyN+W5tOaKleWFpee0hOaWsOWPsOW5ozHlhITlhYNDUE/oqK3lgpnvvIzotrPku6XmlLnororkvbPlh4zlnKjnn73lhYnlrZDooqvli5XlhYnlrbjlhYPku7bnmoTnq7bniK3kvY3nva7vvIzpgZTpgJrnn6XploDmqrvjgILkuovku7bpppbmrKHlhazplovml6XngroyMDI2LzEyLzPvvJvoqo3orYnlrozmiJDoiIflr6bpmpvlh7rosqjotbflp4vml6XmnKrmiqvpnLLjgIIKCjLvvInlt7Lnorroqo3kuovlr6YK4oCiIOeUouWTge+8j+majuaute+8muWFrOWPuOeoseS7peaooemAoOeOu+eSg+eUn+eUouefveWFieWtkFYtZ3Jvb3Zl6IiH56ic6Y+h77yb5bey5ZCR5Y+w54Gj44CB5Lit5ZyL5Y+K5q2Q576O5a6i5oi26YCB5qij44CC5Lit5ZyL5a6i5oi25bey6YCa6YGO6KqN6K2J5Lim5bCP5om56YeP5Ye66LKo77yM5Y+w54Gj6IiH5q2Q576O5LuN5Zyo6KqN6K2J44CC5a6i5oi25ZCN56ix44CB6KiC5Zau6YeR6aGN44CB5pW46YeP44CBQVNQ44CB5Lqk5pyf5Y+K5bey6KqN5YiX54ef5pS25Z2H5pyq5YWs6ZaL44CCCuKAoiDos4fmnKzmlK/lh7rvvJrokaPkuovplbfnqLEyMDI35bm0Q1BP55u46Zec6Kit5YKZ5oqV6LOH57SE5paw5Y+w5bmjMeWEhOWFg++8m+aVtOmrlOaWsOS6i+alreaKleizh+e0hDPlhITlhYPvvIzkuKbogIPmha4yMDI35bm05Lit5Lul5Y+v6L2J5YK15oiW54++5aKe5Yuf6LOHNeWEhOiHszEw5YSE5YWD44CC5Lul5LiK5Z2H54K6566h55CG5bGk6KiI55Wr77yM5LiN5piv5bey5oqV5YWl5a+m57i+44CCCuKAoiDnh5/pgYvln7rmupbvvJrlrpjmlrnms5Xoqqros4fmlpnpoa/npLrvvIwyMDI25bm05YmN5LiJ5a2j54ef5pS2ODE4LDk0MuWNg+WFg+OAgeeHn+alrea3qOaQjTMzNCw3NTnljYPlhYPjgIHnqIXlvozmt6jmkI0yODcsNDQ55Y2D5YWD44CC566h55CG5bGk56ixMjAyNuW5tOOAjOWJjeeeu+aWsOS6i+alreOAjee0hOWNoOeHn+aUtjEwJe+8jDIwMjflubTnm67mqJnlgI3lop7oh7PntIQyMCXvvJvkvYbmraTliIbpoZ7lkIzmmYLlkKvntIXlpJbnt5rjgIHnhKHkurrmqZ/oiIdDUE/vvIzkuI3og73oppbngrpDUE/llq7njajljaDmr5TmiJboqILllq7jgIIK4oCiIOWFrOWPuOWumOaWueizh+aWmeeiuuiqjeacrOasoeazleiqquaXpeacn+WPiuWwh+OAjOefveWFieWtkOmXnOmNteWFg+S7tkNQT+OAjeWIl+eCukFJ6KaW6Ka65oeJ55So77yb6KqN6K2J44CB5Ye66LKo6IiH5oqV6LOH5pW45a2X5L6G6Ieq6JGj5LqL6ZW35Zyo5rOV6Kqq77yP5pyD5b6M55qE5YWs6ZaL6Kqq5piO77yM5Lim55Sx5pmC5aCx44CBTW9uZXlESuOAgeiyoeioiuW/q+WgseS4ieWutuWQjOacn+WgseWwjuS6pOWPieaguOWwjeOAggoK5a6Y5pa55L6G5rqQ77yaCuS9s+WHjOaKleizh+S6uuiqquaYjuacg+mggemdou+8iDIwMjYvMTIvM+azleiqquizh+aWmeWFpeWPo++8ie+8mmh0dHBzOi8vd3d3LmNhbGluLmNvbS50dy90dy9pbnZlc3RvcnMvZ292ZXJuL3ByZXNlbnRhdGlvbgpUREND5rOV6Kqq5rS75YuV77yP5YWs6ZaL6LOH6KiK5YWl5Y+j77yaaHR0cHM6Ly9pcnBsYXRmb3JtLnRkY2MuY29tLnR3L2lyL2V2ZW50L2xpc3Q/bWF4PTIwJm9mZnNldD0xMgrkvbPlh4zph43lpKfoqIrmga/vvI9NT1BT5YWl5Y+j77yaaHR0cHM6Ly93d3cuY2FsaW4uY29tLnR3L3R3L2ludmVzdG9ycy9pdGVtLzIK5Lqk5Y+J5qC45bCN77yaCuaZguWgse+8mmh0dHBzOi8vd3d3Lm1vbmV5bGluay5jb20udHcvUmVhbHRpbWVOZXdzL05ld3NDb250ZW50LmFzcHg/UFU9MTAwMiZTTj02Mzc5NTEyMDAxCk1vbmV5RErvvJpodHRwczovLzU4NTB3ZWIubW9uZXlkai5jb20vei96Zi96dWZ6VklQX0UzMjVBRjNELTI3NDMtNDUxRS05NkNFLUNCREJBQTlDOUI4Ql9FXy5kamh0bQrosqHoqIrlv6vloLHvvJpodHRwczovL29yZy10b2RheS5saW5lLWFwcHMuY29tL3R3L3YzL2FydGljbGUvOG5qa01CawoKM++8ieWPl+W9semfv+S+m+aHieWVhuiIh+inkuiJsgrigKIg5L2z5YeM77yIVFdTRTo0OTc277yJ77ya55u05o6l5Y+X55uK6ICF77yb6KeS6Imy5piv55+95YWJ5a2Q77yPQ1BP5bCB6KOd5Lit55qE57K+5a+G6KKr5YuV5YWJ5a245bCN5rqW6IiH6ICm5ZCI5YWD5Lu25L6b5oeJ5ZWG44CCVi1ncm9vdmXnlKjmlrzlhYnnupbpmaPliJflrprkvY3vvIznqJzpj6HnlKjmlrzlhYnot6/ogKblkIjjgIIK4oCiIOmAmeS4jeaYr0luUOejiuaZtuOAgUVNTO+8j0NX6Zu35bCE44CBUElD44CB5YWJ5byV5pOO44CBODAwR++8jzEuNlTlhYnmqKHntYTmiJbkuqTmj5vlmajlh7rosqjvvJvlj6rog73oppbngrrlhbbkuIrmuLjlsIHoo53ogKblkIjlrZDlhYPku7bnmoTllYbmpa3mjqHnlKjjgIIK4oCiIOS4reWci+WuouaItuacquWFt+WQje+8m+S4jeW+l+aOqOa4rOeCuueJueWumuaooee1hOW7oOOAgeS6pOaPm+WZqOW7oOaIlkFJ6LOH5paZ5Lit5b+D5a6i5oi244CC5LiK5ri4546755KD44CB5qih5YW344CB6Kit5YKZ5L6b5oeJ5ZWG5Y+K55u05o6l56u254it6ICF5Lqm5pyq5oqr6Zyy44CCCgo077yJ5ZCI55CG5o6o6KuWCuWuouaItuiqjeitieiIh+Wwj+aJuemHj+WHuuiyqOmZjeS9juS9s+WHjOeUseWCs+e1seWFieWtuOi3qOWFpeefveWFieWtkOS+m+aHiemPiOeahOizh+agvOmiqOmaqu+8m+iLpTIwMjflubTnj77mnInlrqLmiLbmlL7ph4/jgIHlj7DngaPvvI/mrZDnvo7oqo3orYnovYnngrroqILllq7vvIzovIPpq5jnsr7luqbnlKLlk4HntYTlkIjlj6/og73mlLnlloTnh5/mlLbntZDmp4voiIfmr5vliKnvvIzkuKblsI3omafmkI3nuK7muJvmnInmlL7lpKfmlYjmnpzjgILmiJDnq4vmop3ku7bmmK/lh7rosqjph4/jgIHoia/njofjgIFBU1DoiIfoqK3lgpnnqLzli5XnjoflnYfog73kuIrljYfjgIIK5Y+N6K2J5piv55uu5YmN5rKS5pyJ6YeR6aGN44CB5pW46YeP44CB6YCf546H5oiW57WC56uv5p625qeL6LOH5paZ77yb5bCP5om56YeP5Y+v6IO95YOF54K65L2O54ef5pS26Kmm6YeP55Si77yM5LiN6IO96K2J5piOQ1BP5YWJ5byV5pOO5bey6YeP55Si44CB5LiN6IO96YCj57WQ5Yiw5Lu75L2V5pyq5YW35ZCNaHlwZXJzY2FsZXLvvIzkuZ/kuI3og73mjqjoq5ZJblDjgIFFTUzmiJbmlbTpq5TlhYnpgJroqIrpj4jnn63nvLrjgIIKCjXvvInmipXos4fmqZ/mnIPoiIfpoqjpmqoK5qmf5pyD77yP5YKs5YyW5YqR77ya5Lit5ZyL5a6i5oi26YeN6KSH6KiC5Zau6IiH5pS+6YeP44CB5Y+w54Gj5Y+K5q2Q576O5a6i5oi26KqN6K2J5a6M5oiQ44CBQ1BP6Kit5YKZ5a+m6Zqb5Yiw5L2N44CB5pyI54ef5pS26IiH5q+b5Yip5pS55ZaE44CB5YWs5Y+45YiG5ouG5o+t6ZyyQ1BP5pS25YWl44CCCumiqOmaqu+8muioguWWruWfuuacn+iIh0FTUOacquefpeOAgeiiq+WLleWFg+S7tuitsOWDueWKm+aciemZkOOAgemHj+eUouiJr+eOh+iIh+WFiee6luWwjea6luWFrOW3ruOAgeertuWTgeabv+S7o+OAgeWWruS4gOS4reWci+WuouaItumbhuS4reOAgTHlhITlhYNDUE/os4fmnKzmlK/lh7rlm57mlLbmnJ/jgIE15YSE6IezMTDlhITlhYPli5/os4fnmoTnqIDph4vvvI/osqHli5nmiJDmnKzvvIzku6Xlj4rnrqHnkIblsaTmiorlpJrpoIXmlrDmpa3li5nlkIjkvbXoqIjlhaUyMCXnm67mqJnjgILmnKrmn6XljbPmmYLogqHlg7nvvIzkuI3liKTmlrfluILloLTmmK/lkKblt7Llj43mmKDjgIIKCjbvvInlvoXpqZforYnoiIfkuIvkuIDmraUK6L+96Lmk5a6i5oi26IiH55Si5ZOB5p625qeL44CB5Ye66LKo5Zau5L2N77yPQVNQ77yP5Lqk5pyf44CBQ1BP5Zau542o54ef5pS26IiH5q+b5Yip44CB6YeP55Si6Imv546H44CBMjAyN+W5tOioreWCmeaOoeizvOiIh+eovOWLleOAgeWPsOeBo++8j+atkOe+juiqjeitiee1kOaenO+8jOS7peWPiuaYr+WQpuWPluW+l+WPr+i+qOitmOeahDgwMEfvvI8xLjZU77yPMy4yVOW5s+WPsOioguWWruOAggoK5Y676YeN77ya5bey5p+l5pei5pyJR2l0SHVi6YCa55+l5YiG5pSv6IiH5o+Q5Lqk77yM5pyq55m854++Q2FsaW7vvI/kvbPlh4zvvI80OTc277yPVi1ncm9vdmXlkIzkuovku7bvvJtBZWhy77yPT3BlbkxpZ2h077yIbWVzc2FnZV9pZD02OTjvvInoiIdKQ0VUIFhESVBF77yIbWVzc2FnZV9pZD03MDbvvInmmK/kuI3lkIzph4znqIvnopHjgILmnKzmrKHkuovku7bpjbVjYWxpbi12Z3Jvb3ZlLWNwby1zbWFsbC12b2x1bWUtc2hpcG1lbnRzLTIwMjYxMjAz77yM54mI5pysMeOAguWOu+mHjemZkOaWvOWPr+WtmOWPlueahOWIhuaUr+OAgeaPkOS6pOiIh+aXouacieaUtuaTmu+8jOS4jeWuo+eosea2teiTi+S4jeWPr+WPluW+l+att+WPsuOAgg==").decode("utf-8")
+          payload=json.dumps({"chat_id":chat,"text":message,"link_preview_options":{"is_disabled":True}},ensure_ascii=False).encode("utf-8")
+          req=urllib.request.Request("https://api.telegram.org/bot"+token+"/sendMessage",data=payload,headers={"Content-Type":"application/json"})
+          try:
+              with urllib.request.urlopen(req,timeout=30) as response:
+                  result=json.load(response)
+          except Exception:
+              raise SystemExit("Telegram delivery failed or unknown; do not retry blindly")
+          mid=result.get("result",{}).get("message_id")
+          if result.get("ok") is not True or type(mid) is not int or mid<=0:
+              raise SystemExit("Telegram receipt invalid")
+          receipt={"accepted":True,"message_id":mid,"event":"calin-vgroove-cpo-small-volume-shipments-20261203","version":1}
+          with open("telegram-receipt.json","w") as f: json.dump(receipt,f)
+          print(json.dumps(receipt))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: optics-telegram-receipt-calin-vgroove-cpo-small-volume-shipments-v1
+          path: telegram-receipt.json
