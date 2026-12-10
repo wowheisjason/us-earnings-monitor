@@ -1,0 +1,82 @@
+name: Deliver Ciena AI optical backlog and pluggables v1
+on:
+  push:
+    branches: [codex/optics-delivery-ciena-ai-optical-backlog-pluggables-supply-20261210-v1]
+    paths: [.github/workflows/optics-delivery-ciena-ai-optical-backlog-pluggables-supply-20261210-v1.yml]
+permissions:
+  contents: read
+concurrency:
+  group: optics-delivery-ciena-ai-optical-backlog-pluggables-supply-20261210-v1
+  cancel-in-progress: false
+jobs:
+  deliver:
+    if: github.run_attempt == 1
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send verified optics report
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python - <<'PY'
+          import os,json,urllib.request
+          token=os.environ.get("TELEGRAM_BOT_TOKEN")
+          chat=os.environ.get("TELEGRAM_CHAT_ID")
+          if not token or not chat:
+              raise SystemExit("Telegram credentials unavailable")
+          message="""AI光通訊重大進展｜Ciena AI-WAN／800ZR量產與訂單（公告日：2026/12/10；事件期：FY2026截至2026/10/31）
+
+1）重大變化與通知門檻
+Ciena（NYSE: CIEN）新增可核實的商業證據：RLS Hyper-Rail在正式供貨前已獲3家hyperscaler逾5億美元訂單；WaveLogic 6 Nano、800ZR／ZR+已進入量產爬坡，年度可插拔光學收入連續第2年倍增。這不是展示或送樣，而是具名客戶類型、訂單金額、量產與收入成長里程碑，足以提高FY2027–2028營收可見度並強化其AI資料中心跨站互連／AI-WAN競爭地位。
+
+2）已確認事實
+• FY2026營收64.665億美元、年增35.6%；Q4營收17.976億美元、年增33%。雲端供應商收入年增74%、占全年49%；RLS與Waveserver收入各增逾50%，pluggables收入連續第2年倍增。
+• 公司稱WaveLogic 6 Extreme為目前唯一商用部署的單波長1.6T coherent方案，FY2026新增64名客戶；WaveLogic 6 Nano已量產。此為公司宣稱，非獨立市占驗證。
+• 管理層於12/10法說表示：3家hyperscaler在RLS Hyper-Rail預計FY2027 Q1正式供貨前下單逾5億美元；FY2026年末積壓109億美元，交付延伸至2028，客戶承諾至2029。
+• FY2027指引為營收86億美元±2億（中位數年增33%）、調整後毛利率46%±1ppt、營業利益率27%±1ppt、資本支出3.0–3.5億美元。相較9/16「至少增30%、積壓逾100億」的預告，真正新增幅度是營收基準由約83–84億提高到86億；不是整筆積壓首次揭露。
+• Q4新增2份長期供應協議，投入約3.6億美元鎖定額外供應；RLS平均交期仍4–5季，瓶頸包括pump與陶瓷封裝，供需預計2028前不平衡。這只證明Ciena特定BOM／系統供應受限，不能外推整條InP、EML或CPO鏈全面缺貨。
+• Vesta 200 CPO／NPO與1.6T Coherent-Lite尚未貢獻收入，管理層僅預期FY2028起開始貢獻；本事件主體是coherent line system與可插拔光學，不是CPO量產。
+
+3）受影響供應商與競爭關係
+• CIEN：直接受益，垂直整合WaveLogic coherent DSP、電光與line system；AI-WAN、800ZR／ZR+及RLS訂單為直接曝險。
+• Cisco／Acacia（NASDAQ: CSCO）、Nokia（HEL:NOKIA；NYSE:NOK ADR）、Marvell（NASDAQ: MRVL）：在coherent DSP、pluggable與光傳輸系統構成競爭或生態互補，Ciena量產與客戶擴張提高競爭門檻。
+• Coherent（NYSE: COHR）、Lumentum（NASDAQ: LITE）及日系陶瓷／pump廠可能受整體需求帶動，但Ciena未公開本案供應商，不能推定訂單歸屬；亦不能把800ZR coherent架構等同短距1.6T EML或CPO外置CW雷射。
+
+4）合理推論
+若逾5億美元Hyper-Rail訂單按FY2027 Q1 GA後交付、LTAs確實釋出料件，積壓可轉為FY2027–2028收入；量產中的800ZR／ZR+與WaveLogic 6 Extreme有望同時拉高系統、pluggable及服務收入。毛利改善仍取決於供應成本、產品組合、重新定價與良率；86億美元為管理層指引，不是已認列收入。
+
+5）投資機會與風險
+機會：CIEN享有直接營收與份額催化；coherent DSP、光元件與陶瓷封裝供應鏈若獲具名訂單可間接受益。風險：兩大客戶占Q4／全年收入42%／38%；供應交期可能延後認列；109億美元積壓存在取消、重排與價格風險；Q4有1.28億美元非現金存貨減損，顯示舊平台汰換成本；Cisco、Nokia、Marvell與新架構競爭；FY2028 CPO／NPO仍有認證與時程風險。未查即時股價，不判斷已反映或低估。
+
+6）待驗證／追蹤
+追蹤Hyper-Rail GA後實際出貨與收入、逾5億美元訂單交付節奏、RLS交期是否低於4季、額外供應協議對H2 FY2027營收與毛利的貢獻、800ZR／ZR+季度收入與市占的獨立證據、Vesta 200／Coherent-Lite能否在FY2028由驗證轉量產。hyperscaler與零組件供應商均未具名，不猜測。
+
+去重：已比對現有optics delivery分支，未見此Ciena事件鍵；9月Investor Forum既有指引已扣除，僅續報12/10新增訂單、量產與供應證據。
+
+官方IR（12/10）：
+https://investor.ciena.com/news/news-details/2026/Ciena-Reports-Fiscal-Fourth-Quarter-2026-and-Year-End-Financial-Results/
+SEC簡報（12/10）：
+https://www.sec.gov/Archives/edgar/data/936395/000162828026078279/ex9922026q4earningsprese.htm
+9/16官方基準：
+https://s25.q4cdn.com/550667411/files/content_files/Ciena_2026_Investor_Forum_Highlights_FINAL.pdf
+法說逐字稿補充（12/10）：
+https://stockanalysis.com/stocks/cien/transcripts/727779-q4-2026/"""
+          payload=json.dumps({"chat_id":chat,"text":message,"link_preview_options":{"is_disabled":True}},ensure_ascii=False).encode("utf-8")
+          req=urllib.request.Request("https://api.telegram.org/bot"+token+"/sendMessage",data=payload,headers={"Content-Type":"application/json"})
+          try:
+              with urllib.request.urlopen(req,timeout=30) as response:
+                  result=json.load(response)
+          except Exception:
+              raise SystemExit("Telegram delivery failed or unknown; do not retry blindly")
+          mid=result.get("result",{}).get("message_id")
+          if result.get("ok") is not True or type(mid) is not int or mid<=0:
+              raise SystemExit("Telegram receipt invalid")
+          receipt={"accepted":True,"message_id":mid,"event":"ciena-ai-optical-backlog-pluggables-supply-20261210","version":1}
+          with open("telegram-receipt.json","w") as f:
+              json.dump(receipt,f)
+          print(json.dumps(receipt))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: optics-telegram-receipt-ciena-ai-optical-backlog-pluggables-supply-20261210-v1
+          path: telegram-receipt.json
