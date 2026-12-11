@@ -3366,7 +3366,7 @@
       "status": "needs_human_review",
       "report_version": 1,
       "last_analyzed_document_count": 1,
-      "updated_at": "2026-12-10T21:41:09-05:00",
+      "updated_at": "2026-12-10T23:27:05-05:00",
       "collection_status": {
         "source_manifest": {
           "document_count": 2,
@@ -3731,7 +3731,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-10T21:41:09-05:00",
+      "updated_at": "2026-12-10T23:27:05-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -4029,7 +4029,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-10T21:41:09-05:00",
+      "updated_at": "2026-12-10T23:27:05-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -4340,7 +4340,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-10T21:41:09-05:00",
+      "updated_at": "2026-12-10T23:27:05-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -4574,7 +4574,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-10T21:41:09-05:00",
+      "updated_at": "2026-12-10T23:27:05-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -4725,7 +4725,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-10T21:41:09-05:00",
+      "updated_at": "2026-12-10T23:27:05-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -5174,7 +5174,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-10T21:41:09-05:00",
+      "updated_at": "2026-12-10T23:27:05-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -5331,7 +5331,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-10T21:41:09-05:00",
+      "updated_at": "2026-12-10T23:27:05-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -5405,7 +5405,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-10T21:41:09-05:00",
+      "updated_at": "2026-12-10T23:27:05-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -5481,7 +5481,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-10T21:41:09-05:00",
+      "updated_at": "2026-12-10T23:27:05-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -5631,7 +5631,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-10T21:41:09-05:00",
+      "updated_at": "2026-12-10T23:27:05-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -5782,7 +5782,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-10T21:41:09-05:00",
+      "updated_at": "2026-12-10T23:27:05-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -5856,7 +5856,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-10T21:41:09-05:00",
+      "updated_at": "2026-12-10T23:27:05-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -6020,7 +6020,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-10T21:41:09-05:00",
+      "updated_at": "2026-12-10T23:27:05-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -6484,7 +6484,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-10T21:41:09-05:00",
+      "updated_at": "2026-12-10T23:27:05-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -6562,7 +6562,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-10T21:41:09-05:00",
+      "updated_at": "2026-12-10T23:27:05-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -6635,7 +6635,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-10T21:41:09-05:00",
+      "updated_at": "2026-12-10T23:27:05-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -6707,7 +6707,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-10T21:41:09-05:00",
+      "updated_at": "2026-12-10T23:27:05-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -6783,7 +6783,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-10T21:41:09-05:00",
+      "updated_at": "2026-12-10T23:27:05-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -7078,7 +7078,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-10T21:41:09-05:00",
+      "updated_at": "2026-12-10T23:27:05-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -7156,7 +7156,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-10T21:41:09-05:00",
+      "updated_at": "2026-12-10T23:27:05-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -7317,7 +7317,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-10T21:41:09-05:00",
+      "updated_at": "2026-12-10T23:27:05-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -7466,7 +7466,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-10T21:41:09-05:00",
+      "updated_at": "2026-12-10T23:27:05-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -7542,7 +7542,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-10T21:41:09-05:00",
+      "updated_at": "2026-12-10T23:27:05-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -7617,7 +7617,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-10T21:41:09-05:00",
+      "updated_at": "2026-12-10T23:27:05-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -7693,7 +7693,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-10T21:41:09-05:00",
+      "updated_at": "2026-12-10T23:27:05-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -7770,7 +7770,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-10T21:41:09-05:00",
+      "updated_at": "2026-12-10T23:27:05-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -7845,7 +7845,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-10T21:41:09-05:00",
+      "updated_at": "2026-12-10T23:27:05-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -7922,7 +7922,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-10T21:41:09-05:00",
+      "updated_at": "2026-12-10T23:27:05-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -8075,7 +8075,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-10T21:41:09-05:00",
+      "updated_at": "2026-12-10T23:27:05-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -8492,7 +8492,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-10T21:41:09-05:00",
+      "updated_at": "2026-12-10T23:27:05-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -8635,7 +8635,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-10T21:41:09-05:00",
+      "updated_at": "2026-12-10T23:27:05-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -85113,6 +85113,1836 @@
               }
             ]
           }
+        },
+        "v5_evidence_repair_v3_30": {
+          "payload": {
+            "cards": [
+              {
+                "unit_id": "official_ir:1a319c704db498a1df7b6a39#structured",
+                "card_type": "fact",
+                "topic": "demand_revenue",
+                "fact_class": "objective_fact",
+                "statement": "Revenue from contract with customer excluding assessed tax was $3,155.2M for Q3.",
+                "materiality_candidate": 5,
+                "quote": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax, value: 3155.2",
+                "metric": "Revenue",
+                "value": "3155.2",
+                "unit": "usd",
+                "metric_type": "revenue",
+                "card_id": "c1:official_ir:1a319c704db498a1df7b6a39#structured",
+                "document_key": "official_ir:1a319c704db498a1df7b6a39",
+                "source": "official_ir",
+                "provenance": "primary_or_official",
+                "position": 0,
+                "evidence": {
+                  "document_key": "official_ir:1a319c704db498a1df7b6a39",
+                  "quote": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax, value: 3155.2"
+                }
+              },
+              {
+                "unit_id": "official_ir:1a319c704db498a1df7b6a39#structured",
+                "card_type": "fact",
+                "topic": "margin_unit_economics",
+                "fact_class": "objective_fact",
+                "statement": "Gross profit was $1,667.3M for Q3.",
+                "materiality_candidate": 4,
+                "quote": "us-gaap:GrossProfit, value: 1667.3",
+                "metric": "Gross Profit",
+                "value": "1667.3",
+                "unit": "usd",
+                "metric_type": "gross_profit",
+                "card_id": "c2:official_ir:1a319c704db498a1df7b6a39#structured",
+                "document_key": "official_ir:1a319c704db498a1df7b6a39",
+                "source": "official_ir",
+                "provenance": "primary_or_official",
+                "position": 0,
+                "evidence": {
+                  "document_key": "official_ir:1a319c704db498a1df7b6a39",
+                  "quote": "us-gaap:GrossProfit, value: 1667.3"
+                }
+              },
+              {
+                "unit_id": "official_ir:1a319c704db498a1df7b6a39#structured",
+                "card_type": "fact",
+                "topic": "demand_revenue",
+                "fact_class": "objective_fact",
+                "statement": "Operating income was $643.9M for Q3.",
+                "materiality_candidate": 4,
+                "quote": "us-gaap:OperatingIncomeLoss, value: 643.9",
+                "metric": "Operating Income",
+                "value": "643.9",
+                "unit": "usd",
+                "metric_type": "operating_income",
+                "card_id": "c3:official_ir:1a319c704db498a1df7b6a39#structured",
+                "document_key": "official_ir:1a319c704db498a1df7b6a39",
+                "source": "official_ir",
+                "provenance": "primary_or_official",
+                "position": 0,
+                "evidence": {
+                  "document_key": "official_ir:1a319c704db498a1df7b6a39",
+                  "quote": "us-gaap:OperatingIncomeLoss, value: 643.9"
+                }
+              },
+              {
+                "unit_id": "official_ir:1a319c704db498a1df7b6a39#structured",
+                "card_type": "fact",
+                "topic": "demand_revenue",
+                "fact_class": "objective_fact",
+                "statement": "Net income was $693.1M for Q3.",
+                "materiality_candidate": 4,
+                "quote": "us-gaap:NetIncomeLoss, value: 693.1",
+                "metric": "Net Income",
+                "value": "693.1",
+                "unit": "usd",
+                "metric_type": "net_income",
+                "card_id": "c4:official_ir:1a319c704db498a1df7b6a39#structured",
+                "document_key": "official_ir:1a319c704db498a1df7b6a39",
+                "source": "official_ir",
+                "provenance": "primary_or_official",
+                "position": 0,
+                "evidence": {
+                  "document_key": "official_ir:1a319c704db498a1df7b6a39",
+                  "quote": "us-gaap:NetIncomeLoss, value: 693.1"
+                }
+              }
+            ],
+            "processed_unit_ids": [
+              "official_ir:1a319c704db498a1df7b6a39#structured"
+            ],
+            "replace_only_invalid_cards": true
+          }
+        },
+        "v5_extract_batch_31": {
+          "payload": {
+            "processed_unit_ids": [
+              "official_ir:8da413dcf49b443af6f7186e#u1",
+              "official_ir:8da413dcf49b443af6f7186e#u2"
+            ],
+            "cards": [
+              {
+                "unit_id": "official_ir:8da413dcf49b443af6f7186e#u1",
+                "card_type": "fact",
+                "topic": "other",
+                "fact_class": "objective_fact",
+                "statement": "The number of shares of common stock of the registrant outstanding as of November 24, 2026 was 878.2 million.",
+                "materiality_candidate": 3,
+                "quote": "The number of shares of common stock of the registrant outstanding as of November 24, 2026 was 878.2 million.",
+                "metric": "common stock shares outstanding",
+                "value": "878.2",
+                "unit": "million",
+                "period": "November 24, 2026"
+              },
+              {
+                "unit_id": "official_ir:8da413dcf49b443af6f7186e#u2",
+                "card_type": "fact",
+                "topic": "cash_capex",
+                "fact_class": "objective_fact",
+                "statement": "Marvell returned $761.6 million to stockholders in the nine months ended October 31, 2026 through $600.0 million in repurchases of shares and $161.6 million in cash dividends.",
+                "materiality_candidate": 3,
+                "quote": "We returned $761.6 million to stockholders in the nine months ended October 31, 2026 through $600.0 million in repurchases of shares of our common stock and$161.6 million in cash dividends.",
+                "metric": "capital returned to stockholders",
+                "value": "761.6",
+                "unit": "USD $M",
+                "period": "nine months ended October 31, 2026"
+              },
+              {
+                "unit_id": "official_ir:8da413dcf49b443af6f7186e#u2",
+                "card_type": "fact",
+                "topic": "cash_capex",
+                "fact_class": "objective_fact",
+                "statement": "Cash and cash equivalents were $3.9 billion at October 31, 2026, an increase of $1.3 billion compared to $2.6 billion at January 31, 2026.",
+                "materiality_candidate": 4,
+                "quote": "Our cash and cash equivalents were $3.9 billion at October 31, 2026, which were $1.3 billion higher than our balance at January 31,2026 of $2.6 billion.",
+                "metric": "cash and cash equivalents",
+                "value": "3.9",
+                "unit": "USD $B",
+                "period": "October 31, 2026",
+                "comparison_value": "2.6",
+                "comparison_period": "January 31, 2026",
+                "reported_change": "1.3 billion higher"
+              }
+            ]
+          }
+        },
+        "v5_extract_batch_32": {
+          "payload": {
+            "processed_unit_ids": [
+              "official_ir:8da413dcf49b443af6f7186e#u3",
+              "official_ir:8da413dcf49b443af6f7186e#u4"
+            ],
+            "cards": [
+              {
+                "unit_id": "official_ir:8da413dcf49b443af6f7186e#u4",
+                "card_type": "risk",
+                "topic": "risk",
+                "fact_class": "objective_fact",
+                "statement": "Macroeconomic uncertainty and unfavorable conditions in Data Center and Communications markets may cause fluctuations in revenue growth or financial results.",
+                "materiality_candidate": 3,
+                "quote": "Unfavorable or uncertain conditions in the Data Center and Communications markets may cause fluctuations in our rate of revenue growth or financial results."
+              },
+              {
+                "unit_id": "official_ir:8da413dcf49b443af6f7186e#u4",
+                "card_type": "risk",
+                "topic": "risk",
+                "fact_class": "objective_fact",
+                "statement": "AI-related data center deployments may face slower adoption due to labor shortages, supply chain bottlenecks, power and water procurement constraints, permitting delays, and community opposition.",
+                "materiality_candidate": 3,
+                "quote": "AI-related data center deployment may happen more slowly than our customers or the market anticipate if developers face labor shortages, supply chain bottlenecks, power and water procurement constraints, permitting delays, and heightened community opposition to proposed data center projects."
+              }
+            ]
+          }
+        },
+        "v5_extract_batch_33": {
+          "payload": {
+            "processed_unit_ids": [
+              "official_ir:8da413dcf49b443af6f7186e#u5",
+              "official_ir:8da413dcf49b443af6f7186e#u6"
+            ],
+            "cards": [
+              {
+                "unit_id": "official_ir:8da413dcf49b443af6f7186e#u5",
+                "card_type": "risk",
+                "topic": "risk",
+                "fact_class": "objective_fact",
+                "statement": "Federal restrictions on data center development and AI infrastructure buildout could delay or limit customer deployments and reduce demand.",
+                "materiality_candidate": 3,
+                "quote": "ve called for federalrestrictions on data center development and the broader AI infrastructure buildout, which, if enacted, could delay or limit our customers' data center deployments and reducedemand for our products."
+              },
+              {
+                "unit_id": "official_ir:8da413dcf49b443af6f7186e#u6",
+                "card_type": "risk",
+                "topic": "risk",
+                "fact_class": "objective_fact",
+                "statement": "Sales are concentrated, with two customers representing 10% or more of net revenue and the top ten customers representing 82% of net revenue for fiscal 2026.",
+                "materiality_candidate": 4,
+                "quote": "duringfiscal 2026, there were two customers (one distributor and one direct customer) whose revenues represented 10% or more of total net revenue. In addition, net revenue from ourten (10) largest customers, inclusive of our distributor and direct customers, represented 82% of our total net revenue for fiscal 2026."
+              }
+            ]
+          }
+        },
+        "v5_extract_batch_34": {
+          "payload": {
+            "processed_unit_ids": [
+              "official_ir:8da413dcf49b443af6f7186e#u7",
+              "official_ir:8da413dcf49b443af6f7186e#u8"
+            ],
+            "cards": [
+              {
+                "unit_id": "official_ir:8da413dcf49b443af6f7186e#u7",
+                "card_type": "risk",
+                "topic": "risk",
+                "fact_class": "objective_fact",
+                "statement": "Customer concentration and consolidation could increase exposure to particular customers or reduce total demand, while large customers developing their own semiconductor solutions could result in a loss of business.",
+                "materiality_candidate": 3,
+                "quote": "mong our customers, or their end customers, could increase ourcustomer concentration with a particular customer or reduce total demand as the combined entities reevaluate their business and consolidate their suppliers."
+              },
+              {
+                "unit_id": "official_ir:8da413dcf49b443af6f7186e#u8",
+                "card_type": "risk",
+                "topic": "risk",
+                "fact_class": "objective_fact",
+                "statement": "Macroeconomic conditions, inflation, tariffs, and trade tensions may negatively impact customer demand, lead to order cancellations, and disrupt supply chains.",
+                "materiality_candidate": 3,
+                "quote": "Customer demand for our products may be impacted by weak macroeconomic conditions, inflation, stagflation, recessionary or lower-growth environments, high or risinginterest rates, equity market volatility or other negative economic factors in the U.S. or other nations."
+              }
+            ]
+          }
+        },
+        "v5_extract_batch_35": {
+          "payload": {
+            "processed_unit_ids": [
+              "official_ir:8da413dcf49b443af6f7186e#u9",
+              "official_ir:84d122ffe7c86afa958902d9#u1"
+            ],
+            "cards": [
+              {
+                "unit_id": "official_ir:8da413dcf49b443af6f7186e#u9",
+                "card_type": "risk",
+                "topic": "risk",
+                "fact_class": "objective_fact",
+                "statement": "Customers typically purchase via purchase orders rather than long-term commitments and may cancel or defer orders on short notice without significant penalty, leading to forecasting difficulties and potential excess inventory.",
+                "materiality_candidate": 3,
+                "quote": "We typically sell products pursuant to purchase orders rather than long-term purchase commitments. Some of our customers have, and others may in the future, cancel ordefer purchase orders on short notice without incurring a significant penalty."
+              },
+              {
+                "unit_id": "official_ir:84d122ffe7c86afa958902d9#u1",
+                "card_type": "fact",
+                "topic": "demand_revenue",
+                "fact_class": "objective_fact",
+                "statement": "Q3 net revenue reached a record $3.155 billion, growing 52% year-on-year and beating the guidance midpoint by $5.2 million.",
+                "materiality_candidate": 5,
+                "metric": "Net revenue",
+                "value": "3.155",
+                "unit": "billion",
+                "period": "Q3 FY2027",
+                "reported_change": "52% year-on-year",
+                "metric_type": "other",
+                "quote": "Q3 Net Revenue: $3.155 billion, a new record, grew by 52% year-on-year"
+              },
+              {
+                "unit_id": "official_ir:84d122ffe7c86afa958902d9#u1",
+                "card_type": "fact",
+                "topic": "margin_unit_economics",
+                "fact_class": "objective_fact",
+                "statement": "Q3 gross margin was 52.8% on a GAAP basis and 58.4% on a non-GAAP basis.",
+                "materiality_candidate": 4,
+                "metric": "Gross margin",
+                "value": "52.8",
+                "unit": "%",
+                "period": "Q3 FY2027",
+                "metric_type": "other",
+                "quote": "Q3 Gross Margin: 52.8% GAAP gross margin; 58.4% non-GAAP gross margin"
+              },
+              {
+                "unit_id": "official_ir:84d122ffe7c86afa958902d9#u1",
+                "card_type": "fact",
+                "topic": "cash_capex",
+                "fact_class": "objective_fact",
+                "statement": "Cash flow from operations for the third quarter reached a record high of $775.5 million.",
+                "materiality_candidate": 4,
+                "metric": "Cash flow from operations",
+                "value": "775.5",
+                "unit": "million",
+                "period": "Q3 FY2027",
+                "metric_type": "operating_cash_flow",
+                "quote": "Cash flow from operations for the third quarter was $775.5 million, a\nrecord high."
+              },
+              {
+                "unit_id": "official_ir:84d122ffe7c86afa958902d9#u1",
+                "card_type": "management_claim",
+                "topic": "demand_revenue",
+                "fact_class": "management_claim",
+                "statement": "CEO Matt Murphy noted that data center revenue growth accelerated to 75% year over year, driven by strong AI portfolio demand.",
+                "materiality_candidate": 5,
+                "speaker": "Matt Murphy",
+                "quote": "driven by continued strong demand across our Data Center portfolio, where\nrevenue growth accelerated to 75% year over year"
+              }
+            ]
+          }
+        },
+        "v5_extract_batch_36": {
+          "payload": {
+            "processed_unit_ids": [
+              "official_ir:84d122ffe7c86afa958902d9#u2",
+              "official_ir:84d122ffe7c86afa958902d9#u3"
+            ],
+            "cards": [
+              {
+                "unit_id": "official_ir:84d122ffe7c86afa958902d9#u2",
+                "card_type": "guidance",
+                "topic": "guidance",
+                "fact_class": "company_guidance",
+                "statement": "Net revenue for the fourth quarter of fiscal 2027 is expected to be $3.900 billion +/- 5%.",
+                "materiality_candidate": 5,
+                "quote": "Net revenue is expected to be $3.900 billion +/- 5%.",
+                "metric": "net_revenue",
+                "period": "Q4FY27",
+                "guidance_type": "range",
+                "low": "3.705",
+                "midpoint": "3.900",
+                "high": "4.095",
+                "unit": "USD_B"
+              },
+              {
+                "unit_id": "official_ir:84d122ffe7c86afa958902d9#u2",
+                "card_type": "guidance",
+                "topic": "guidance",
+                "fact_class": "company_guidance",
+                "statement": "GAAP gross margin for the fourth quarter of fiscal 2027 is expected to be 55.3% to 56.3%.",
+                "materiality_candidate": 4,
+                "quote": "GAAP gross margin is expected to be 55.3% to 56.3%.",
+                "metric": "gaap_gross_margin",
+                "period": "Q4FY27",
+                "guidance_type": "range",
+                "low": "55.3",
+                "high": "56.3",
+                "unit": "percent"
+              },
+              {
+                "unit_id": "official_ir:84d122ffe7c86afa958902d9#u2",
+                "card_type": "guidance",
+                "topic": "guidance",
+                "fact_class": "company_guidance",
+                "statement": "Non-GAAP gross margin for the fourth quarter of fiscal 2027 is expected to be 59.0% to 60.0%.",
+                "materiality_candidate": 4,
+                "quote": "Non-GAAP gross margin is expected to be 59.0% to 60.0%.",
+                "metric": "non_gaap_gross_margin",
+                "period": "Q4FY27",
+                "guidance_type": "range",
+                "low": "59.0",
+                "high": "60.0",
+                "unit": "percent"
+              },
+              {
+                "unit_id": "official_ir:84d122ffe7c86afa958902d9#u2",
+                "card_type": "guidance",
+                "topic": "guidance",
+                "fact_class": "company_guidance",
+                "statement": "GAAP diluted net income per share for the fourth quarter of fiscal 2027 is expected to be $0.89 +/- $0.09 per share.",
+                "materiality_candidate": 4,
+                "quote": "GAAP diluted net income per share is expected to be $0.89 +/- $0.09 per share.",
+                "metric": "gaap_diluted_eps",
+                "period": "Q4FY27",
+                "guidance_type": "range",
+                "low": "0.80",
+                "midpoint": "0.89",
+                "high": "0.98",
+                "unit": "USD"
+              },
+              {
+                "unit_id": "official_ir:84d122ffe7c86afa958902d9#u2",
+                "card_type": "guidance",
+                "topic": "guidance",
+                "fact_class": "company_guidance",
+                "statement": "Non-GAAP diluted net income per share for the fourth quarter of fiscal 2027 is expected to be $1.47 +/- $0.09 per share.",
+                "materiality_candidate": 5,
+                "quote": "Non-GAAP diluted net income per share is expected to be $1.47 +/- $0.09 per share.",
+                "metric": "non_gaap_diluted_eps",
+                "period": "Q4FY27",
+                "guidance_type": "range",
+                "low": "1.38",
+                "midpoint": "1.47",
+                "high": "1.56",
+                "unit": "USD"
+              }
+            ]
+          }
+        },
+        "v5_extract_batch_37": {
+          "payload": {
+            "processed_unit_ids": [
+              "official_ir:84d122ffe7c86afa958902d9#u4",
+              "official_ir:84d122ffe7c86afa958902d9#u5"
+            ],
+            "cards": [
+              {
+                "unit_id": "official_ir:84d122ffe7c86afa958902d9#u4",
+                "card_type": "risk",
+                "topic": "risk",
+                "fact_class": "objective_fact",
+                "statement": "Marvell does not provide reconciliation of forward-looking non-GAAP measures to GAAP measures for periods after Q4 fiscal 2027 due to uncertain items such as restructuring charges, asset impairments, and stock-based compensation.",
+                "materiality_candidate": 3,
+                "quote": "Marvell does not provide a reconciliation of its forward-looking non-GAAP measures to the most directly comparable GAAP measures for periods after the fourth quarter of fiscal 2027 because certain items that impact those GAAP measures are uncertain, depend on various factors, could be material to Marvell’s results computed in accordance with GAAP, and cannot be provided without unreasonable effort."
+              }
+            ]
+          }
+        },
+        "v5_extract_batch_38": {
+          "payload": {
+            "processed_unit_ids": [
+              "official_ir:84d122ffe7c86afa958902d9#u6",
+              "official_ir:84d122ffe7c86afa958902d9#u7"
+            ],
+            "cards": [
+              {
+                "unit_id": "official_ir:84d122ffe7c86afa958902d9#u7",
+                "card_type": "risk",
+                "topic": "risk",
+                "fact_class": "objective_fact",
+                "statement": "Risks related to the pending acquisition of Lumentum, including closing conditions, timing, regulatory approvals, termination fees, dilution, integration, and manufacturing operations.",
+                "materiality_candidate": 4,
+                "quote": "risks related to the pending acquisition of Lumentum, including the conditions to and timing of closing, required regulatory approvals, termination fees, dilution to our stockholders, and our ability to integrate Lumentum and realize the anticipated benefits, as well as risks related to Lumentum’s manufacturing operations;"
+              },
+              {
+                "unit_id": "official_ir:84d122ffe7c86afa958902d9#u7",
+                "card_type": "risk",
+                "topic": "supply_capacity",
+                "fact_class": "objective_fact",
+                "statement": "Constrained supply or limited availability of advanced semiconductor wafers, substrates, outsourced test services, and other electronic components from a limited number of qualified suppliers.",
+                "materiality_candidate": 4,
+                "quote": "constrained supply or limited availability of advanced semiconductor wafers, substrates, outsourced test services, and other electronic components, for which there are a limited number of qualified suppliers,"
+              }
+            ]
+          }
+        },
+        "v5_extract_batch_39": {
+          "payload": {
+            "processed_unit_ids": [
+              "official_ir:84d122ffe7c86afa958902d9#u8",
+              "official_ir:84d122ffe7c86afa958902d9#u9"
+            ],
+            "cards": [
+              {
+                "unit_id": "official_ir:84d122ffe7c86afa958902d9#u8",
+                "card_type": "fact",
+                "topic": "demand_revenue",
+                "fact_class": "objective_fact",
+                "statement": "Net revenue for the three months ended October 31, 2026 was $3,155.2 million.",
+                "materiality_candidate": 4,
+                "quote": "Net revenue  $ 3,155.2  $ 2,739.3  $ 2,074.5  $ 8,312.3  $ 5,975.9",
+                "metric": "Net revenue",
+                "value": "3155.2",
+                "unit": "USD_$M",
+                "period": "Q3 FY2027",
+                "comparison_value": "2074.5",
+                "comparison_period": "Q3 FY2026"
+              },
+              {
+                "unit_id": "official_ir:84d122ffe7c86afa958902d9#u8",
+                "card_type": "fact",
+                "topic": "margin_unit_economics",
+                "fact_class": "objective_fact",
+                "statement": "Gross profit for the three months ended October 31, 2026 was $1,667.3 million.",
+                "materiality_candidate": 4,
+                "quote": "Gross profit   1,667.3   1,455.6   1,069.8   4,383.7   3,032.8",
+                "metric": "Gross profit",
+                "value": "1667.3",
+                "unit": "USD_$M",
+                "period": "Q3 FY2027",
+                "comparison_value": "1069.8",
+                "comparison_period": "Q3 FY2026"
+              },
+              {
+                "unit_id": "official_ir:84d122ffe7c86afa958902d9#u9",
+                "card_type": "fact",
+                "topic": "cash_capex",
+                "fact_class": "objective_fact",
+                "statement": "Cash and cash equivalents were $3,922.0 million as of October 31, 2026.",
+                "materiality_candidate": 3,
+                "quote": "Cash and cash equivalents  $ 3,922.0  $ 2,638.8",
+                "metric": "Cash and cash equivalents",
+                "value": "3922.0",
+                "unit": "USD_$M",
+                "period": "October 31, 2026",
+                "comparison_value": "2638.8",
+                "comparison_period": "January 31, 2026"
+              }
+            ]
+          }
+        },
+        "v5_extract_batch_40": {
+          "payload": {
+            "processed_unit_ids": [
+              "official_ir:84d122ffe7c86afa958902d9#u10",
+              "official_ir:84d122ffe7c86afa958902d9#u11"
+            ],
+            "cards": [
+              {
+                "unit_id": "official_ir:84d122ffe7c86afa958902d9#u10",
+                "card_type": "fact",
+                "topic": "cash_capex",
+                "fact_class": "objective_fact",
+                "statement": "Net cash provided by operating activities was $775.5 million for the three months ended October 31, 2026.",
+                "materiality_candidate": 3,
+                "quote": "Net cash provided by operating\nactivities   775.5   582.3   2,019.8   1,376.8",
+                "metric": "operating_cash_flow",
+                "value": "775.5",
+                "unit": "USD_M",
+                "period": "Q3_FY2027",
+                "metric_type": "operating_cash_flow"
+              },
+              {
+                "unit_id": "official_ir:84d122ffe7c86afa958902d9#u10",
+                "card_type": "fact",
+                "topic": "margin_unit_economics",
+                "fact_class": "objective_fact",
+                "statement": "GAAP gross profit was $1,667.3 million and Non-GAAP gross profit was $1,843.0 million for the three months ended October 31, 2026.",
+                "materiality_candidate": 3,
+                "quote": "GAAP gross profit $ 1,667.3  $ 1,455.6  $ 1,069.8  $ 4,383.7  $ 3,032.8\nSpecial items -\nexpenses (income):          \nStock-based\ncompensation   24.1   15.9   14.1   54.2   38.7 \nAmortization of\nacquired intangible\nassets   121.3   142.7   153.4   414.8   490.2 \nRestructuring\nrelated charges\n(gains) (a)   (0.3)   (0.2)   0.5   (2.5)   0.5 \nOther cost of goods\nsold (b)   30.6   —   0.3   30.6   0.8 \nTotal special items  175.7   158.4   168.3   497.1   530.2 \nNon-GAAP gross\nprofit  $ 1,843.0  $ 1,614.0  $ 1,238.1  $ 4,880.8  $ 3,563.0",
+                "metric": "gross_profit",
+                "value": "1667.3",
+                "unit": "USD_M",
+                "period": "Q3_FY2027"
+              },
+              {
+                "unit_id": "official_ir:84d122ffe7c86afa958902d9#u11",
+                "card_type": "fact",
+                "topic": "margin_unit_economics",
+                "fact_class": "objective_fact",
+                "statement": "GAAP operating income was $643.9 million and Non-GAAP operating income was $1,183.3 million for the three months ended October 31, 2026.",
+                "materiality_candidate": 3,
+                "quote": "GAAP operating\nincome  $ 643.9  $ 459.7  $ 357.8  $ 1,443.0  $ 918.5 \nSpecial items -\nexpenses (income):          \nStock-based\ncompensation   299.4   326.2   152.1   833.2   447.8 \nAmortization of\nacquired intangible\nassets   193.5   214.9   229.0   633.6   718.4 \nRestructuring\nrelated charges\n(gains) (a)   (0.4)   (3.0)   10.1   5.3   6.5 \nOther cost of goods\nsold (b)   30.6   —   0.3   30.6   0.8 \nOther (c)   16.3   5.4   3.8   87.7   7.2 \nTotal special items  539.4   543.5   395.3   1,590.4   1,180.7 \nNon-GAAP operating\nincome  $ 1,183.3  $ 1,003.2  $ 753.1  $ 3,033.4  $ 2,099.2",
+                "metric": "operating_income",
+                "value": "643.9",
+                "unit": "USD_M",
+                "period": "Q3_FY2027"
+              },
+              {
+                "unit_id": "official_ir:84d122ffe7c86afa958902d9#u11",
+                "card_type": "fact",
+                "topic": "margin_unit_economics",
+                "fact_class": "objective_fact",
+                "statement": "GAAP diluted net income per share was $0.75 and Non-GAAP diluted net income per share was $1.11 for the three months ended October 31, 2026.",
+                "materiality_candidate": 3,
+                "quote": "GAAP diluted net\nincome per share $ 0.75  $ 0.33  $ 2.20  $ 1.14  $ 2.61 \nNon-GAAP diluted net\nincome per share $ 1.11  $ 0.94  $ 0.76  $ 2.86  $ 2.05",
+                "metric": "diluted_eps",
+                "value": "0.75",
+                "unit": "USD",
+                "period": "Q3_FY2027"
+              }
+            ]
+          }
+        },
+        "v5_extract_batch_41": {
+          "payload": {
+            "processed_unit_ids": [
+              "official_ir:84d122ffe7c86afa958902d9#u12",
+              "official_ir:965ab2dea5e6406b61d6a82c#u1"
+            ],
+            "cards": [
+              {
+                "unit_id": "official_ir:84d122ffe7c86afa958902d9#u12",
+                "card_type": "guidance",
+                "topic": "guidance",
+                "fact_class": "company_guidance",
+                "statement": "Marvell provides outlook for the three months ended January 30, 2027, expecting GAAP net revenue of $3,900 million +/- 5% and Non-GAAP net revenue of $3,900 million +/- 5%.",
+                "materiality_candidate": 5,
+                "quote": "Outlook for Three Months Ended\nJanuary 30, 2027\nGAAP net revenue $3,900 +/- 5%\nSpecial items: —\nNon-GAAP net revenue $3,900 +/- 5%",
+                "metric": "net_revenue",
+                "period": "Q4FY27",
+                "guidance_type": "range",
+                "value": 3900,
+                "low": 3705,
+                "high": 4095,
+                "unit": "USD_M"
+              },
+              {
+                "unit_id": "official_ir:84d122ffe7c86afa958902d9#u12",
+                "card_type": "fact",
+                "topic": "demand_revenue",
+                "fact_class": "objective_fact",
+                "statement": "For the three months ended October 31, 2026, total net revenue was $3,155.2 million, up 52% year-over-year and 15% quarter-over-quarter.",
+                "materiality_candidate": 5,
+                "quote": "Total Net Revenue$ 3,155.2 $ 2,739.3 $ 2,074.5 52% 15%",
+                "metric": "net_revenue",
+                "value": 3155.2,
+                "unit": "USD_M",
+                "period": "Q3FY27",
+                "comparison_value": 2074.5,
+                "comparison_period": "Q3FY26",
+                "reported_change": "52%"
+              }
+            ]
+          }
+        },
+        "v5_extract_batch_42": {
+          "payload": {
+            "processed_unit_ids": [
+              "official_ir:965ab2dea5e6406b61d6a82c#u2",
+              "official_ir:965ab2dea5e6406b61d6a82c#u3"
+            ],
+            "cards": [
+              {
+                "unit_id": "official_ir:965ab2dea5e6406b61d6a82c#u2",
+                "card_type": "risk",
+                "topic": "risk",
+                "fact_class": "company_guidance",
+                "statement": "Marvell does not provide forward-looking non-GAAP reconciliations for periods after Q4 FY27 due to uncertain items like restructuring, impairments, and stock-based compensation.",
+                "materiality_candidate": 3,
+                "quote": "Marvell does not provide a reconciliation of its forward-looking non-GAAP measures to the most directly comparable GAAP measures for periods after the fourth quarter of fiscal 2027 because certain items that impact those GAAP measures are uncertain"
+              },
+              {
+                "unit_id": "official_ir:965ab2dea5e6406b61d6a82c#u3",
+                "card_type": "fact",
+                "topic": "cash_capex",
+                "fact_class": "objective_fact",
+                "statement": "Cash and cash equivalents were $3,922.0 million as of October 31, 2026.",
+                "materiality_candidate": 3,
+                "quote": "October 31,\n2026\nAssets\nCurrent assets:\nCash and cash equivalents $ 948.3 $ 885.9 $ 1,224.4 $ 2,714.5 $ 2,638.8 $ 3,843.6 $ 3,932.8 $ 3,922.0",
+                "metric": "cash_and_cash_equivalents",
+                "value": "3922.0",
+                "unit": "USD_MILLIONS",
+                "period": "Q3_FY27"
+              },
+              {
+                "unit_id": "official_ir:965ab2dea5e6406b61d6a82c#u3",
+                "card_type": "fact",
+                "topic": "demand_revenue",
+                "fact_class": "objective_fact",
+                "statement": "Total assets were $28,474.0 million as of October 31, 2026.",
+                "materiality_candidate": 3,
+                "quote": "Total assets $ 20,204.5 $ 20,023.7 $ 20,586.3 $ 21,579.0 $ 22,285.3 $ 26,944.5 $ 27,554.6 $ 28,474.0",
+                "metric": "total_assets",
+                "value": "28474.0",
+                "unit": "USD_MILLIONS",
+                "period": "Q3_FY27"
+              }
+            ]
+          }
+        },
+        "v5_extract_batch_43": {
+          "payload": {
+            "processed_unit_ids": [
+              "official_ir:965ab2dea5e6406b61d6a82c#u4",
+              "official_ir:965ab2dea5e6406b61d6a82c#u5"
+            ],
+            "cards": [
+              {
+                "unit_id": "official_ir:965ab2dea5e6406b61d6a82c#u4",
+                "card_type": "fact",
+                "topic": "demand_revenue",
+                "fact_class": "objective_fact",
+                "statement": "Net revenue for the quarter ended October 31, 2026 was $3,155.2 million.",
+                "materiality_candidate": 5,
+                "quote": "October 31,\n2026\nNet revenue $ 1,817.4 $ 1,895.3 $ 2,006.1 $ 2,074.5 $ 2,218.7 $ 2,417.8 $ 2,739.3 $ 3,155.2",
+                "metric": "Net revenue",
+                "value": "3155.2",
+                "unit": "$M",
+                "period": "Q3 2026"
+              },
+              {
+                "unit_id": "official_ir:965ab2dea5e6406b61d6a82c#u4",
+                "card_type": "fact",
+                "topic": "margin_unit_economics",
+                "fact_class": "objective_fact",
+                "statement": "Gross profit for the quarter ended October 31, 2026 was $1,667.3 million.",
+                "materiality_candidate": 4,
+                "quote": "October 31,\n2026\nGross profit  917.4  952.4  1,010.6  1,069.8  1,147.9  1,260.8  1,455.6  1,667.3",
+                "metric": "Gross profit",
+                "value": "1667.3",
+                "unit": "$M",
+                "period": "Q3 2026"
+              },
+              {
+                "unit_id": "official_ir:965ab2dea5e6406b61d6a82c#u4",
+                "card_type": "fact",
+                "topic": "margin_unit_economics",
+                "fact_class": "objective_fact",
+                "statement": "Operating income for the quarter ended October 31, 2026 was $643.9 million.",
+                "materiality_candidate": 5,
+                "quote": "October 31,\n2026\nOperating income  235.2  270.6  290.1  357.8  404.4  339.4  459.7  643.9",
+                "metric": "Operating income",
+                "value": "643.9",
+                "unit": "$M",
+                "period": "Q3 2026"
+              },
+              {
+                "unit_id": "official_ir:965ab2dea5e6406b61d6a82c#u5",
+                "card_type": "capital",
+                "topic": "cash_capex",
+                "fact_class": "objective_fact",
+                "statement": "Net cash provided by operating activities for the quarter ended October 31, 2026 was $775.5 million.",
+                "materiality_candidate": 5,
+                "quote": "October 31,\n2026\nNet cash provided by operating activities  514.0  332.9  461.6  582.3  373.7  638.8  605.5  775.5",
+                "metric": "operating_cash_flow",
+                "value": "775.5",
+                "unit": "$M",
+                "period": "Q3 2026",
+                "metric_type": "operating_cash_flow"
+              },
+              {
+                "unit_id": "official_ir:965ab2dea5e6406b61d6a82c#u5",
+                "card_type": "capital",
+                "topic": "cash_capex",
+                "fact_class": "objective_fact",
+                "statement": "Purchases of property and equipment for the quarter ended October 31, 2026 was $181.5 million.",
+                "materiality_candidate": 4,
+                "quote": "October 31,\n2026\nPurchases of property and equipment  (69.9)  (118.8)  (47.5)  (73.5)  (114.3)  (155.7)  (126.7)  (181.5)",
+                "metric": "capex",
+                "value": "181.5",
+                "unit": "$M",
+                "period": "Q3 2026",
+                "metric_type": "capex"
+              }
+            ]
+          }
+        },
+        "v5_evidence_repair_v3_43": {
+          "payload": {
+            "cards": [
+              {
+                "unit_id": "official_ir:965ab2dea5e6406b61d6a82c#u4",
+                "card_type": "fact",
+                "topic": "margin_unit_economics",
+                "fact_class": "objective_fact",
+                "statement": "Gross profit for the quarter ended October 31, 2026 was $1,667.3 million.",
+                "materiality_candidate": 4,
+                "quote": "Gross profit  917.4  952.4  1,010.6  1,069.8  1,147.9  1,260.8  1,455.6  1,667.3",
+                "metric": "Gross profit",
+                "value": "1667.3",
+                "unit": "$M",
+                "period": "Q3 2027",
+                "card_id": "c2:official_ir:965ab2dea5e6406b61d6a82c#u4",
+                "document_key": "official_ir:965ab2dea5e6406b61d6a82c",
+                "source": "official_ir",
+                "provenance": "primary_or_official",
+                "position": 4,
+                "evidence": {
+                  "document_key": "official_ir:965ab2dea5e6406b61d6a82c",
+                  "quote": "Gross profit  917.4  952.4  1,010.6  1,069.8  1,147.9  1,260.8  1,455.6  1,667.3"
+                }
+              },
+              {
+                "unit_id": "official_ir:965ab2dea5e6406b61d6a82c#u4",
+                "card_type": "fact",
+                "topic": "margin_unit_economics",
+                "fact_class": "objective_fact",
+                "statement": "Operating income for the quarter ended October 31, 2026 was $643.9 million.",
+                "materiality_candidate": 5,
+                "quote": "Operating income  235.2  270.6  290.1  357.8  404.4  339.4  459.7  643.9",
+                "metric": "Operating income",
+                "value": "643.9",
+                "unit": "$M",
+                "period": "Q3 2027",
+                "card_id": "c3:official_ir:965ab2dea5e6406b61d6a82c#u4",
+                "document_key": "official_ir:965ab2dea5e6406b61d6a82c",
+                "source": "official_ir",
+                "provenance": "primary_or_official",
+                "position": 4,
+                "evidence": {
+                  "document_key": "official_ir:965ab2dea5e6406b61d6a82c",
+                  "quote": "Operating income  235.2  270.6  290.1  357.8  404.4  339.4  459.7  643.9"
+                }
+              },
+              {
+                "unit_id": "official_ir:965ab2dea5e6406b61d6a82c#u5",
+                "card_type": "capital",
+                "topic": "cash_capex",
+                "fact_class": "objective_fact",
+                "statement": "Net cash provided by operating activities for the quarter ended October 31, 2026 was $775.5 million.",
+                "materiality_candidate": 5,
+                "quote": "Net cash provided by operating activities  514.0  332.9  461.6  582.3  373.7  638.8  605.5  775.5",
+                "metric": "operating_cash_flow",
+                "value": "775.5",
+                "unit": "$M",
+                "period": "Q3 2027",
+                "metric_type": "operating_cash_flow",
+                "card_id": "c4:official_ir:965ab2dea5e6406b61d6a82c#u5",
+                "document_key": "official_ir:965ab2dea5e6406b61d6a82c",
+                "source": "official_ir",
+                "provenance": "primary_or_official",
+                "position": 5,
+                "evidence": {
+                  "document_key": "official_ir:965ab2dea5e6406b61d6a82c",
+                  "quote": "Net cash provided by operating activities  514.0  332.9  461.6  582.3  373.7  638.8  605.5  775.5"
+                }
+              },
+              {
+                "unit_id": "official_ir:965ab2dea5e6406b61d6a82c#u5",
+                "card_type": "capital",
+                "topic": "cash_capex",
+                "fact_class": "objective_fact",
+                "statement": "Purchases of property and equipment for the quarter ended October 31, 2026 was $181.5 million.",
+                "materiality_candidate": 4,
+                "quote": "Purchases of property and equipment  (69.9)  (118.8)  (47.5)  (73.5)  (114.3)  (155.7)  (126.7)  (181.5)",
+                "metric": "capex",
+                "value": "181.5",
+                "unit": "$M",
+                "period": "Q3 2027",
+                "metric_type": "capex",
+                "card_id": "c5:official_ir:965ab2dea5e6406b61d6a82c#u5",
+                "document_key": "official_ir:965ab2dea5e6406b61d6a82c",
+                "source": "official_ir",
+                "provenance": "primary_or_official",
+                "position": 5,
+                "evidence": {
+                  "document_key": "official_ir:965ab2dea5e6406b61d6a82c",
+                  "quote": "Purchases of property and equipment  (69.9)  (118.8)  (47.5)  (73.5)  (114.3)  (155.7)  (126.7)  (181.5)"
+                }
+              }
+            ],
+            "processed_unit_ids": [
+              "official_ir:965ab2dea5e6406b61d6a82c#u4",
+              "official_ir:965ab2dea5e6406b61d6a82c#u5"
+            ],
+            "replace_only_invalid_cards": true
+          }
+        },
+        "v5_extract_batch_44": {
+          "payload": {
+            "processed_unit_ids": [
+              "official_ir:965ab2dea5e6406b61d6a82c#u6",
+              "official_ir:965ab2dea5e6406b61d6a82c#u7"
+            ],
+            "cards": [
+              {
+                "unit_id": "official_ir:965ab2dea5e6406b61d6a82c#u6",
+                "card_type": "fact",
+                "topic": "cash_capex",
+                "fact_class": "objective_fact",
+                "statement": "Cash and cash equivalents at end of period was $3,922.0 million for October 31, 2026.",
+                "materiality_candidate": 3,
+                "quote": "Cash and cash equivalents at end of period $ 948.3 $ 885.9 $ 1,224.4 $ 2,714.5 $ 2,638.8 $ 3,843.6 $ 3,932.8 $ 3,922.0",
+                "metric": "cash_and_cash_equivalents",
+                "value": "3922.0",
+                "unit": "USD_MILLIONS",
+                "period": "Q3_FY2027",
+                "metric_type": "other"
+              },
+              {
+                "unit_id": "official_ir:965ab2dea5e6406b61d6a82c#u7",
+                "card_type": "fact",
+                "topic": "margin_unit_economics",
+                "fact_class": "objective_fact",
+                "statement": "GAAP Operating income was $643.9 million and Non-GAAP Operating income was $1,183.3 million for October 31, 2026.",
+                "materiality_candidate": 4,
+                "quote": "GAAP Operating income $ 235.2 $ 270.6 $ 290.1 $ 357.8 $ 404.4 $ 339.4 $ 459.7 $ 643.9 \n... \nNon-GAAP Operating income $ 612.6 $ 647.3 $ 698.8 $ 753.1 $ 791.8 $ 846.9 $ 1,003.2 $ 1,183.3",
+                "metric": "operating_income",
+                "value": "643.9",
+                "unit": "USD_MILLIONS",
+                "period": "Q3_FY2027",
+                "metric_type": "other"
+              }
+            ]
+          }
+        },
+        "v5_evidence_repair_v3_44": {
+          "payload": {
+            "cards": [
+              {
+                "unit_id": "official_ir:965ab2dea5e6406b61d6a82c#u7",
+                "card_type": "fact",
+                "topic": "margin_unit_economics",
+                "fact_class": "objective_fact",
+                "statement": "GAAP Operating income was $643.9 million for the period ended October 31, 2026 (Q3 FY2027).",
+                "materiality_candidate": 4,
+                "quote": "Operating income  235.2  270.6  290.1  357.8  404.4  339.4  459.7  643.9",
+                "metric": "operating_income",
+                "value": "643.9",
+                "unit": "USD_MILLIONS",
+                "period": "Q3_FY2027",
+                "metric_type": "other",
+                "card_id": "c2:official_ir:965ab2dea5e6406b61d6a82c#u7",
+                "document_key": "official_ir:965ab2dea5e6406b61d6a82c",
+                "source": "official_ir",
+                "provenance": "primary_or_official",
+                "position": 7,
+                "evidence": {
+                  "document_key": "official_ir:965ab2dea5e6406b61d6a82c",
+                  "quote": "Operating income  235.2  270.6  290.1  357.8  404.4  339.4  459.7  643.9"
+                }
+              }
+            ],
+            "processed_unit_ids": [
+              "official_ir:965ab2dea5e6406b61d6a82c#u7"
+            ],
+            "replace_only_invalid_cards": true
+          }
+        },
+        "v5_extract_batch_45": {
+          "payload": {
+            "processed_unit_ids": [
+              "official_ir:965ab2dea5e6406b61d6a82c#u8",
+              "official_ir:803d1f8ca98bd68aae6deb5b#u1"
+            ],
+            "cards": [
+              {
+                "unit_id": "official_ir:965ab2dea5e6406b61d6a82c#u8",
+                "card_type": "fact",
+                "topic": "demand_revenue",
+                "fact_class": "objective_fact",
+                "statement": "Total net revenue for Q3 2027 (ended October 31, 2026) was $3,155.2 million, with Data Center revenue at $2,650.4 million and Communications and other revenue at $504.8 million.",
+                "materiality_candidate": 5,
+                "quote": "Data center $ 1,365.8 $ 1,440.6 $ 1,490.5 $ 1,517.9 $ 1,651.3 $ 1,832.7 $ 2,171.5 $ 2,650.4 \nCommunications and other  451.6  454.7  515.6  556.6  567.4  585.1  567.8  504.8 \nTotal Net Revenue $ 1,817.4 $ 1,895.3 $ 2,006.1 $ 2,074.5 $ 2,218.7 $ 2,417.8 $ 2,739.3 $ 3,155.2",
+                "metric": "Total Net Revenue",
+                "value": 3155.2,
+                "unit": "USD $M",
+                "period": "Q3 2027"
+              },
+              {
+                "unit_id": "official_ir:965ab2dea5e6406b61d6a82c#u8",
+                "card_type": "fact",
+                "topic": "margin_unit_economics",
+                "fact_class": "objective_fact",
+                "statement": "GAAP net income was $693.1 million and non-GAAP net income was $1,024.5 million for Q3 2027 (ended October 31, 2026).",
+                "materiality_candidate": 5,
+                "quote": "GAAP Net income $ 200.2 $ 177.9 $ 194.8 $ 1,901.3 $ 396.1 $ 34.5 $ 308.0 $ 693.1 \n...\nNon-GAAP Net income $ 531.4 $ 540.0 $ 585.5 $ 655.0 $ 685.1 $ 718.0 $ 865.9 $ 1,024.5",
+                "metric": "Non-GAAP Net Income",
+                "value": 1024.5,
+                "unit": "USD $M",
+                "period": "Q3 2027"
+              }
+            ]
+          }
+        },
+        "v5_evidence_repair_v3_45": {
+          "payload": {
+            "cards": [
+              {
+                "unit_id": "official_ir:965ab2dea5e6406b61d6a82c#u8",
+                "card_type": "fact",
+                "topic": "margin_unit_economics",
+                "fact_class": "objective_fact",
+                "statement": "GAAP net income was $693.1 million and non-GAAP net income was $1,024.5 million for Q3 2027 (ended October 31, 2026).",
+                "materiality_candidate": 5,
+                "quote": "GAAP Net income $ 200.2 $ 177.9 $ 194.8 $ 1,901.3 $ 396.1 $ 34.5 $ 308.0 $ 693.1 \n...\nNon-GAAP Net income $ 531.4 $ 540.0 $ 585.5 $ 655.0 $ 685.1 $ 718.0 $ 865.9 $ 1,024.5",
+                "metric": "Non-GAAP Net Income",
+                "value": 1024.5,
+                "unit": "USD $M",
+                "period": "Q3 2027",
+                "card_id": "c2:official_ir:965ab2dea5e6406b61d6a82c#u8",
+                "document_key": "official_ir:965ab2dea5e6406b61d6a82c",
+                "source": "official_ir",
+                "provenance": "primary_or_official",
+                "position": 8,
+                "evidence": {
+                  "document_key": "official_ir:965ab2dea5e6406b61d6a82c",
+                  "quote": "GAAP Net income $ 200.2 $ 177.9 $ 194.8 $ 1,901.3 $ 396.1 $ 34.5 $ 308.0 $ 693.1 \n...\nNon-GAAP Net income $ 531.4 $ 540.0 $ 585.5 $ 655.0 $ 685.1 $ 718.0 $ 865.9 $ 1,024.5"
+                }
+              }
+            ],
+            "processed_unit_ids": [
+              "official_ir:965ab2dea5e6406b61d6a82c#u8"
+            ],
+            "replace_only_invalid_cards": true
+          }
+        },
+        "v5_extract_batch_46": {
+          "payload": {
+            "processed_unit_ids": [
+              "official_ir:803d1f8ca98bd68aae6deb5b#u2",
+              "official_ir:803d1f8ca98bd68aae6deb5b#u3"
+            ],
+            "cards": []
+          }
+        },
+        "v5_extract_batch_47": {
+          "payload": {
+            "processed_unit_ids": [
+              "official_ir:ca003e903ed7976318ac58bc#u1",
+              "official_ir:ca003e903ed7976318ac58bc#u2"
+            ],
+            "cards": []
+          }
+        },
+        "v5_extract_batch_48": {
+          "payload": {
+            "processed_unit_ids": [
+              "official_ir:ca003e903ed7976318ac58bc#u3",
+              "official_ir:06e6a4e44dea1b9e717ff223#u1"
+            ],
+            "cards": [
+              {
+                "unit_id": "official_ir:06e6a4e44dea1b9e717ff223#u1",
+                "card_type": "fact",
+                "topic": "demand_revenue",
+                "fact_class": "objective_fact",
+                "statement": "Q3 FY27 net revenue was $3.155 billion, up 52% year-over-year.",
+                "materiality_candidate": 5,
+                "quote": "Q3 Net Revenue: $3.155 billion, a new record, grew by 52% year-on-year",
+                "metric": "net_revenue",
+                "value": "3.155",
+                "unit": "billion_usd",
+                "period": "Q3 FY27",
+                "reported_change": "52%"
+              },
+              {
+                "unit_id": "official_ir:06e6a4e44dea1b9e717ff223#u1",
+                "card_type": "fact",
+                "topic": "margin_unit_economics",
+                "fact_class": "objective_fact",
+                "statement": "Q3 FY27 GAAP gross margin was 52.8% and non-GAAP gross margin was 58.4%.",
+                "materiality_candidate": 4,
+                "quote": "Q3 Gross Margin: 52.8% GAAP gross margin; 58.4% non-GAAP gross margin",
+                "metric": "gross_margin",
+                "value": "52.8",
+                "unit": "percent",
+                "period": "Q3 FY27"
+              },
+              {
+                "unit_id": "official_ir:06e6a4e44dea1b9e717ff223#u1",
+                "card_type": "fact",
+                "topic": "margin_unit_economics",
+                "fact_class": "objective_fact",
+                "statement": "Q3 FY27 GAAP diluted EPS was $0.75 and non-GAAP diluted EPS was $1.11.",
+                "materiality_candidate": 4,
+                "quote": "Q3 Diluted income per share: $0.75 GAAP diluted income per share; $1.11 non-GAAP\ndiluted income per share",
+                "metric": "diluted_eps",
+                "value": "0.75",
+                "unit": "usd",
+                "period": "Q3 FY27"
+              },
+              {
+                "unit_id": "official_ir:06e6a4e44dea1b9e717ff223#u1",
+                "card_type": "fact",
+                "topic": "cash_capex",
+                "fact_class": "objective_fact",
+                "statement": "Q3 FY27 cash flow from operations was a record $775.5 million.",
+                "materiality_candidate": 4,
+                "quote": "Cash flow from operations for the third quarter was $775.5 million, a\nrecord high.",
+                "metric": "operating_cash_flow",
+                "value": "775.5",
+                "unit": "million_usd",
+                "period": "Q3 FY27"
+              },
+              {
+                "unit_id": "official_ir:06e6a4e44dea1b9e717ff223#u1",
+                "card_type": "management_claim",
+                "topic": "demand_revenue",
+                "fact_class": "management_claim",
+                "statement": "CEO Matt Murphy noted that data center revenue growth accelerated to 75% year-over-year driven by strong AI demand.",
+                "materiality_candidate": 5,
+                "quote": "driven by continued strong demand across our Data Center portfolio, where\nrevenue growth accelerated to 75% year over year",
+                "speaker": "Matt Murphy"
+              }
+            ]
+          }
+        },
+        "v5_extract_batch_49": {
+          "payload": {
+            "processed_unit_ids": [
+              "official_ir:06e6a4e44dea1b9e717ff223#u2",
+              "official_ir:06e6a4e44dea1b9e717ff223#u3"
+            ],
+            "cards": [
+              {
+                "unit_id": "official_ir:06e6a4e44dea1b9e717ff223#u2",
+                "card_type": "guidance",
+                "topic": "guidance",
+                "fact_class": "company_guidance",
+                "statement": "Net revenue for the fourth quarter of fiscal 2027 is expected to be $3.900 billion +/- 5%.",
+                "materiality_candidate": 4,
+                "quote": "Net revenue is expected to be $3.900 billion +/- 5%.",
+                "metric": "net_revenue",
+                "period": "Q4FY27",
+                "guidance_type": "range",
+                "value": 3900,
+                "low": 3705,
+                "high": 4095,
+                "unit": "USD_M"
+              },
+              {
+                "unit_id": "official_ir:06e6a4e44dea1b9e717ff223#u2",
+                "card_type": "guidance",
+                "topic": "guidance",
+                "fact_class": "company_guidance",
+                "statement": "GAAP gross margin for the fourth quarter of fiscal 2027 is expected to be 55.3% to 56.3%.",
+                "materiality_candidate": 4,
+                "quote": "GAAP gross margin is expected to be 55.3% to 56.3%.",
+                "metric": "gaap_gross_margin",
+                "period": "Q4FY27",
+                "guidance_type": "range",
+                "low": 55.3,
+                "high": 56.3,
+                "unit": "PERCENT"
+              },
+              {
+                "unit_id": "official_ir:06e6a4e44dea1b9e717ff223#u2",
+                "card_type": "guidance",
+                "topic": "guidance",
+                "fact_class": "company_guidance",
+                "statement": "Non-GAAP gross margin for the fourth quarter of fiscal 2027 is expected to be 59.0% to 60.0%.",
+                "materiality_candidate": 4,
+                "quote": "Non-GAAP gross margin is expected to be 59.0% to 60.0%.",
+                "metric": "non_gaap_gross_margin",
+                "period": "Q4FY27",
+                "guidance_type": "range",
+                "low": 59.0,
+                "high": 60.0,
+                "unit": "PERCENT"
+              },
+              {
+                "unit_id": "official_ir:06e6a4e44dea1b9e717ff223#u2",
+                "card_type": "guidance",
+                "topic": "guidance",
+                "fact_class": "company_guidance",
+                "statement": "GAAP diluted net income per share for the fourth quarter of fiscal 2027 is expected to be $0.89 +/- $0.09 per share.",
+                "materiality_candidate": 4,
+                "quote": "GAAP diluted net income per share is expected to be $0.89 +/- $0.09 per share.",
+                "metric": "gaap_diluted_eps",
+                "period": "Q4FY27",
+                "guidance_type": "range",
+                "value": 0.89,
+                "low": 0.8,
+                "high": 0.98,
+                "unit": "USD"
+              },
+              {
+                "unit_id": "official_ir:06e6a4e44dea1b9e717ff223#u2",
+                "card_type": "guidance",
+                "topic": "guidance",
+                "fact_class": "company_guidance",
+                "statement": "Non-GAAP diluted net income per share for the fourth quarter of fiscal 2027 is expected to be $1.47 +/- $0.09 per share.",
+                "materiality_candidate": 4,
+                "quote": "Non-GAAP diluted net income per share is expected to be $1.47 +/- $0.09 per share.",
+                "metric": "non_gaap_diluted_eps",
+                "period": "Q4FY27",
+                "guidance_type": "range",
+                "value": 1.47,
+                "low": 1.38,
+                "high": 1.56,
+                "unit": "USD"
+              }
+            ]
+          }
+        },
+        "v5_extract_batch_50": {
+          "payload": {
+            "processed_unit_ids": [
+              "official_ir:06e6a4e44dea1b9e717ff223#u4",
+              "official_ir:06e6a4e44dea1b9e717ff223#u5"
+            ],
+            "cards": [
+              {
+                "unit_id": "official_ir:06e6a4e44dea1b9e717ff223#u4",
+                "card_type": "fact",
+                "topic": "guidance",
+                "fact_class": "company_guidance",
+                "statement": "Marvell does not provide a reconciliation of forward-looking non-GAAP measures to GAAP measures for periods after Q4 FY2027 due to uncertainties.",
+                "materiality_candidate": 3,
+                "quote": "Marvell does not provide a reconciliation of its forward-looking non-GAAP measures to the most directly comparable GAAP measures for periods after the fourth quarter of fiscal 2027"
+              }
+            ]
+          }
+        },
+        "v5_extract_batch_51": {
+          "payload": {
+            "processed_unit_ids": [
+              "official_ir:06e6a4e44dea1b9e717ff223#u6",
+              "official_ir:06e6a4e44dea1b9e717ff223#u7"
+            ],
+            "cards": [
+              {
+                "unit_id": "official_ir:06e6a4e44dea1b9e717ff223#u7",
+                "card_type": "risk",
+                "topic": "risk",
+                "fact_class": "objective_fact",
+                "statement": "Company lists risk factors including customer concentration, data center end market concentration, and risks related to the pending acquisition of Lumentum.",
+                "materiality_candidate": 3,
+                "quote": "risks related to a significant portion of our sales being concentrated in the data center end market; risks related to the pending acquisition of Lumentum"
+              }
+            ]
+          }
+        },
+        "v5_extract_batch_52": {
+          "payload": {
+            "processed_unit_ids": [
+              "official_ir:06e6a4e44dea1b9e717ff223#u8",
+              "official_ir:06e6a4e44dea1b9e717ff223#u9"
+            ],
+            "cards": [
+              {
+                "unit_id": "official_ir:06e6a4e44dea1b9e717ff223#u8",
+                "card_type": "fact",
+                "topic": "demand_revenue",
+                "fact_class": "objective_fact",
+                "statement": "Net revenue was $3,155.2 million for the three months ended October 31, 2026, compared to $2,074.5 million for the three months ended November 1, 2025.",
+                "materiality_candidate": 4,
+                "quote": "Net revenue  $ 3,155.2  $ 2,739.3  $ 2,074.5  $ 8,312.3  $ 5,975.9",
+                "metric": "Net revenue",
+                "value": 3155.2,
+                "unit": "USD_M",
+                "period": "Q3 FY2027",
+                "comparison_value": 2074.5,
+                "comparison_period": "Q3 FY2026",
+                "metric_type": "revenue"
+              },
+              {
+                "unit_id": "official_ir:06e6a4e44dea1b9e717ff223#u8",
+                "card_type": "fact",
+                "topic": "margin_unit_economics",
+                "fact_class": "objective_fact",
+                "statement": "Gross profit was $1,667.3 million for the three months ended October 31, 2026, compared to $1,069.8 million for the three months ended November 1, 2025.",
+                "materiality_candidate": 4,
+                "quote": "Gross profit   1,667.3   1,455.6   1,069.8   4,383.7   3,032.8",
+                "metric": "Gross profit",
+                "value": 1667.3,
+                "unit": "USD_M",
+                "period": "Q3 FY2027",
+                "comparison_value": 1069.8,
+                "comparison_period": "Q3 FY2026",
+                "metric_type": "gross_profit"
+              },
+              {
+                "unit_id": "official_ir:06e6a4e44dea1b9e717ff223#u9",
+                "card_type": "fact",
+                "topic": "demand_revenue",
+                "fact_class": "objective_fact",
+                "statement": "Net income was $693.1 million for the three months ended October 31, 2026, compared to $1,901.3 million for the three months ended November 1, 2025.",
+                "materiality_candidate": 4,
+                "quote": "Net income  $ 693.1  $ 308.0  $ 1,901.3  $ 1,035.6  $ 2,274.0",
+                "metric": "Net income",
+                "value": 693.1,
+                "unit": "USD_M",
+                "period": "Q3 FY2027",
+                "comparison_value": 1901.3,
+                "comparison_period": "Q3 FY2026",
+                "metric_type": "net_income"
+              }
+            ]
+          }
+        },
+        "v5_extract_batch_53": {
+          "payload": {
+            "processed_unit_ids": [
+              "official_ir:06e6a4e44dea1b9e717ff223#u10",
+              "official_ir:06e6a4e44dea1b9e717ff223#u11"
+            ],
+            "cards": [
+              {
+                "unit_id": "official_ir:06e6a4e44dea1b9e717ff223#u10",
+                "card_type": "fact",
+                "topic": "cash_capex",
+                "fact_class": "objective_fact",
+                "statement": "Net cash provided by operating activities was $2,019.8 million for the nine months ended October 31, 2026.",
+                "materiality_candidate": 3,
+                "quote": "Net cash provided by operating\nactivities   775.5   582.3   2,019.8   1,376.8",
+                "metric": "operating_cash_flow",
+                "value": 2019.8,
+                "unit": "USD_M",
+                "period": "9M_FY27",
+                "metric_type": "operating_cash_flow"
+              },
+              {
+                "unit_id": "official_ir:06e6a4e44dea1b9e717ff223#u10",
+                "card_type": "fact",
+                "topic": "margin_unit_economics",
+                "fact_class": "objective_fact",
+                "statement": "GAAP gross profit was $1,667.3 million and Non-GAAP gross profit was $1,843.0 million for the three months ended October 31, 2026.",
+                "materiality_candidate": 3,
+                "quote": "GAAP gross profit $ 1,667.3  $ 1,455.6  $ 1,069.8  $ 4,383.7  $ 3,032.8 \nSpecial items -\nexpenses (income):          \nStock-based\ncompensation   24.1   15.9   14.1   54.2   38.7 \nAmortization of\nacquired intangible\nassets   121.3   142.7   153.4   414.8   490.2 \nRestructuring\nrelated charges\n(gains) (a)   (0.3)   (0.2)   0.5   (2.5)   0.5 \nOther cost of goods\nsold (b)   30.6   —   0.3   30.6   0.8 \nTotal special items  175.7   158.4   168.3   497.1   530.2 \nNon-GAAP gross\nprofit  $ 1,843.0  $ 1,614.0  $ 1,238.1  $ 4,880.8  $ 3,563.0",
+                "metric": "gross_profit",
+                "value": 1843.0,
+                "unit": "USD_M",
+                "period": "Q3_FY27"
+              },
+              {
+                "unit_id": "official_ir:06e6a4e44dea1b9e717ff223#u11",
+                "card_type": "fact",
+                "topic": "margin_unit_economics",
+                "fact_class": "objective_fact",
+                "statement": "GAAP operating income was $643.9 million and Non-GAAP operating income was $1,183.3 million for the three months ended October 31, 2026.",
+                "materiality_candidate": 3,
+                "quote": "GAAP operating\nincome  $ 643.9  $ 459.7  $ 357.8  $ 1,443.0  $ 918.5 \nSpecial items -\nexpenses (income):          \nStock-based\ncompensation   299.4   326.2   152.1   833.2   447.8 \nAmortization of\nacquired intangible\nassets   193.5   214.9   229.0   633.6   718.4 \nRestructuring\nrelated charges\n(gains) (a)   (0.4)   (3.0)   10.1   5.3   6.5 \nOther cost of goods\nsold (b)   30.6   —   0.3   30.6   0.8 \nOther (c)   16.3   5.4   3.8   87.7   7.2 \nTotal special items  539.4   543.5   395.3   1,590.4   1,180.7 \nNon-GAAP operating\nincome  $ 1,183.3  $ 1,003.2  $ 753.1  $ 3,033.4  $ 2,099.2",
+                "metric": "operating_income",
+                "value": 1183.3,
+                "unit": "USD_M",
+                "period": "Q3_FY27"
+              },
+              {
+                "unit_id": "official_ir:06e6a4e44dea1b9e717ff223#u11",
+                "card_type": "fact",
+                "topic": "margin_unit_economics",
+                "fact_class": "objective_fact",
+                "statement": "Non-GAAP diluted net income per share was $1.11 for the three months ended October 31, 2026.",
+                "materiality_candidate": 3,
+                "quote": "Non-GAAP diluted net income per share $ 1.11  $ 0.94  $ 0.76  $ 2.86  $ 2.05",
+                "metric": "non_gaap_diluted_eps",
+                "value": 1.11,
+                "unit": "USD",
+                "period": "Q3_FY27"
+              }
+            ]
+          }
+        },
+        "v5_extract_batch_54": {
+          "payload": {
+            "processed_unit_ids": [
+              "official_ir:06e6a4e44dea1b9e717ff223#u12",
+              "official_ir:e6a53252a0f42e51c55d6ba4#u1"
+            ],
+            "cards": [
+              {
+                "unit_id": "official_ir:06e6a4e44dea1b9e717ff223#u12",
+                "card_type": "guidance",
+                "topic": "guidance",
+                "fact_class": "company_guidance",
+                "statement": "Marvell guides GAAP and non-GAAP net revenue for the three months ended January 30, 2027 to be $3,900 million +/- 5%.",
+                "materiality_candidate": 5,
+                "quote": "Outlook for Three Months Ended\nJanuary 30, 2027\nGAAP net revenue $3,900 +/- 5%\nSpecial items: —\nNon-GAAP net revenue $3,900 +/- 5%",
+                "metric": "net_revenue",
+                "period": "Q4 FY27",
+                "guidance_type": "range",
+                "value": 3900.0,
+                "unit": "USD $M"
+              },
+              {
+                "unit_id": "official_ir:06e6a4e44dea1b9e717ff223#u12",
+                "card_type": "guidance",
+                "topic": "guidance",
+                "fact_class": "company_guidance",
+                "statement": "Marvell guides GAAP gross margin for Q4 FY27 to be 55.3% to 56.3%.",
+                "materiality_candidate": 4,
+                "quote": "GAAP gross margin 55.3% - 56.3%",
+                "metric": "gross_margin",
+                "period": "Q4 FY27",
+                "guidance_type": "range",
+                "low": 55.3,
+                "high": 56.3,
+                "unit": "%"
+              },
+              {
+                "unit_id": "official_ir:06e6a4e44dea1b9e717ff223#u12",
+                "card_type": "guidance",
+                "topic": "guidance",
+                "fact_class": "company_guidance",
+                "statement": "Marvell guides non-GAAP gross margin for Q4 FY27 to be 59.0% to 60.0%.",
+                "materiality_candidate": 4,
+                "quote": "Non-GAAP gross margin 59.0% - 60.0%",
+                "metric": "non_gaap_gross_margin",
+                "period": "Q4 FY27",
+                "guidance_type": "range",
+                "low": 59.0,
+                "high": 60.0,
+                "unit": "%"
+              },
+              {
+                "unit_id": "official_ir:06e6a4e44dea1b9e717ff223#u12",
+                "card_type": "fact",
+                "topic": "demand_revenue",
+                "fact_class": "objective_fact",
+                "statement": "Total net revenue for the three months ended October 31, 2026 was $3,155.2 million, up 52% year-over-year and 15% quarter-over-quarter.",
+                "materiality_candidate": 5,
+                "quote": "Total Net Revenue$ 3,155.2 $ 2,739.3 $ 2,074.5 52% 15%",
+                "metric": "total_net_revenue",
+                "value": 3155.2,
+                "unit": "USD $M",
+                "period": "Q3 FY27",
+                "comparison_value": 2074.5,
+                "comparison_period": "Q3 FY26",
+                "reported_change": "52%"
+              },
+              {
+                "unit_id": "official_ir:06e6a4e44dea1b9e717ff223#u12",
+                "card_type": "fact",
+                "topic": "demand_revenue",
+                "fact_class": "objective_fact",
+                "statement": "Data center revenue for the three months ended October 31, 2026 was $2,650.4 million, representing 84% of total net revenue and growing 75% year-over-year.",
+                "materiality_candidate": 5,
+                "quote": "Data center $ 2,650.4 $ 2,171.5 $ 1,517.9 75% 22%",
+                "metric": "data_center_revenue",
+                "value": 2650.4,
+                "unit": "USD $M",
+                "period": "Q3 FY27",
+                "comparison_value": 1517.9,
+                "comparison_period": "Q3 FY26",
+                "reported_change": "75%"
+              },
+              {
+                "unit_id": "official_ir:e6a53252a0f42e51c55d6ba4#u1",
+                "card_type": "guidance",
+                "topic": "guidance",
+                "fact_class": "company_guidance",
+                "statement": "FY27 data center revenue is expected to grow approximately 65% year-over-year, up from prior expectation of approximately 60%.",
+                "materiality_candidate": 5,
+                "quote": "▪ FY27 data center revenue expected to grow ~65% y/y, up from prior expectation of ~60% y/y",
+                "metric": "fy27_data_center_revenue_growth",
+                "period": "FY27",
+                "guidance_type": "point",
+                "value": 65.0,
+                "unit": "%"
+              },
+              {
+                "unit_id": "official_ir:e6a53252a0f42e51c55d6ba4#u1",
+                "card_type": "guidance",
+                "topic": "guidance",
+                "fact_class": "company_guidance",
+                "statement": "FY28 revenue is expected to grow approximately 80% year-over-year to approximately $22 billion, approximately $2 billion higher than prior outlook.",
+                "materiality_candidate": 5,
+                "quote": "▪ FY28 revenue expected to grow ~80% y/y to ~$22B, approximately $2B higher than prior outlook",
+                "metric": "fy28_revenue",
+                "period": "FY28",
+                "guidance_type": "point",
+                "value": 22000.0,
+                "unit": "USD $M"
+              },
+              {
+                "unit_id": "official_ir:e6a53252a0f42e51c55d6ba4#u1",
+                "card_type": "guidance",
+                "topic": "guidance",
+                "fact_class": "company_guidance",
+                "statement": "FY28 data center revenue is expected to grow approximately 100% year-over-year, up from prior expectation of approximately 80%.",
+                "materiality_candidate": 5,
+                "quote": "▪ FY28 data center revenue expected to grow ~100% y/y, up from prior expectation of ~80% y/y",
+                "metric": "fy28_data_center_revenue_growth",
+                "period": "FY28",
+                "guidance_type": "point",
+                "value": 100.0,
+                "unit": "%"
+              }
+            ]
+          }
+        },
+        "v5_extract_batch_55": {
+          "payload": {
+            "processed_unit_ids": [
+              "official_ir:e6a53252a0f42e51c55d6ba4#u2",
+              "official_ir:e6a53252a0f42e51c55d6ba4#u3"
+            ],
+            "cards": [
+              {
+                "unit_id": "official_ir:e6a53252a0f42e51c55d6ba4#u3",
+                "card_type": "fact",
+                "topic": "margin_unit_economics",
+                "fact_class": "objective_fact",
+                "statement": "GAAP gross margin was 52.8% and Non-GAAP gross margin was 58.4% in Q3'27.",
+                "materiality_candidate": 3,
+                "quote": "GAAP gross margin 51.6% 53.1% 52.8%\nStock-based compensation 0.7% 0.6% 0.8%\nAmortization of acquired intangible assets 7.4% 5.2% 3.8%\nRestructuring related charges (gains) (a) ⎯% ⎯% ⎯%\nOther cost of goods sold (b) ⎯% ⎯% 1.0%\nNon-GAAP gross margin 59.7% 58.9 % 58.4%",
+                "metric": "gross_margin",
+                "value": "58.4",
+                "unit": "percent",
+                "period": "Q3'27"
+              },
+              {
+                "unit_id": "official_ir:e6a53252a0f42e51c55d6ba4#u3",
+                "card_type": "fact",
+                "topic": "margin_unit_economics",
+                "fact_class": "objective_fact",
+                "statement": "GAAP operating margin was 20.4% and Non-GAAP operating margin was 37.5% in Q3'27.",
+                "materiality_candidate": 3,
+                "quote": "GAAP operating margin 17.2% 16.8% 20.4%\nStock-based compensation 7.3% 11.9% 9.5%\nAmortization of acquired intangible assets 11.0% 7.8% 6.1%\nRestructuring related charges (gains) (a) 0.5% (0.1)% ⎯%\nOther cost of goods sold (b) ⎯ ⎯ 1.0%\nOther (c) 0.3% 0.2% 0.5%\nNon-GAAP operating margin 36.3% 36.6% 37.5%",
+                "metric": "operating_margin",
+                "value": "37.5",
+                "unit": "percent",
+                "period": "Q3'27"
+              },
+              {
+                "unit_id": "official_ir:e6a53252a0f42e51c55d6ba4#u3",
+                "card_type": "guidance",
+                "topic": "guidance",
+                "fact_class": "company_guidance",
+                "statement": "Q4'27 GAAP and Non-GAAP net revenue outlook is $3,900 million with a +/- 5% range.",
+                "materiality_candidate": 4,
+                "quote": "GAAP net revenue $3,900 +/- 5%\nSpecial items: ⎯\nNon-GAAP net revenue $3,900 +/- 5%",
+                "metric": "net_revenue",
+                "period": "Q4'27",
+                "guidance_type": "range",
+                "value": "3900",
+                "unit": "USD_M"
+              },
+              {
+                "unit_id": "official_ir:e6a53252a0f42e51c55d6ba4#u3",
+                "card_type": "guidance",
+                "topic": "guidance",
+                "fact_class": "company_guidance",
+                "statement": "Q4'27 GAAP gross margin outlook is 55.3% to 56.3%.",
+                "materiality_candidate": 4,
+                "quote": "GAAP gross margin 55.3% - 56.3%",
+                "metric": "gross_margin",
+                "period": "Q4'27",
+                "guidance_type": "range",
+                "low": "55.3",
+                "high": "56.3",
+                "unit": "percent"
+              },
+              {
+                "unit_id": "official_ir:e6a53252a0f42e51c55d6ba4#u3",
+                "card_type": "guidance",
+                "topic": "guidance",
+                "fact_class": "company_guidance",
+                "statement": "Q4'27 Non-GAAP gross margin outlook is 59.0% to 60.0%.",
+                "materiality_candidate": 4,
+                "quote": "Non-GAAP gross margin 59.0% - 60.0%",
+                "metric": "gross_margin",
+                "period": "Q4'27",
+                "guidance_type": "range",
+                "low": "59.0",
+                "high": "60.0",
+                "unit": "percent"
+              }
+            ]
+          }
+        },
+        "v5_extract_batch_56": {
+          "payload": {
+            "processed_unit_ids": [
+              "official_ir:4af481ad7fde2596d10b15fa#u1",
+              "official_ir:4af481ad7fde2596d10b15fa#u2"
+            ],
+            "cards": [
+              {
+                "unit_id": "official_ir:4af481ad7fde2596d10b15fa#u1",
+                "card_type": "fact",
+                "topic": "margin_unit_economics",
+                "fact_class": "objective_fact",
+                "statement": "For the third quarter of fiscal 2027, a non-GAAP tax rate of 11.0% has been applied to the non-GAAP financial results.",
+                "materiality_candidate": 3,
+                "quote": "For the third quarter of fiscal 2027, a non -GAAP tax rate of 11.0% has been applied to the non-GAAP financial results.",
+                "metric": "non_GAAP_tax_rate",
+                "value": "11.0",
+                "unit": "percent",
+                "period": "Q3 FY2027"
+              }
+            ]
+          }
+        },
+        "v5_extract_batch_57": {
+          "payload": {
+            "processed_unit_ids": [
+              "official_ir:4af481ad7fde2596d10b15fa#u3",
+              "official_ir:4af481ad7fde2596d10b15fa#u4"
+            ],
+            "cards": [
+              {
+                "unit_id": "official_ir:4af481ad7fde2596d10b15fa#u3",
+                "card_type": "fact",
+                "topic": "demand_revenue",
+                "fact_class": "objective_fact",
+                "statement": "Cash and cash equivalents was $3,922.0 million as of October 31, 2026.",
+                "materiality_candidate": 3,
+                "quote": "October 31,\n2026\nAssets\nCurrent assets:\nCash and cash equivalents $ 948.3 $ 885.9 $ 1,224.4 $ 2,714.5 $ 2,638.8 $ 3,843.6 $ 3,932.8 $ 3,922.0",
+                "metric": "Cash and cash equivalents",
+                "value": "3922.0",
+                "unit": "USD $M",
+                "period": "October 31, 2026",
+                "metric_type": "other"
+              },
+              {
+                "unit_id": "official_ir:4af481ad7fde2596d10b15fa#u4",
+                "card_type": "fact",
+                "topic": "demand_revenue",
+                "fact_class": "objective_fact",
+                "statement": "Net revenue was $3,155.2 million for the quarter ended October 31, 2026.",
+                "materiality_candidate": 5,
+                "quote": "October 31,\n2026\nNet revenue $ 1,817.4 $ 1,895.3 $ 2,006.1 $ 2,074.5 $ 2,218.7 $ 2,417.8 $ 2,739.3 $ 3,155.2",
+                "metric": "Net revenue",
+                "value": "3155.2",
+                "unit": "USD $M",
+                "period": "October 31, 2026",
+                "metric_type": "other"
+              }
+            ]
+          }
+        },
+        "v5_extract_batch_58": {
+          "payload": {
+            "processed_unit_ids": [
+              "official_ir:4af481ad7fde2596d10b15fa#u5",
+              "official_ir:4af481ad7fde2596d10b15fa#u6"
+            ],
+            "cards": [
+              {
+                "unit_id": "official_ir:4af481ad7fde2596d10b15fa#u5",
+                "card_type": "fact",
+                "topic": "cash_capex",
+                "fact_class": "objective_fact",
+                "statement": "Net cash provided by operating activities for the quarter ended October 31, 2026 was $775.5 million.",
+                "materiality_candidate": 4,
+                "quote": "Net cash provided by operating activities  514.0  332.9  461.6  582.3  373.7  638.8  605.5  775.5",
+                "metric": "net_cash_provided_by_operating_activities",
+                "value": "775.5",
+                "unit": "USD_M",
+                "period": "Q3_FY2027",
+                "metric_type": "operating_cash_flow"
+              },
+              {
+                "unit_id": "official_ir:4af481ad7fde2596d10b15fa#u5",
+                "card_type": "fact",
+                "topic": "cash_capex",
+                "fact_class": "objective_fact",
+                "statement": "Purchases of property and equipment for the quarter ended October 31, 2026 was $181.5 million.",
+                "materiality_candidate": 3,
+                "quote": "Purchases of property and equipment  (69.9)  (118.8)  (47.5)  (73.5)  (114.3)  (155.7)  (126.7)  (181.5)",
+                "metric": "purchases_of_property_and_equipment",
+                "value": "-181.5",
+                "unit": "USD_M",
+                "period": "Q3_FY2027",
+                "metric_type": "capex"
+              },
+              {
+                "unit_id": "official_ir:4af481ad7fde2596d10b15fa#u6",
+                "card_type": "fact",
+                "topic": "cash_capex",
+                "fact_class": "objective_fact",
+                "statement": "Cash and cash equivalents at end of period as of October 31, 2026 was $3,922.0 million.",
+                "materiality_candidate": 4,
+                "quote": "Cash and cash equivalents at end of period $ 948.3 $ 885.9 $ 1,224.4 $ 2,714.5 $ 2,638.8 $ 3,843.6 $ 3,932.8 $ 3,922.0",
+                "metric": "cash_and_cash_equivalents",
+                "value": "3922.0",
+                "unit": "USD_M",
+                "period": "Q3_FY2027",
+                "metric_type": "other"
+              }
+            ]
+          }
+        },
+        "v5_extract_batch_59": {
+          "payload": {
+            "processed_unit_ids": [
+              "official_ir:4af481ad7fde2596d10b15fa#u7",
+              "official_ir:4af481ad7fde2596d10b15fa#u8"
+            ],
+            "cards": [
+              {
+                "unit_id": "official_ir:4af481ad7fde2596d10b15fa#u7",
+                "card_type": "fact",
+                "topic": "margin_unit_economics",
+                "fact_class": "objective_fact",
+                "statement": "GAAP Operating income for October 31, 2026 was $643.9 million.",
+                "materiality_candidate": 3,
+                "quote": "GAAP Operating income $ 235.2 $ 270.6 $ 290.1 $ 357.8 $ 404.4 $ 339.4 $ 459.7 $ 643.9",
+                "metric": "GAAP Operating income",
+                "value": "643.9",
+                "unit": "USD_millions",
+                "period": "Q3_2027",
+                "metric_type": "other"
+              },
+              {
+                "unit_id": "official_ir:4af481ad7fde2596d10b15fa#u7",
+                "card_type": "fact",
+                "topic": "margin_unit_economics",
+                "fact_class": "objective_fact",
+                "statement": "Non-GAAP Operating income for October 31, 2026 was $1,183.3 million.",
+                "materiality_candidate": 3,
+                "quote": "Non-GAAP Operating income $ 612.6 $ 647.3 $ 698.8 $ 753.1 $ 791.8 $ 846.9 $ 1,003.2 $ 1,183.3",
+                "metric": "Non-GAAP Operating income",
+                "value": "1183.3",
+                "unit": "USD_millions",
+                "period": "Q3_2027",
+                "metric_type": "other"
+              },
+              {
+                "unit_id": "official_ir:4af481ad7fde2596d10b15fa#u8",
+                "card_type": "fact",
+                "topic": "margin_unit_economics",
+                "fact_class": "objective_fact",
+                "statement": "GAAP Net income for October 31, 2026 was $693.1 million.",
+                "materiality_candidate": 3,
+                "quote": "GAAP Net income $ 200.2 $ 177.9 $ 194.8 $ 1,901.3 $ 396.1 $ 34.5 $ 308.0 $ 693.1",
+                "metric": "GAAP Net income",
+                "value": "693.1",
+                "unit": "USD_millions",
+                "period": "Q3_2027",
+                "metric_type": "other"
+              },
+              {
+                "unit_id": "official_ir:4af481ad7fde2596d10b15fa#u8",
+                "card_type": "fact",
+                "topic": "margin_unit_economics",
+                "fact_class": "objective_fact",
+                "statement": "Non-GAAP Net income for October 31, 2026 was $1,024.5 million.",
+                "materiality_candidate": 3,
+                "quote": "Non-GAAP Net income $ 531.4 $ 540.0 $ 585.5 $ 655.0 $ 685.1 $ 718.0 $ 865.9 $ 1,024.5",
+                "metric": "Non-GAAP Net income",
+                "value": "1024.5",
+                "unit": "USD_millions",
+                "period": "Q3_2027",
+                "metric_type": "other"
+              },
+              {
+                "unit_id": "official_ir:4af481ad7fde2596d10b15fa#u8",
+                "card_type": "fact",
+                "topic": "demand_revenue",
+                "fact_class": "objective_fact",
+                "statement": "Data center revenue for October 31, 2026 was $2,650.4 million.",
+                "materiality_candidate": 4,
+                "quote": "Data center $ 1,365.8 $ 1,440.6 $ 1,490.5 $ 1,517.9 $ 1,651.3 $ 1,832.7 $ 2,171.5 $ 2,650.4",
+                "metric": "Data center revenue",
+                "value": "2650.4",
+                "unit": "USD_millions",
+                "period": "Q3_2027",
+                "metric_type": "other"
+              },
+              {
+                "unit_id": "official_ir:4af481ad7fde2596d10b15fa#u8",
+                "card_type": "fact",
+                "topic": "demand_revenue",
+                "fact_class": "objective_fact",
+                "statement": "Total Net Revenue for October 31, 2026 was $3,155.2 million.",
+                "materiality_candidate": 4,
+                "quote": "Total Net Revenue $ 1,817.4 $ 1,895.3 $ 2,006.1 $ 2,074.5 $ 2,218.7 $ 2,417.8 $ 2,739.3 $ 3,155.2",
+                "metric": "Total Net Revenue",
+                "value": "3155.2",
+                "unit": "USD_millions",
+                "period": "Q3_2027",
+                "metric_type": "other"
+              }
+            ]
+          }
+        },
+        "v5_extract_batch_60": {
+          "payload": [
+            {
+              "processed_unit_ids": [
+                "official_ir:c3b8202035bf076b395254e3#u1",
+                "official_ir:c3b8202035bf076b395254e3#u2"
+              ],
+              "cards": [
+                {
+                  "unit_id": "official_ir:c3b8202035bf076b395254e3#u1",
+                  "card_type": "fact",
+                  "topic": "demand_revenue",
+                  "fact_class": "objective_fact",
+                  "statement": "Marvell reported record Q3 FY2027 net revenue of $3.155 billion, growing 52% year-on-year.",
+                  "materiality_candidate": 5,
+                  "quote": "Q3 Net Revenue: $3.155 billion, a new record, grew by 52% year-on-year",
+                  "metric": "Net revenue",
+                  "value": "3.155",
+                  "unit": "USD $B",
+                  "period": "Q3 FY2027",
+                  "reported_change": "52%"
+                },
+                {
+                  "unit_id": "official_ir:c3b8202035bf076b395254e3#u1",
+                  "card_type": "fact",
+                  "topic": "margin_unit_economics",
+                  "fact_class": "objective_fact",
+                  "statement": "Q3 FY2027 GAAP gross margin was 52.8% and non-GAAP gross margin was 58.4%.",
+                  "materiality_candidate": 4,
+                  "quote": "Q3 Gross Margin: 52.8% GAAP gross margin; 58.4% non-GAAP gross margin",
+                  "metric": "GAAP gross margin",
+                  "value": "52.8%",
+                  "unit": "%",
+                  "period": "Q3 FY2027"
+                },
+                {
+                  "unit_id": "official_ir:c3b8202035bf076b395254e3#u1",
+                  "card_type": "fact",
+                  "topic": "margin_unit_economics",
+                  "fact_class": "objective_fact",
+                  "statement": "Q3 FY2027 non-GAAP diluted income per share was $1.11, while GAAP diluted income per share was $0.75.",
+                  "materiality_candidate": 4,
+                  "quote": "Q3 Diluted income per share: $0.75 GAAP diluted income per share; $1.11 non-GAAP\ndiluted income per share",
+                  "metric": "Non-GAAP diluted income per share",
+                  "value": "1.11",
+                  "unit": "USD",
+                  "period": "Q3 FY2027"
+                },
+                {
+                  "unit_id": "official_ir:c3b8202035bf076b395254e3#u1",
+                  "card_type": "capital",
+                  "topic": "cash_capex",
+                  "fact_class": "objective_fact",
+                  "statement": "Cash flow from operations for Q3 reached a record high of $775.5 million.",
+                  "materiality_candidate": 4,
+                  "quote": "Cash flow from operations for the third quarter was $775.5 million, a\nrecord high.",
+                  "metric": "Cash flow from operations",
+                  "value": "775.5",
+                  "unit": "USD $M",
+                  "period": "Q3 FY2027",
+                  "metric_type": "operating_cash_flow"
+                },
+                {
+                  "unit_id": "official_ir:c3b8202035bf076b395254e3#u1",
+                  "card_type": "management_claim",
+                  "topic": "demand_revenue",
+                  "fact_class": "management_claim",
+                  "statement": "CEO Matt Murphy stated Data Center revenue growth accelerated to 75% year over year and expects Data Center business to more than double year over year in Q4.",
+                  "materiality_candidate": 5,
+                  "quote": "revenue growth accelerated to 75% year over year,” said Matt Murphy",
+                  "speaker": "Matt Murphy"
+                },
+                {
+                  "unit_id": "official_ir:c3b8202035bf076b395254e3#u2",
+                  "card_type": "management_claim",
+                  "topic": "guidance",
+                  "fact_class": "management_claim",
+                  "statement": "Marvell is targeting combined company non-GAAP EPS of over $35 by FY2031 following the Lumentum acquisition, compared to a standalone target of over $30.",
+                  "materiality_candidate": 5,
+                  "quote": "By our fiscal year 2031, we are targeting combined company non-GAAP EPS of over $35,\nmeaningfully higher than our stand-alone target of over $30.",
+                  "speaker": "Matt Murphy"
+                },
+                {
+                  "unit_id": "official_ir:c3b8202035bf076b395254e3#u2",
+                  "card_type": "guidance",
+                  "topic": "guidance",
+                  "fact_class": "company_guidance",
+                  "statement": "Q4 FY2027 net revenue guidance is $3.900 billion +/- 5%.",
+                  "materiality_candidate": 5,
+                  "quote": "Net revenue is expected to be $3.900 billion +/- 5%.",
+                  "metric": "Net revenue",
+                  "period": "Q4 FY2027",
+                  "guidance_type": "range",
+                  "value": "3.900",
+                  "unit": "USD $B"
+                },
+                {
+                  "unit_id": "official_ir:c3b8202035bf076b395254e3#u2",
+                  "card_type": "guidance",
+                  "topic": "guidance",
+                  "fact_class": "company_guidance",
+                  "statement": "Q4 FY2027 non-GAAP diluted EPS is expected to be $1.47 +/- $0.09 per share.",
+                  "materiality_candidate": 5,
+                  "quote": "Non-GAAP diluted net income per share is expected to be $1.47 +/- $0.09 per share.",
+                  "metric": "Non-GAAP diluted net income per share",
+                  "period": "Q4 FY2027",
+                  "guidance_type": "range",
+                  "value": "1.47",
+                  "unit": "USD"
+                }
+              ]
+            }
+          ]
         }
       },
       "evidence_repair_policy": 3,
