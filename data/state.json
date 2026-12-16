@@ -3567,6 +3567,28 @@
         "format": "pdf",
         "index_url": "https://investor.marvell.com/"
       }
+    },
+    "sec_edgar:0001730168-26-000094:avgo-20261101.htm": {
+      "source": "sec_edgar",
+      "source_id": "0001730168-26-000094:avgo-20261101.htm",
+      "ticker": "AVGO",
+      "title": "Broadcom Form 10-K — 10-K",
+      "published_at": "2026-12-16T21:55:54.000Z",
+      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+      "document_url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+      "fiscal_year": 2026,
+      "quarter": "Q4",
+      "period_end": "2026-11-01",
+      "document_kind": "other",
+      "metadata": {
+        "service": "sec_edgar",
+        "cik": "0001730168",
+        "accession": "0001730168-26-000094",
+        "form": "10-K",
+        "document_type": "10-K",
+        "filing_date": "2026-12-16",
+        "period_from_exhibit_filename": null
+      }
     }
   },
   "events": {
@@ -3584,7 +3606,7 @@
       "status": "needs_human_review",
       "report_version": 1,
       "last_analyzed_document_count": 1,
-      "updated_at": "2026-12-16T16:46:48-05:00",
+      "updated_at": "2026-12-16T17:12:51-05:00",
       "collection_status": {
         "source_manifest": {
           "document_count": 2,
@@ -3949,7 +3971,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-16T16:46:48-05:00",
+      "updated_at": "2026-12-16T17:12:51-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -4247,7 +4269,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-16T16:46:48-05:00",
+      "updated_at": "2026-12-16T17:12:51-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -4558,7 +4580,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-16T16:46:48-05:00",
+      "updated_at": "2026-12-16T17:12:51-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -4792,7 +4814,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-16T16:46:48-05:00",
+      "updated_at": "2026-12-16T17:12:51-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -4943,7 +4965,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-16T16:46:48-05:00",
+      "updated_at": "2026-12-16T17:12:51-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -5392,7 +5414,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-16T16:46:48-05:00",
+      "updated_at": "2026-12-16T17:12:51-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -5549,7 +5571,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-16T16:46:48-05:00",
+      "updated_at": "2026-12-16T17:12:51-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -5623,7 +5645,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-16T16:46:48-05:00",
+      "updated_at": "2026-12-16T17:12:51-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -5699,7 +5721,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-16T16:46:48-05:00",
+      "updated_at": "2026-12-16T17:12:51-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -5849,7 +5871,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-16T16:46:48-05:00",
+      "updated_at": "2026-12-16T17:12:51-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -6000,7 +6022,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-16T16:46:48-05:00",
+      "updated_at": "2026-12-16T17:12:51-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -6074,7 +6096,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-16T16:46:48-05:00",
+      "updated_at": "2026-12-16T17:12:51-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -6238,7 +6260,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-16T16:46:48-05:00",
+      "updated_at": "2026-12-16T17:12:51-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -6702,7 +6724,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-16T16:46:48-05:00",
+      "updated_at": "2026-12-16T17:12:51-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -6780,7 +6802,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-16T16:46:48-05:00",
+      "updated_at": "2026-12-16T17:12:51-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -6853,7 +6875,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-16T16:46:48-05:00",
+      "updated_at": "2026-12-16T17:12:51-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -6925,7 +6947,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-16T16:46:48-05:00",
+      "updated_at": "2026-12-16T17:12:51-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -7001,7 +7023,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-16T16:46:48-05:00",
+      "updated_at": "2026-12-16T17:12:51-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -7296,7 +7318,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-16T16:46:48-05:00",
+      "updated_at": "2026-12-16T17:12:51-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -7374,7 +7396,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-16T16:46:48-05:00",
+      "updated_at": "2026-12-16T17:12:51-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -7535,7 +7557,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-16T16:46:48-05:00",
+      "updated_at": "2026-12-16T17:12:51-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -7684,7 +7706,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-16T16:46:48-05:00",
+      "updated_at": "2026-12-16T17:12:51-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -7760,7 +7782,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-16T16:46:48-05:00",
+      "updated_at": "2026-12-16T17:12:51-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -7835,7 +7857,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-16T16:46:48-05:00",
+      "updated_at": "2026-12-16T17:12:51-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -7911,7 +7933,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-16T16:46:48-05:00",
+      "updated_at": "2026-12-16T17:12:51-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -7988,7 +8010,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-16T16:46:48-05:00",
+      "updated_at": "2026-12-16T17:12:51-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -8063,7 +8085,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-16T16:46:48-05:00",
+      "updated_at": "2026-12-16T17:12:51-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -8140,7 +8162,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-16T16:46:48-05:00",
+      "updated_at": "2026-12-16T17:12:51-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -8293,7 +8315,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-16T16:46:48-05:00",
+      "updated_at": "2026-12-16T17:12:51-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -8638,7 +8660,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-16T16:46:48-05:00",
+      "updated_at": "2026-12-16T17:12:51-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -8717,7 +8739,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-16T16:46:48-05:00",
+      "updated_at": "2026-12-16T17:12:51-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -8860,7 +8882,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-16T16:46:48-05:00",
+      "updated_at": "2026-12-16T17:12:51-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -9017,7 +9039,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-16T16:46:48-05:00",
+      "updated_at": "2026-12-16T17:12:51-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -9093,7 +9115,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-16T16:46:48-05:00",
+      "updated_at": "2026-12-16T17:12:51-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -9307,6 +9329,78 @@
         "official_ir_check_count": 9,
         "transcript_status": "NOT_FOUND_AFTER_RETRY",
         "next_ir_retry_at": "2026-12-16T17:17:19-05:00"
+      },
+      "delivery": {}
+    },
+    "AVGO_2026-11-01_Q4": {
+      "event_id": "AVGO_2026-11-01_Q4",
+      "ticker": "AVGO",
+      "fiscal_year": 2026,
+      "quarter": "Q4",
+      "first_seen_at": "2026-12-16T17:11:29-05:00",
+      "period_end": "2026-11-01",
+      "documents": [
+        "sec_edgar:0001730168-26-000094:avgo-20261101.htm"
+      ],
+      "status": "collecting",
+      "report_version": 0,
+      "last_analyzed_document_count": 0,
+      "updated_at": "2026-12-16T17:11:29-05:00",
+      "collection_status": {
+        "ir_retrieval_provider": "direct_ir",
+        "ir_retrieval_attempts": [
+          {
+            "provider": "none",
+            "ok": false,
+            "seconds": 0.0,
+            "documents": 0,
+            "model": null
+          },
+          {
+            "provider": "public_transcript",
+            "ok": false,
+            "seconds": 0.088,
+            "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.earningscall.ai/stock/transcript/AVGO-2026-Q4",
+            "reason": "no_eligible_official_documents"
+          },
+          {
+            "provider": "direct_ir",
+            "ok": false,
+            "seconds": 3.272,
+            "documents": 0,
+            "partial": false
+          },
+          {
+            "provider": "public_transcript",
+            "ok": false,
+            "seconds": 0.084,
+            "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.earningscall.ai/stock/transcript/AVGO-2026-Q4"
+          }
+        ],
+        "ir_retrieval_last_at": "2026-12-16T17:11:29-05:00",
+        "gemini_ir_research_notes": [],
+        "gemini_ir_grounding": {},
+        "gemini_ir_rejected_unofficial_urls": [],
+        "source_manifest": {
+          "document_count": 1,
+          "kinds": {
+            "other": 1
+          },
+          "sources": {
+            "sec_edgar": 1
+          },
+          "has_primary_results": false,
+          "has_official_ir": false,
+          "has_transcript_or_qa": false,
+          "has_transcript_enrichment": false,
+          "has_financial_tables": false,
+          "has_performance_review": false,
+          "has_presentation": false
+        },
+        "last_collection_check_at": "2026-12-16T17:11:29-05:00",
+        "transcript_status": "EXPECTED_NOT_YET_AVAILABLE",
+        "official_ir_last_attempt_incomplete": "2026-12-16T17:11:29-05:00",
+        "next_ir_retry_at": "2026-12-16T17:26:29-05:00"
       },
       "delivery": {}
     }
