@@ -1,0 +1,45 @@
+name: Optics delivery - GeNopsys 800G OvCS v1
+on:
+  push:
+    branches: [codex/optics-delivery-genopsys-800g-ovcs-20261212-v1]
+    paths: [.github/workflows/optics-delivery-genopsys-800g-ovcs-20261212-v1.yml]
+permissions:
+  contents: read
+concurrency:
+  group: optics-delivery-genopsys-800g-ovcs-20261212-v1
+  cancel-in-progress: false
+jobs:
+  deliver:
+    if: github.run_attempt == 1
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send verified optics report
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python - <<'PY'
+          import os,json,urllib.request
+          token=os.environ.get("TELEGRAM_BOT_TOKEN")
+          chat=os.environ.get("TELEGRAM_CHAT_ID")
+          if not token or not chat:
+              raise SystemExit("Telegram credentials unavailable")
+          message="AI光通訊重大進展｜GeNopsys 800G動態光交換首次商業出貨\n\n1) 重大變化與通知門檻\nGeNopsys Technologies（未上市）宣布其800G Optical Virtual Circuit Switching（OvCS）系統完成首次商業出貨。這是從展示／實地驗證跨入付費交付的里程碑，足以改變這家新創在AI資料中心動態光交換市場的競爭位置，因此達通知門檻。注意：這是OCS網路設備，不是CPO、可插拔光模組、EML或CW雷射的量產事件，不能混為一談。\n\n2) 已確認事實\n・事件日／公司官網公告：2026/12/12；PR Newswire公告：2026/12/16。\n・公司稱已交付首套800G OvCS；型號頁列OvCS-5232-G2為1U、32×400G/800G埠、204.8Tbps switching bandwidth，整合MUX/DEMUX。\n・公司稱2026年3月起已售出多套400G OvCS；在日本完成3項客戶實地驗證，對象類型為2家大型電信業者與1家汽車製造商，但未公開名稱、數量、售價、訂單總額或收入認列。\n・日本正式代理商為APRESIA Systems；公司稱APRESIA協助實地驗證與商業交付。UfiSpace曾公開與GeNopsys整合800G Tomahawk 5乙太網路交換器與動態OCS方案，但本次出貨是否採用該組合未確認。\n・量產規模、良率、年產能與下一批交期均未揭露；「全球首創」與效能優勢屬公司宣稱，尚無客戶端或獨立測試確認。\n\n官方來源：\nGeNopsys（12/12）：https://genopsys-tech.com/news.html\n產品規格：https://genopsys-tech.com/products.html\nPR Newswire（12/16）：https://www.prnewswire.com/news-releases/genopsys-technologies-announces-commercial-delivery-of-the-worlds-first-800g-dynamic-optical-switching-system-for-ai-networking-302969131.html\nUfiSpace合作背景：https://kyodonewsprwire.jp/release/202610147827\nAPRESIA公司資料：https://www.apresiasystems.co.jp/company.html\n\n3) 受影響供應商與角色\n・GeNopsys：未上市；動態OCS系統與控制層供應商，直接受益。\n・APRESIA Systems：日本代理、在地支援與驗證；為ORIX（8591.T）體系內公司，但本案對ORIX屬極間接曝險，無法量化。\n・UfiSpace：未上市；800G乙太網路交換器整合夥伴。其公開整合方案使用Broadcom（AVGO）Tomahawk 5，但不能推定本次交付含Broadcom晶片。\n・Lumentum／Marvell、NVIDIA及其他OCS／乙太網路方案屬競爭或互補參照；本次沒有證據顯示既有供應商訂單遭替代。\n・未公開終端客戶不得猜測；啟碁（6285.TW）雖布局OCS，但沒有證據證明參與本次交付。\n\n4) 合理推論\n若首套800G系統能轉為重複訂單，GeNopsys可由專案驗證型新創進入商用部署供應商名單，並提高日本電信與企業AI資料中心導入機會。商業影響成立條件是：客戶正式驗收、後續多套部署、軟體控制與可靠度達標、以及與乙太網路／GPU叢集整合可重複複製。收入傳導應先反映在系統銷售與在地服務，尚不能外推至整體CPO、InP或EML需求。\n\n5) 潛在投資機會與風險\n機會：動態OCS若能降低O-E-O轉換與尾延遲，可能擴大AI scale-out／scale-across網路的光交換支出，受益對象包括OCS系統、控制軟體、交換器整合與日本通路服務。\n風險：單套交付不等於量產；客戶與金額不明，可能只是小規模商用試點。OCS還面臨乙太網路交換、靜態OCS、CPO/NPO架構與既有雲端業者自研方案競爭；標準化、故障域、可維護性、調度演算法及導入成本都可能限制放量。未查即時估值，不判斷股價是否反映。\n\n6) 待驗證與追蹤指標\n・具名客戶或客戶端驗收聲明\n・800G系統累計出貨套數、ASP、訂單／營收與毛利\n・第二批交付、交期與產能資料\n・實際GPU叢集規模、訓練時間、尾延遲與功耗的第三方測試\n・APRESIA在日本的正式產品頁、維保與服務條件\n・UfiSpace整合方案是否由展示轉為客戶部署\n\n去重：既有GitHub投遞分支未發現GeNopsys事件；本次以genopsys-800g-ovcs-20261212版本1建立。相較舊展示／合作訊息，新增證據是首次商業出貨；今日PR稿與12/12公司稿視為同一事件合併。"
+          payload=json.dumps({"chat_id":chat,"text":message,"link_preview_options":{"is_disabled":True}},ensure_ascii=False).encode("utf-8")
+          req=urllib.request.Request("https://api.telegram.org/bot"+token+"/sendMessage",data=payload,headers={"Content-Type":"application/json"})
+          try:
+              with urllib.request.urlopen(req,timeout=30) as response:
+                  result=json.load(response)
+          except Exception:
+              raise SystemExit("Telegram delivery failed or unknown; do not retry blindly")
+          mid=result.get("result",{}).get("message_id")
+          if result.get("ok") is not True or type(mid) is not int or mid<=0:
+              raise SystemExit("Telegram receipt invalid")
+          receipt={"accepted":True,"message_id":mid,"event":"genopsys-800g-ovcs-20261212","version":1}
+          with open("telegram-receipt.json","w") as f: json.dump(receipt,f)
+          print(json.dumps(receipt))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: optics-telegram-receipt
+          path: telegram-receipt.json
