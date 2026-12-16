@@ -1,0 +1,45 @@
+name: Optics delivery - Yuanjie A-customer laser order v1
+on:
+  push:
+    branches: [codex/optics-delivery-yuanjie-a-customer-high-power-laser-order-20261216-v1]
+    paths: [.github/workflows/optics-delivery-yuanjie-a-customer-high-power-laser-order-20261216-v1.yml]
+permissions:
+  contents: read
+concurrency:
+  group: optics-delivery-yuanjie-a-customer-high-power-laser-order-20261216-v1
+  cancel-in-progress: false
+jobs:
+  deliver:
+    if: github.run_attempt == 1
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send verified optics report
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python - <<'PY'
+          import os,json,urllib.request
+          token=os.environ.get("TELEGRAM_BOT_TOKEN")
+          chat=os.environ.get("TELEGRAM_CHAT_ID")
+          if not token or not chat:
+              raise SystemExit("Telegram credentials unavailable")
+          message="AI光通訊重大進展｜源杰科技再獲17.80億元大功率雷射晶片訂單\n\n1）重大變化／達標原因\n源杰科技（688498.SH）披露收到匿名A客戶約人民幣17.80億元（未稅）大功率雷射晶片採購訂單。金額相當於公司2026年前三季營收16.090億元的110.63%（計算值），且是11月公告B客戶17.44億元訂單後另一筆具法律與履約條款的銷售訂單，足以顯著改變未來收入能見度與產能配置，達通知門檻。這不是營收實績，也不是終端客戶採用的直接證明。\n\n2）已確認事實\n・事件日：公司僅稱「近日收到」，確切收單日未披露。官方公告日：上交所列2026/12/16；部分媒體於12/15晚間先行轉述。\n・訂單金額17.80億元人民幣（未稅）；內容為大功率雷射晶片；收到並確認後生效；履行期限僅寫至採購義務完成，未提供數量、單價、分批交期、最終交付日、預付款或收入認列期間。\n・A客戶名稱依法豁免披露；公司稱其信用與履約能力良好、與公司無關聯，但沒有客戶端公告可獨立驗證。\n・公司明示：產品型號可能調整，訂單金額可能變化；交付與收入確認取決於產能爬坡，存在延遲、變更、中止或終止風險。\n・2026年前三季未經審計營收1,609,007,250.59元、歸母淨利1,023,853,592.44元。新訂單金額較前三季營收高約1.71億元，但不能一次性全列收入。\n・官方訂單只寫「大功率雷射晶片」，未揭露CW或EML、功率、波長、800G／1.6T、CPO或可插拔架構。公司既有產品涵蓋高功率CW與高速EML，但不得據此猜測本單產品或終端用途。\n\n官方訂單（12/16）：http://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-12-16/688498_20261216_7JIF.pdf\n上交所公告頁：https://www.sse.com.cn/assortment/stock/list/info/announcement/index.shtml?productId=688498\n三季報：https://dataclouds.cninfo.com.cn/shgonggao/hsomarket/2026/20261030/9f0688552dee407d977350cdc4c0533d.PDF\n公司產品頁：https://www.yj-semitech.com/\n獨立轉述（上證報，12/15）：https://www.cnstock.com/commonDetail/843171\n\n3）受影響供應商／角色\n・源杰科技（688498.SH）：InP雷射晶片IDM，訂單直接受益者，同時承擔交付、良率與資本支出風險。\n・Coherent（COHR）、Lumentum（LITE）、三菱電機（6503.T）、住友電工（5802.T）：全球InP雷射／光元件競爭或互補參照；公告未顯示其訂單遭替代。\n・聯亞（3081.TWO）、環宇-KY（4991.TWO）：台灣InP磊晶／晶片供應鏈相關業者，僅屬間接需求與競爭曝險；沒有證據參與本單。\n・客戶、InP基板／磊晶供應商、封裝測試商及光模組廠均未具名，不得猜測。大功率CW可服務矽光／CPO光源，EML則多用於可插拔模組，兩者不可混同；本單架構未知。\n\n4）合理推論\n若兩份公告中的A、B確為獨立客戶且兩筆訂單均按原額交付，名義合計35.24億元，可能顯示需求不只來自單一客戶，並提高源杰未來數季收入與稼動率能見度；但匿名代號不證明兩者為不同企業集團或獨立終端需求。成立條件是客戶驗收、產能與良率達標、型號不被大幅調整且價格條款維持。供給約束目前是公司自身明示的收入節奏風險；不能由源杰一家公司推論整體InP、EML或整條光通訊鏈缺貨。\n\n5）潛在投資機會與風險\n機會：交付成功可放大IDM產能利用率與營運槓桿，並強化高功率雷射領域的客戶黏著；既有蘇州與西咸擴產若按期投產，可支撐後續訂單。\n風險：匿名客戶與規格無法獨立驗證；訂單沒有固定完成日或收入時程；產能爬坡、良率、客戶集中、產品降價、擴產折舊與2027–2029供給過剩都可能壓縮收入或毛利。CW、EML、薄膜鈮酸鋰、矽光整合光源等路線可能改變需求結構。未查即時估值，不判斷股價是否已反映。\n\n6）待驗證／追蹤\n追蹤首批出貨與驗收、累計交付金額及收入認列、產品規格與終端架構、A/B客戶是否為獨立終端需求、月產能／良率、InP材料交期與價格、蘇州及西咸設備進場與量產日期，以及後續訂單變更公告。\n\n去重：已核對既有GitHub投遞分支；已存在11/30蘇州擴產事件，但未發現本次A客戶17.80億元訂單事件。11/14的B客戶17.44億元訂單僅作舊背景；本次新增證據是另一筆以A客戶標示的大額訂單。全面歷史通知清單不可完全取得，故不宣稱完成所有跨系統去重。"
+          payload=json.dumps({"chat_id":chat,"text":message,"link_preview_options":{"is_disabled":True}},ensure_ascii=False).encode("utf-8")
+          req=urllib.request.Request("https://api.telegram.org/bot"+token+"/sendMessage",data=payload,headers={"Content-Type":"application/json"})
+          try:
+              with urllib.request.urlopen(req,timeout=30) as response:
+                  result=json.load(response)
+          except Exception:
+              raise SystemExit("Telegram delivery failed or unknown; do not retry blindly")
+          mid=result.get("result",{}).get("message_id")
+          if result.get("ok") is not True or type(mid) is not int or mid<=0:
+              raise SystemExit("Telegram receipt invalid")
+          receipt={"accepted":True,"message_id":mid,"event":"yuanjie-a-customer-high-power-laser-order-20261216","version":1}
+          with open("telegram-receipt.json","w") as f: json.dump(receipt,f)
+          print(json.dumps(receipt))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: optics-telegram-receipt-yuanjie-a-customer-high-power-laser-order-20261216-v1
+          path: telegram-receipt.json
