@@ -1,0 +1,45 @@
+name: Optics delivery - STMicro AWS CW laser agreement v1
+on:
+  push:
+    branches: [codex/optics-delivery-stmicro-aws-cw-laser-agreement-20261216-v1]
+    paths: [.github/workflows/optics-delivery-stmicro-aws-cw-laser-agreement-20261216-v1.yml]
+permissions:
+  contents: read
+concurrency:
+  group: optics-delivery-stmicro-aws-cw-laser-agreement-20261216-v1
+  cancel-in-progress: false
+jobs:
+  deliver:
+    if: github.run_attempt == 1
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send verified optics report
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python - <<'PY'
+          import os,json,urllib.request
+          token=os.environ.get("TELEGRAM_BOT_TOKEN")
+          chat=os.environ.get("TELEGRAM_CHAT_ID")
+          if not token or not chat:
+              raise SystemExit("Telegram credentials unavailable")
+          message="AI光通訊重大進展｜STMicroelectronics與AWS簽多年數十億美元InP CW雷射供應協議\n\n1）重大變化／達標原因\nSTMicroelectronics（STM）與Amazon Web Services（AMZN）公布第二項多年、數十億美元商業合作，ST將為AWS AI資料中心光互連開發並規模供應InP CW雷射產品；另以付款／採購為主要歸屬條件發行最多1,360萬股認股權證。這是具名超大規模客戶、產品類型與商業規模的實質採用，不是展示或送樣，並把ST由300mm矽光／BiCMOS平台供應商推進到InP光源垂直整合，足以改變營收與競爭位置。\n\n2）已確認事實\n・事件日：認股權證協議日期2026/12/15；公司與SEC公告日2026/12/16。\n・官方稱此為第二項「multi-year, multi-billion USD」商業合作，範圍為AWS資料中心雲端光互連的InP CW雷射；未披露確切總額、最低採購量、單價、合約年限、首批交付日或各年收入。\n・ST向AWS發行最多13.6百萬股普通股認股權證，分期歸屬主要與AWS及關聯方實際支付雷射採購款連動；可在發行日起7年內行使，初始行使價40.7966美元。這建立採購與股權誘因，但實際稀釋取決於歸屬及行使。\n・同日ST宣布承接Almae的專業研發人才、專屬技術許可與既有產能，先擴充巴黎南部既有潔淨室，再準備把InP雷射的磊晶、前段、後段及光電測試轉至法國Tours高量產。\n・管理層在12/16投資人電話會議稱：未來24個月資本支出超過2.50億美元，目標年產能為「數億顆」；2027年集團收入貢獻較小、2028年變得重大。這是管理層指引，不是實績；官方新聞稿未提供這些數字，Reuters與第三方逐字稿交叉記錄。\n・ST Lumiere整合InP雷射、PIC100矽光、B55X BiCMOS、STM32控制與TSV封裝；PIC100／B55X已在Crolles 300mm量產。B55X支援200G/lane與未來3.2T、NPO、CPO，但AWS本單的光引擎、模組形態與速率未披露。\n・本單明確是CW雷射，不是EML；也不能據此判定採用CPO、NPO或可插拔架構。\n\n官方AWS公告：https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-further-expands-strategic-engagement-with-amazon-web-services-to-supply-lasers-at-scale-for-cloud-optical-interconnect-deployment-in-ai-data-centers-2026-c3431.html\nSEC 6-K與權證：https://www.sec.gov/Archives/edgar/data/932787/000094787126001106/ss7174419_6k-2.htm\n官方Almae／Lumiere公告：https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-acquires-laser-capabilities-from-almae-and-unveils-st-lumiere-2026-c3430.html\n官方Lumiere規格：https://www.st.com/content/st_com/en/about/innovation-and-technology/st-lumiere.html\n管理層數字交叉驗證：https://www.reuters.com/business/retail-consumer/stmicroelectronics-strikes-multibillion-dollar-amazon-deal-ai-data-centre-laser-2026-12-16/\n\n3）受影響供應商／角色\n・STMicroelectronics（STM／STMPA.PA）：InP CW雷射供應商、SiPh/BiCMOS foundry與光引擎平台整合者，直接受益並承擔擴產風險。\n・Amazon（AMZN）：具名AI資料中心客戶；採購付款與權證歸屬掛鉤，屬直接需求來源。\n・光迅科技（002281.SZ）／Almae：光迅控股Almae。11/27公告的匿名境外合作包含最多3億美元、6項InP專利許可、3台設備十年租賃與人員支援；與ST公告高度吻合，但雙方官方文件未互相點名，因此「ST即該匿名交易對手」仍標為高度可信推論，不當作完全確認。\n・Coherent（COHR）、Lumentum（LITE）、源杰科技（688498.SH）、三菱電機（6503.T）、住友電工（5802.T）為InP雷射／光元件競爭或互補參照；聯亞（3081.TWO）、環宇-KY（4991.TWO）為台灣InP磊晶／晶片相關間接曝險。沒有證據顯示既有訂單已轉單。\n\n4）合理推論\n具名AWS多年大單把ST的InP布局從技術與產能計畫推進到可驗證需求錨定。若Almae技術移轉、Tours擴產、CW可靠度認證與良率順利，ST可在2028起形成新的資料中心收入柱，並以InP＋SiPh＋EIC＋封裝的一站式平台提高單案價值與客戶黏著。成立條件是AWS實際採購付款、權證分期歸屬、量產良率及交期達標；數十億美元合約不能等同當期收入。\n\n5）潛在投資機會與風險\n機會：STM獲得明確需求背書並跨入高功率CW光源；Almae／光迅可能取得許可與設備交易對價；相關InP材料、設備與測試需求可能擴大，但供應商未具名。\n風險：2027收入仍小、2028才預期重大；超2.50億美元資本支出、技術移轉、產能爬坡與客戶驗收可能延誤。AWS集中、價格條款、權證稀釋、Coherent／Lumentum／亞洲供應商競爭、光源整合與替代架構均可能壓縮回報。未查即時估值，不判斷股價是否已反映。\n\n6）待驗證／追蹤\n追蹤合約最低採購承諾與年限、首批認證／量產出貨、2027與2028實際收入、Tours設備進場和良率、年產數億顆的爬坡節點、權證歸屬股數、CW功率／波長／封裝、AWS採用的模組或CPO/NPO架構，以及光迅對匿名交易對手與交割完成的後續公告。\n\n去重：既有通知包含11/27光迅／Almae匿名InP授權v1及12/3 ST收購PICadvanced v1。相較前次，新增的是具名AWS多年數十億美元CW雷射採購、付款掛鉤權證、ST對Almae能力的承接、量產資本支出／產能與收入時間軸。相關同日公告合併為一則，不另重複推送Almae v2。"
+          payload=json.dumps({"chat_id":chat,"text":message,"link_preview_options":{"is_disabled":True}},ensure_ascii=False).encode("utf-8")
+          req=urllib.request.Request("https://api.telegram.org/bot"+token+"/sendMessage",data=payload,headers={"Content-Type":"application/json"})
+          try:
+              with urllib.request.urlopen(req,timeout=30) as response:
+                  result=json.load(response)
+          except Exception:
+              raise SystemExit("Telegram delivery failed or unknown; do not retry blindly")
+          mid=result.get("result",{}).get("message_id")
+          if result.get("ok") is not True or type(mid) is not int or mid<=0:
+              raise SystemExit("Telegram receipt invalid")
+          receipt={"accepted":True,"message_id":mid,"event":"stmicro-aws-cw-laser-agreement-20261216","version":1}
+          with open("telegram-receipt.json","w") as f: json.dump(receipt,f)
+          print(json.dumps(receipt))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: optics-telegram-receipt-stmicro-aws-cw-laser-agreement-20261216-v1
+          path: telegram-receipt.json
