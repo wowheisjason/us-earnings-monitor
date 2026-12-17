@@ -1,0 +1,45 @@
+name: Optics Telegram delivery - Mingpu optical project delay v1
+on:
+  push:
+    branches: [codex/optics-delivery-mingpu-optical-project-delay-20261214-v1]
+    paths: [.github/workflows/optics-delivery-mingpu-optical-project-delay-20261214-v1.yml]
+permissions:
+  contents: read
+concurrency:
+  group: optics-delivery-mingpu-optical-project-delay-20261214-v1
+  cancel-in-progress: false
+jobs:
+  deliver:
+    if: github.run_attempt == 1
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send verified optics report
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python - <<'PY'
+          import os,json,urllib.request
+          token=os.environ.get("TELEGRAM_BOT_TOKEN")
+          chat=os.environ.get("TELEGRAM_CHAT_ID")
+          if not token or not chat:
+              raise SystemExit("Telegram credentials unavailable")
+          message="AI光通訊重大進展｜銘普光磁高速光模組改建案延後一年\n\n1）重大變化及通知門檻\n銘普光磁（002902.SZ）董事會於2026/12/14通過，把「光模組及光器件產品改建項目」預定可使用日由2026/12/31延至2027/12/31。這是已決議的量產能力建置延期，不是展示或一般行銷；截至2026/9/30僅完成30.59%，且公司明言前期投入只支撐客戶驗證與小規模試產、並非規模量產產能，足以改變近一年高速光模組營收轉化與追趕同業的判斷。\n\n2）已確認事實\n・事件日：2026/12/14董事會決議；公告日：2026/12/15；新預計完成日：2027/12/31。\n・改建案總投資13,475.98萬元人民幣，變更後使用募集資金12,567.66萬元；截至2026/9/30累計投入3,844.39萬元，進度30.59%。\n・公司理由：光通訊技術與設備更新快，一次大量購置可能造成閒置及減值，因此分批選型、採購與進場。公司稱除該理由外無其他妨礙，但這屬管理層陳述。\n・12/11監管問詢回覆顯示：2026年1–9月400G/800G光模組產能5.19千件、利用率119.89%；銷售額1,721.58萬元（2025全年187.97萬元），截至9/30在手訂單1,237.81萬元。400G/800G已向匿名客戶A–D批量出貨，E–I驗證中。\n・1.6T、COC、ELSFP及NPO尚無規模化產能，僅有少量試樣收入；1.6T為匿名客戶J、K驗證，COC、ELSFP、NPO仍在驗證，未披露在手訂單。不能把送樣／驗證等同量產或營收放量。\n・本次延後的是前次募集資金12,567.66萬元的改建案；另行申請、尚待完成發行程序的新募投（規劃高速光模組350萬件/年等）是不同項目，不能合併視為既有產能。\n\n3）供應鏈與競爭位置\n銘普光磁是中國光器件／光模組供應商，對400G/800G為直接曝險，對1.6T、NPO仍屬驗證階段。中際旭創（300308.SZ）、新易盛（300502.SZ）、光迅科技（002281.SZ）是公司監管回覆列示的頭部競爭者；天孚通信（300394.SZ）、長芯博創（300548.SZ）偏光器件。延期可能擴大銘普與已具規模量產及頭部客戶認證者的差距，但沒有證據證明訂單已轉給任何特定競爭者，也不能據此推論InP、EML或整條光通訊鏈短缺。\n\n4）合理推論\n短期偏負面：原定2026年底形成的規模化、較自動化能力延後一年，限制高階模組收入與固定成本吸收，客戶驗證轉正式量產的時間也可能後移。反面因素是分批投資可降低設備快速淘汰及減值。400G/800G利用率超100%與改建案延後並不矛盾：前者是小規模既有產線，後者是尚未建成的規模量產能力；兩者合看顯示需求／接單能力可能存在，但商業規模仍小，且1.6T尚未跨過認證與量產門檻。影響主要落在2027年前後，成立條件是延期沒有再度延長、客戶驗證能轉訂單且新資金可如期到位。\n\n5）投資機會與風險\n潛在受益者僅能條件式看待：若銘普無法承接需求，已認證且有量產能力的模組／器件供應商可能承接溢出，但目前無可核實轉單。銘普的催化劑包括1.6T具名或可核實認證、批量訂單、改建案季度投入加速、良率與自動化提升。主要風險是再次延期、匿名客戶驗證失敗、訂單規模不及大幅擴產假設、新募資／攤薄、技術轉向矽光／LPO／NPO／CPO造成設備過時，以及產能過剩。未檢查即時估值，不判斷股價是否已反映。\n\n6）待驗證與追蹤\n追蹤2027年各季累計投入與完工比例、400G/800G實際出貨和毛利、1.6T／NPO認證及首批量產訂單、具名客戶或獨立驗證、現有5.19千件產能口徑、在手訂單變化、新募資核准與資金到位。去重：既有Telegram與GitHub事件分支未發現銘普／002902同事件；但無法取得所有外部歷史通知，故不宣稱全面去重。\n\n官方公告（2026/12/15）：\nhttps://oss.mentech.cn/mentech-cn/upload/files/article/20261215/17973044904808369.pdf\n官方監管問詢回覆（2026/12/11）：\nhttps://oss.mentech.cn/mentech-cn/upload/files/article/20261215/17973044474057247.pdf\n公司IR索引：\nhttps://www.mentech.cn/investor_relations.html\n媒體交叉檢視（2026/12/16，非獨立訂單證據）：\nhttps://www.nbd.com.cn/articles/2026-12-16/4679823.html"
+          payload=json.dumps({"chat_id":chat,"text":message,"link_preview_options":{"is_disabled":True}}).encode()
+          req=urllib.request.Request("https://api.telegram.org/bot"+token+"/sendMessage",data=payload,headers={"Content-Type":"application/json"})
+          try:
+              with urllib.request.urlopen(req,timeout=30) as response:
+                  result=json.load(response)
+          except Exception:
+              raise SystemExit("Telegram delivery failed or unknown; do not retry blindly")
+          mid=result.get("result",{}).get("message_id")
+          if result.get("ok") is not True or type(mid) is not int or mid<=0:
+              raise SystemExit("Telegram receipt invalid")
+          receipt={"accepted":True,"message_id":mid,"event":"mingpu-optical-project-delay-20261214","version":1}
+          with open("telegram-receipt.json","w") as f: json.dump(receipt,f)
+          print(json.dumps(receipt))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: optics-telegram-receipt
+          path: telegram-receipt.json
