@@ -1,0 +1,45 @@
+name: Optics delivery - Shijia CW DFB orders v1
+on:
+  push:
+    branches: [codex/optics-delivery-shijia-cw-dfb-orders-20261217-v1]
+    paths: [.github/workflows/optics-delivery-shijia-cw-dfb-orders-20261217-v1.yml]
+permissions:
+  contents: read
+concurrency:
+  group: optics-delivery-shijia-cw-dfb-orders-20261217-v1
+  cancel-in-progress: false
+jobs:
+  deliver:
+    if: github.run_attempt == 1
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send verified optics report
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python - <<'PY'
+          import os,json,urllib.request
+          token=os.environ.get("TELEGRAM_BOT_TOKEN")
+          chat=os.environ.get("TELEGRAM_CHAT_ID")
+          if not token or not chat:
+              raise SystemExit("Telegram credentials unavailable")
+          message="AI光通訊重大進展｜2026/12/17\n仕佳光子（688313.SH）量化揭露100mW CW DFB雷射晶片大額在手訂單。\n\n1) 重大變化／通知門檻\n上交所12/17監管回覆首次把客戶分布、交期、取消條款與產能覆蓋率量化：截至11/30，100mW CW DFB在手訂單人民幣85,274.71萬元，對應400G／800G／1.6T矽光模組。這是已簽訂、具交易內容的訂單，不只是需求預測；規模約為公司2025年營收21.291億元的40.1%，雖跨2026/12–2028/10交付，仍足以提高營收能見度。\n\n2) 已確認事實\n• 公告日：2026/12/17；訂單統計日：11/30。事件日為各訂單簽訂／更新日，未逐筆披露。\n• 匿名客戶C-1、K、J、Q金額分別38,520.25萬、35,360.00萬、7,127.60萬、4,266.87萬元，占45.17%、41.47%、8.36%、5.00%；前兩名合計86.64%。\n• 交付期：C-1至2028/3、K至2028/10、J至2027/4、Q於2027/2至Q4。\n• 100mW產品2026年7/8/9月銷售額746／1,099／2,258萬元；屬已實現銷售，不是指引。\n• 在手訂單數量覆蓋本次新增產能逾40%，金額覆蓋完全達產年預估收入逾80%。先前官方文件規劃新增年產7,200萬只、T+5完全達產；募投仍待審核與註冊。\n• 400mW CW DFB COC面向3.2T／CPO，目前僅小批量出貨；單筆訂單均低於1,000萬元、預計2026/12交付，對新增產能與達產收入覆蓋均低於1%。不能把100mW訂單直接外推到CPO光源放量。\n\n3) 供應鏈與競爭\n仕佳光子是直接受益者，角色為InP CW DFB晶片／COC與AWG、FAU等元件供應商；下游客戶未具名，不猜測。國內外高功率CW供應商將面臨其擴產競爭，但文件未提供可比價格、良率或市占，不能判定替代份額。此事件屬CW外置／矽光光源鏈，不代表EML或整條光通訊鏈缺貨。\n\n4) 合理推論\n若訂單按期交付、良率與售價達標，2027–2028年有望形成較高可見度並改善有源產品規模效應。成立條件是募投設備按期爬坡、客戶驗收與價格未大幅下修。前兩客戶高度集中使單一客戶排程變動可能顯著影響季度收入。\n\n5) 投資機會與風險\n催化劑：月度交付延續爬升、募投核准、100mW良率／毛利改善、400mW由小批量轉量產。風險：C-1可按季取消或延後未交貨品；距交期不足30日主要僅保障已製成品與專用料成本。另有價格競爭、擴產延誤、認證失敗、客戶集中及遠期產能過剩。未查即時股價，不判斷是否已反映。\n\n6) 待驗證／去重\n待追蹤：實際出貨量、收入認列、ASP／良率、預收款、訂單取消率、400mW客戶認證。11/20文件曾披露相關訂單約8.8億元；本次新增的是四客戶精確拆分、交期、約束條款及產能覆蓋。新數字較前值低約3.1%，可能受已交付、訂單更新或口徑差異影響，不能直接解讀為需求轉弱。既有GitHub投遞分支未發現同事件；無法宣稱其他系統已完成全面歷史去重。\n\n官方上交所公告頁（文件名：审核中心意见落实函的回复，12/17）：\nhttps://www.sse.com.cn/assortment/stock/list/info/announcement/index.shtml?productId=688313\n官方前次申報稿（11/20，產能／量產基準）：\nhttps://static.sse.com.cn/stock/disclosure/announcement/c/202611/688313_20261120_84F0.pdf"
+          payload=json.dumps({"chat_id":chat,"text":message,"link_preview_options":{"is_disabled":True}}).encode()
+          req=urllib.request.Request("https://api.telegram.org/bot"+token+"/sendMessage",data=payload,headers={"Content-Type":"application/json"})
+          try:
+              with urllib.request.urlopen(req,timeout=30) as response:
+                  result=json.load(response)
+          except Exception:
+              raise SystemExit("Telegram delivery failed or unknown; do not retry blindly")
+          mid=result.get("result",{}).get("message_id")
+          if result.get("ok") is not True or type(mid) is not int or mid<=0:
+              raise SystemExit("Telegram receipt invalid")
+          receipt={"accepted":True,"message_id":mid,"event":"shijia-cw-dfb-orders-20261217","version":1}
+          with open("telegram-receipt.json","w") as f: json.dump(receipt,f)
+          print(json.dumps(receipt))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: optics-telegram-receipt-shijia-cw-dfb-orders-20261217-v1
+          path: telegram-receipt.json
