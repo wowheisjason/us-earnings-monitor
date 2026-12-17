@@ -3642,7 +3642,7 @@
       "status": "needs_human_review",
       "report_version": 1,
       "last_analyzed_document_count": 1,
-      "updated_at": "2026-12-16T22:14:27-05:00",
+      "updated_at": "2026-12-16T22:38:27-05:00",
       "collection_status": {
         "source_manifest": {
           "document_count": 2,
@@ -4007,7 +4007,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-16T22:14:27-05:00",
+      "updated_at": "2026-12-16T22:38:27-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -4305,7 +4305,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-16T22:14:27-05:00",
+      "updated_at": "2026-12-16T22:38:27-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -4616,7 +4616,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-16T22:14:27-05:00",
+      "updated_at": "2026-12-16T22:38:27-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -4850,7 +4850,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-16T22:14:27-05:00",
+      "updated_at": "2026-12-16T22:38:27-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -5001,7 +5001,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-16T22:14:27-05:00",
+      "updated_at": "2026-12-16T22:38:27-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -5450,7 +5450,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-16T22:14:27-05:00",
+      "updated_at": "2026-12-16T22:38:27-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -5607,7 +5607,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-16T22:14:27-05:00",
+      "updated_at": "2026-12-16T22:38:27-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -5681,7 +5681,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-16T22:14:27-05:00",
+      "updated_at": "2026-12-16T22:38:27-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -5757,7 +5757,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-16T22:14:27-05:00",
+      "updated_at": "2026-12-16T22:38:27-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -5907,7 +5907,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-16T22:14:27-05:00",
+      "updated_at": "2026-12-16T22:38:27-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -6058,7 +6058,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-16T22:14:27-05:00",
+      "updated_at": "2026-12-16T22:38:27-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -6132,7 +6132,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-16T22:14:27-05:00",
+      "updated_at": "2026-12-16T22:38:27-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -6296,7 +6296,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-16T22:14:27-05:00",
+      "updated_at": "2026-12-16T22:38:27-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -6760,7 +6760,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-16T22:14:27-05:00",
+      "updated_at": "2026-12-16T22:38:27-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -6838,7 +6838,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-16T22:14:27-05:00",
+      "updated_at": "2026-12-16T22:38:27-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -6911,7 +6911,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-16T22:14:27-05:00",
+      "updated_at": "2026-12-16T22:38:27-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -6983,7 +6983,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-16T22:14:27-05:00",
+      "updated_at": "2026-12-16T22:38:27-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -7059,7 +7059,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-16T22:14:27-05:00",
+      "updated_at": "2026-12-16T22:38:27-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -7354,7 +7354,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-16T22:14:27-05:00",
+      "updated_at": "2026-12-16T22:38:27-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -7432,7 +7432,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-16T22:14:27-05:00",
+      "updated_at": "2026-12-16T22:38:27-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -7593,7 +7593,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-16T22:14:27-05:00",
+      "updated_at": "2026-12-16T22:38:27-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -7742,7 +7742,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-16T22:14:27-05:00",
+      "updated_at": "2026-12-16T22:38:27-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -7818,7 +7818,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-16T22:14:27-05:00",
+      "updated_at": "2026-12-16T22:38:27-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -7893,7 +7893,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-16T22:14:27-05:00",
+      "updated_at": "2026-12-16T22:38:27-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -7969,7 +7969,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-16T22:14:27-05:00",
+      "updated_at": "2026-12-16T22:38:27-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -8046,7 +8046,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-16T22:14:27-05:00",
+      "updated_at": "2026-12-16T22:38:27-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -8121,7 +8121,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-16T22:14:27-05:00",
+      "updated_at": "2026-12-16T22:38:27-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -8198,7 +8198,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-16T22:14:27-05:00",
+      "updated_at": "2026-12-16T22:38:27-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -8351,7 +8351,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-16T22:14:27-05:00",
+      "updated_at": "2026-12-16T22:38:27-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -8696,7 +8696,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-16T22:14:27-05:00",
+      "updated_at": "2026-12-16T22:38:27-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -8775,7 +8775,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-16T22:14:27-05:00",
+      "updated_at": "2026-12-16T22:38:27-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -8918,7 +8918,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-16T22:14:27-05:00",
+      "updated_at": "2026-12-16T22:38:27-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -8998,7 +8998,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-16T18:30:37-05:00",
+      "updated_at": "2026-12-16T22:38:27-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -9075,7 +9075,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-16T22:14:27-05:00",
+      "updated_at": "2026-12-16T22:38:27-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -9151,7 +9151,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-16T22:14:27-05:00",
+      "updated_at": "2026-12-16T22:38:27-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -9380,10 +9380,10 @@
         "official_ir:5083c8820f366750a5496894",
         "official_ir:a676ee8466d7d6a0c2cac2ff"
       ],
-      "status": "collecting",
+      "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-16T21:24:03-05:00",
+      "updated_at": "2026-12-16T22:38:27-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -111714,6 +111714,1610 @@
             "density_errors": [],
             "numeric_provenance_errors": [],
             "strong_claim_errors": []
+          }
+        }
+      },
+      "evidence_repair_policy": 3,
+      "revision_contract_version": 2,
+      "audit_gate_version": 3
+    },
+    "AVGO_2026-11-01_Q4": {
+      "pipeline_version": 6,
+      "evidence_fingerprint": "b6ea7e258ef347abaecf75ebb5ff01ac7cece417ba16ff60d81a84b842b9353e",
+      "stages": {
+        "v5_extract_batch_1": {
+          "payload": {
+            "processed_unit_ids": [
+              "sec_edgar:0001730168-26-000094:avgo-20261101.htm#u1",
+              "sec_edgar:0001730168-26-000094:avgo-20261101.htm#u2"
+            ],
+            "cards": []
+          }
+        },
+        "v5_extract_batch_2": {
+          "payload": {
+            "processed_unit_ids": [
+              "sec_edgar:0001730168-26-000094:avgo-20261101.htm#u3",
+              "sec_edgar:0001730168-26-000094:avgo-20261101.htm#u4"
+            ],
+            "cards": []
+          }
+        },
+        "v5_extract_batch_3": {
+          "payload": {
+            "processed_unit_ids": [
+              "sec_edgar:0001730168-26-000094:avgo-20261101.htm#u5",
+              "sec_edgar:0001730168-26-000094:avgo-20261101.htm#u6"
+            ],
+            "cards": []
+          }
+        },
+        "v5_extract_batch_4": {
+          "payload": {
+            "processed_unit_ids": [
+              "sec_edgar:0001730168-26-000094:avgo-20261101.htm#structured"
+            ],
+            "cards": [
+              {
+                "unit_id": "sec_edgar:0001730168-26-000094:avgo-20261101.htm#structured",
+                "card_type": "fact",
+                "topic": "demand_revenue",
+                "fact_class": "objective_fact",
+                "statement": "Revenue from contract with customer excluding assessed tax was 106,531 million USD.",
+                "materiality_candidate": 5,
+                "quote": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax: 106,531",
+                "metric": "revenue",
+                "value": "106,531",
+                "unit": "USD",
+                "metric_type": "other"
+              },
+              {
+                "unit_id": "sec_edgar:0001730168-26-000094:avgo-20261101.htm#structured",
+                "card_type": "fact",
+                "topic": "margin_unit_economics",
+                "fact_class": "objective_fact",
+                "statement": "Gross profit was 73,013 million USD.",
+                "materiality_candidate": 4,
+                "quote": "us-gaap:GrossProfit: 73,013",
+                "metric": "gross_profit",
+                "value": "73,013",
+                "unit": "USD",
+                "metric_type": "other"
+              },
+              {
+                "unit_id": "sec_edgar:0001730168-26-000094:avgo-20261101.htm#structured",
+                "card_type": "fact",
+                "topic": "margin_unit_economics",
+                "fact_class": "objective_fact",
+                "statement": "Operating income loss was 54,742 million USD.",
+                "materiality_candidate": 4,
+                "quote": "us-gaap:OperatingIncomeLoss: 54,742",
+                "metric": "operating_income",
+                "value": "54,742",
+                "unit": "USD",
+                "metric_type": "other"
+              }
+            ]
+          }
+        },
+        "v5_evidence_repair_v3_4": {
+          "payload": {
+            "cards": [
+              {
+                "unit_id": "sec_edgar:0001730168-26-000094:avgo-20261101.htm#structured",
+                "card_type": "fact",
+                "topic": "demand_revenue",
+                "fact_class": "objective_fact",
+                "statement": "Revenue from contract with customer excluding assessed tax was 106,531 million USD.",
+                "materiality_candidate": 5,
+                "quote": "Revenue from contract with customer excluding assessed tax was 106,531 million USD.",
+                "metric": "revenue",
+                "value": "106531",
+                "unit": "USD",
+                "metric_type": "other",
+                "card_id": "c1:sec_edgar:0001730168-26-000094:avgo-20261101.htm#structured",
+                "document_key": "sec_edgar:0001730168-26-000094:avgo-20261101.htm",
+                "source": "sec_edgar",
+                "provenance": "primary_or_official",
+                "position": 0,
+                "evidence": {
+                  "document_key": "sec_edgar:0001730168-26-000094:avgo-20261101.htm",
+                  "quote": "Revenue from contract with customer excluding assessed tax was 106,531 million USD."
+                }
+              },
+              {
+                "unit_id": "sec_edgar:0001730168-26-000094:avgo-20261101.htm#structured",
+                "card_type": "fact",
+                "topic": "margin_unit_economics",
+                "fact_class": "objective_fact",
+                "statement": "Gross profit was 73,013 million USD.",
+                "materiality_candidate": 4,
+                "quote": "Gross profit was 73,013 million USD.",
+                "metric": "gross_profit",
+                "value": "73013",
+                "unit": "USD",
+                "metric_type": "other",
+                "card_id": "c2:sec_edgar:0001730168-26-000094:avgo-20261101.htm#structured",
+                "document_key": "sec_edgar:0001730168-26-000094:avgo-20261101.htm",
+                "source": "sec_edgar",
+                "provenance": "primary_or_official",
+                "position": 0,
+                "evidence": {
+                  "document_key": "sec_edgar:0001730168-26-000094:avgo-20261101.htm",
+                  "quote": "Gross profit was 73,013 million USD."
+                }
+              },
+              {
+                "unit_id": "sec_edgar:0001730168-26-000094:avgo-20261101.htm#structured",
+                "card_type": "fact",
+                "topic": "margin_unit_economics",
+                "fact_class": "objective_fact",
+                "statement": "Operating income loss was 54,742 million USD.",
+                "materiality_candidate": 4,
+                "quote": "Operating income loss was 54,742 million USD.",
+                "metric": "operating_income",
+                "value": "54742",
+                "unit": "USD",
+                "metric_type": "other",
+                "card_id": "c3:sec_edgar:0001730168-26-000094:avgo-20261101.htm#structured",
+                "document_key": "sec_edgar:0001730168-26-000094:avgo-20261101.htm",
+                "source": "sec_edgar",
+                "provenance": "primary_or_official",
+                "position": 0,
+                "evidence": {
+                  "document_key": "sec_edgar:0001730168-26-000094:avgo-20261101.htm",
+                  "quote": "Operating income loss was 54,742 million USD."
+                }
+              }
+            ],
+            "processed_unit_ids": [
+              "sec_edgar:0001730168-26-000094:avgo-20261101.htm#structured"
+            ],
+            "replace_only_invalid_cards": true
+          }
+        },
+        "v5_extract_batch_5": {
+          "payload": {
+            "processed_unit_ids": [
+              "official_ir:5083c8820f366750a5496894#u1",
+              "official_ir:5083c8820f366750a5496894#u2"
+            ],
+            "cards": [
+              {
+                "unit_id": "official_ir:5083c8820f366750a5496894#u1",
+                "card_type": "fact",
+                "topic": "demand_revenue",
+                "fact_class": "objective_fact",
+                "statement": "Fourth quarter fiscal 2026 revenue was $35,442 million, up 97% year-over-year.",
+                "materiality_candidate": 5,
+                "quote": "Revenue\n$\n35,442\n$\n18,015\n+97\n%",
+                "metric": "revenue",
+                "value": "35442",
+                "unit": "USD_Millions",
+                "period": "Q4_2026",
+                "comparison_value": "18015",
+                "comparison_period": "Q4_2025",
+                "reported_change": "+97%"
+              },
+              {
+                "unit_id": "official_ir:5083c8820f366750a5496894#u1",
+                "card_type": "fact",
+                "topic": "margin_unit_economics",
+                "fact_class": "objective_fact",
+                "statement": "Fourth quarter fiscal 2026 GAAP operating income was $19,436 million and non-GAAP operating income was $23,551 million.",
+                "materiality_candidate": 4,
+                "quote": "Operating income\n$\n19,436\n$\n7,508\n+159\n%\n$\n23,551\n$\n11,921\n+98\n%",
+                "metric": "operating_income",
+                "value": "19436",
+                "unit": "USD_Millions",
+                "period": "Q4_2026"
+              },
+              {
+                "unit_id": "official_ir:5083c8820f366750a5496894#u1",
+                "card_type": "fact",
+                "topic": "cash_capex",
+                "fact_class": "objective_fact",
+                "statement": "Fourth quarter fiscal 2026 cash flow from operations was $14,289 million and free cash flow was $13,344 million.",
+                "materiality_candidate": 4,
+                "quote": "Cash flow from operations\n$\n14,289\n$\n7,703\n+85\n%\nFree cash flow\n$\n13,344\n$\n7,466\n+79\n%",
+                "metric": "free_cash_flow",
+                "value": "13344",
+                "unit": "USD_Millions",
+                "period": "Q4_2026",
+                "comparison_value": "7466",
+                "comparison_period": "Q4_2025",
+                "reported_change": "+79%"
+              },
+              {
+                "unit_id": "official_ir:5083c8820f366750a5496894#u1",
+                "card_type": "guidance",
+                "topic": "guidance",
+                "fact_class": "company_guidance",
+                "statement": "First quarter fiscal year 2027 revenue guidance is approximately $38.7 billion.",
+                "materiality_candidate": 5,
+                "quote": "First quarter fiscal year 2027 revenue guidance of approximately\n$38.7 billion",
+                "metric": "revenue",
+                "period": "Q1_2027",
+                "guidance_type": "point",
+                "value": "38700",
+                "unit": "USD_Millions"
+              },
+              {
+                "unit_id": "official_ir:5083c8820f366750a5496894#u1",
+                "card_type": "management_claim",
+                "topic": "demand_revenue",
+                "fact_class": "management_claim",
+                "statement": "Q4 AI semiconductor revenue was $22.3 billion, increasing 245% year-over-year, with expected Q1 2027 AI semiconductor revenue of $26.0 billion.",
+                "materiality_candidate": 5,
+                "quote": "In Q4, AI semiconductor revenue of\n$22.3 billion\nincreased 245% year-over-year,\" said\nHock Tan\n, President and CEO of\nBroadcom Inc.\n\"The robust growth continues in Q1 2027, and we expect AI semiconductor revenue of\n$26.0 billion\n.\"",
+                "speaker": "Hock Tan"
+              },
+              {
+                "unit_id": "official_ir:5083c8820f366750a5496894#u2",
+                "card_type": "fact",
+                "topic": "cash_capex",
+                "fact_class": "objective_fact",
+                "statement": "Cash and cash equivalents at the end of the fiscal quarter were $28.6 billion.",
+                "materiality_candidate": 3,
+                "quote": "The Company's cash and cash equivalents at the end of the fiscal quarter were\n$28.6 billion",
+                "metric": "cash_and_cash_equivalents",
+                "value": "28600",
+                "unit": "USD_Millions",
+                "period": "Q4_2026"
+              }
+            ]
+          }
+        },
+        "v5_extract_batch_6": {
+          "payload": {
+            "processed_unit_ids": [
+              "official_ir:5083c8820f366750a5496894#u3",
+              "official_ir:5083c8820f366750a5496894#u4"
+            ],
+            "cards": [
+              {
+                "unit_id": "official_ir:5083c8820f366750a5496894#u4",
+                "card_type": "fact",
+                "topic": "demand_revenue",
+                "fact_class": "objective_fact",
+                "statement": "Revenue for the fiscal quarter ended November 1, 2026 was $35,442 million.",
+                "materiality_candidate": 5,
+                "quote": "Revenue\n$\n35,442",
+                "metric": "Revenue",
+                "value": "35,442",
+                "unit": "USD_Millions",
+                "period": "Q4_2026",
+                "comparison_value": "18,015",
+                "comparison_period": "Q4_2025"
+              },
+              {
+                "unit_id": "official_ir:5083c8820f366750a5496894#u4",
+                "card_type": "fact",
+                "topic": "margin_unit_economics",
+                "fact_class": "objective_fact",
+                "statement": "Gross profit for the fiscal quarter ended November 1, 2026 was $23,985 million.",
+                "materiality_candidate": 4,
+                "quote": "Gross profit\n23,985",
+                "metric": "Gross profit",
+                "value": "23,985",
+                "unit": "USD_Millions",
+                "period": "Q4_2026",
+                "comparison_value": "12,249",
+                "comparison_period": "Q4_2025"
+              }
+            ]
+          }
+        },
+        "v5_extract_batch_7": {
+          "payload": {
+            "processed_unit_ids": [
+              "official_ir:5083c8820f366750a5496894#u5",
+              "official_ir:5083c8820f366750a5496894#u6"
+            ],
+            "cards": [
+              {
+                "unit_id": "official_ir:5083c8820f366750a5496894#u5",
+                "card_type": "fact",
+                "topic": "demand_revenue",
+                "fact_class": "objective_fact",
+                "statement": "Gross profit on GAAP basis was $23,985 million for the fiscal quarter ended November 1, 2026.",
+                "materiality_candidate": 3,
+                "quote": "Gross profit on GAAP basis\n$\n23,985",
+                "metric": "Gross profit",
+                "value": "23985",
+                "unit": "USD_MILLIONS",
+                "period": "Q4_2026",
+                "metric_type": "other"
+              },
+              {
+                "unit_id": "official_ir:5083c8820f366750a5496894#u6",
+                "card_type": "capital",
+                "topic": "cash_capex",
+                "fact_class": "objective_fact",
+                "statement": "Net cash provided by operating activities was $14,289 million and purchases of property, plant and equipment were $945 million, resulting in free cash flow of $13,344 million for the fiscal quarter ended November 1, 2026.",
+                "materiality_candidate": 4,
+                "quote": "Net cash provided by operating activities\n$\n14,289\n$\n14,197\n$\n7,703\n$\n47,239\n$\n27,537\nPurchases of property, plant and equipment\n(945)\n(532)\n(237)\n(1,958)\n(623)\nFree cash flow\n$\n13,344\n$\n13,665\n$\n7,466\n$\n45,281\n$\n26,914",
+                "metric": "Free cash flow",
+                "value": "13344",
+                "unit": "USD_MILLIONS",
+                "period": "Q4_2026",
+                "metric_type": "standard_fcf",
+                "reconciliation": [
+                  {
+                    "item": "Net cash provided by operating activities",
+                    "value": "14289",
+                    "unit": "USD_MILLIONS",
+                    "evidence": {
+                      "quote": "Net cash provided by operating activities\n$\n14,289"
+                    }
+                  },
+                  {
+                    "item": "Purchases of property, plant and equipment",
+                    "value": "-945",
+                    "unit": "USD_MILLIONS",
+                    "evidence": {
+                      "quote": "Purchases of property, plant and equipment\n(945)"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "v5_extract_batch_8": {
+          "payload": {
+            "processed_unit_ids": [
+              "official_ir:5083c8820f366750a5496894#u7",
+              "official_ir:a676ee8466d7d6a0c2cac2ff#u1"
+            ],
+            "cards": [
+              {
+                "unit_id": "official_ir:5083c8820f366750a5496894#u7",
+                "card_type": "fact",
+                "topic": "cash_capex",
+                "fact_class": "objective_fact",
+                "statement": "Cash and cash equivalents at end of period was $28,624 million.",
+                "materiality_candidate": 3,
+                "quote": "Cash and cash equivalents at end of period\n$\n28,624",
+                "metric": "cash_and_cash_equivalents",
+                "value": "28624",
+                "unit": "USD_M",
+                "metric_type": "other"
+              }
+            ]
+          }
+        },
+        "facts": {
+          "payload": {
+            "research_pipeline_version": 5,
+            "coverage": {
+              "documents": [
+                {
+                  "document_key": "sec_edgar:0001730168-26-000094:avgo-20261101.htm",
+                  "title": "Broadcom Form 10-K — 10-K",
+                  "document_kind": "other",
+                  "selection_mode": "full",
+                  "raw_chars": 362674,
+                  "extracted_chars": 24000,
+                  "source_truncated": false,
+                  "raw_paragraphs": 1,
+                  "relevant_paragraphs": 1,
+                  "unit_count": 7,
+                  "transcript": false
+                },
+                {
+                  "document_key": "official_ir:5083c8820f366750a5496894",
+                  "title": "Broadcom Inc. Announces Fourth Quarter and Fiscal Year 2026 Financial Results and Quarterly Dividend",
+                  "document_kind": "financial_results",
+                  "selection_mode": "full",
+                  "raw_chars": 25438,
+                  "extracted_chars": 25438,
+                  "source_truncated": false,
+                  "raw_paragraphs": 1,
+                  "relevant_paragraphs": 1,
+                  "unit_count": 7,
+                  "transcript": false
+                },
+                {
+                  "document_key": "official_ir:a676ee8466d7d6a0c2cac2ff",
+                  "title": "Broadcom Inc. to Announce Fourth Quarter and Fiscal Year 2026 Financial Results on Wednesday, December 9, 2026",
+                  "document_kind": "financial_results",
+                  "selection_mode": "full",
+                  "raw_chars": 3043,
+                  "extracted_chars": 3043,
+                  "source_truncated": false,
+                  "raw_paragraphs": 1,
+                  "relevant_paragraphs": 1,
+                  "unit_count": 1,
+                  "transcript": false
+                }
+              ],
+              "expected_unit_ids": [
+                "sec_edgar:0001730168-26-000094:avgo-20261101.htm#u1",
+                "sec_edgar:0001730168-26-000094:avgo-20261101.htm#u2",
+                "sec_edgar:0001730168-26-000094:avgo-20261101.htm#u3",
+                "sec_edgar:0001730168-26-000094:avgo-20261101.htm#u4",
+                "sec_edgar:0001730168-26-000094:avgo-20261101.htm#u5",
+                "sec_edgar:0001730168-26-000094:avgo-20261101.htm#u6",
+                "sec_edgar:0001730168-26-000094:avgo-20261101.htm#structured",
+                "official_ir:5083c8820f366750a5496894#u1",
+                "official_ir:5083c8820f366750a5496894#u2",
+                "official_ir:5083c8820f366750a5496894#u3",
+                "official_ir:5083c8820f366750a5496894#u4",
+                "official_ir:5083c8820f366750a5496894#u5",
+                "official_ir:5083c8820f366750a5496894#u6",
+                "official_ir:5083c8820f366750a5496894#u7",
+                "official_ir:a676ee8466d7d6a0c2cac2ff#u1"
+              ],
+              "expected_unit_count": 15,
+              "transcript_unit_count": 0,
+              "qa_unit_count": 0,
+              "source_truncated_documents": [],
+              "processed_unit_ids": [
+                "sec_edgar:0001730168-26-000094:avgo-20261101.htm#u1",
+                "sec_edgar:0001730168-26-000094:avgo-20261101.htm#u2",
+                "sec_edgar:0001730168-26-000094:avgo-20261101.htm#u3",
+                "sec_edgar:0001730168-26-000094:avgo-20261101.htm#u4",
+                "sec_edgar:0001730168-26-000094:avgo-20261101.htm#u5",
+                "sec_edgar:0001730168-26-000094:avgo-20261101.htm#u6",
+                "sec_edgar:0001730168-26-000094:avgo-20261101.htm#structured",
+                "official_ir:5083c8820f366750a5496894#u1",
+                "official_ir:5083c8820f366750a5496894#u2",
+                "official_ir:5083c8820f366750a5496894#u3",
+                "official_ir:5083c8820f366750a5496894#u4",
+                "official_ir:5083c8820f366750a5496894#u5",
+                "official_ir:5083c8820f366750a5496894#u6",
+                "official_ir:5083c8820f366750a5496894#u7",
+                "official_ir:a676ee8466d7d6a0c2cac2ff#u1"
+              ],
+              "processed_unit_count": 15,
+              "missing_unit_ids": [],
+              "unexpected_unit_ids": [],
+              "coverage_ratio": 1.0,
+              "complete": true
+            },
+            "research_packet": {
+              "packet_version": 5,
+              "coverage": {
+                "expected_unit_count": 15,
+                "processed_unit_count": 15,
+                "coverage_ratio": 1.0,
+                "complete": true,
+                "transcript_unit_count": 0,
+                "qa_unit_count": 0,
+                "missing_unit_ids": [],
+                "source_truncated_documents": []
+              },
+              "topic_inventory": {
+                "cash_capex": 4,
+                "demand_revenue": 5,
+                "guidance": 1,
+                "margin_unit_economics": 4
+              },
+              "selection": {
+                "raw_card_count": 14,
+                "deduped_card_count": 14,
+                "selected_card_count": 14,
+                "omitted_low_materiality_card_count": 0,
+                "selected_topic_counts": {
+                  "cash_capex": 2,
+                  "demand_revenue": 4,
+                  "guidance": 1,
+                  "margin_unit_economics": 4
+                }
+              },
+              "cards": [
+                {
+                  "card_id": "c1:official_ir:5083c8820f366750a5496894#u1",
+                  "card_type": "fact",
+                  "topic": "demand_revenue",
+                  "statement": "Fourth quarter fiscal 2026 revenue was $35,442 million, up 97% year-over-year.",
+                  "metric": "revenue",
+                  "value": "35442",
+                  "unit": "USD_Millions",
+                  "period": "Q4_2026",
+                  "comparison_value": "18015",
+                  "comparison_period": "Q4_2025",
+                  "reported_change": "+97%",
+                  "materiality_candidate": 5,
+                  "fact_class": "objective_fact",
+                  "source": "official_ir",
+                  "provenance": "primary_or_official",
+                  "unit_id": "official_ir:5083c8820f366750a5496894#u1",
+                  "document_key": "official_ir:5083c8820f366750a5496894",
+                  "quote": "Revenue\n$\n35,442\n$\n18,015\n+97\n%"
+                },
+                {
+                  "card_id": "c5:official_ir:5083c8820f366750a5496894#u1",
+                  "card_type": "management_claim",
+                  "topic": "demand_revenue",
+                  "statement": "Q4 AI semiconductor revenue was $22.3 billion, increasing 245% year-over-year, with expected Q1 2027 AI semiconductor revenue of $26.0 billion.",
+                  "materiality_candidate": 5,
+                  "fact_class": "management_claim",
+                  "speaker": "Hock Tan",
+                  "source": "official_ir",
+                  "provenance": "primary_or_official",
+                  "unit_id": "official_ir:5083c8820f366750a5496894#u1",
+                  "document_key": "official_ir:5083c8820f366750a5496894",
+                  "quote": "In Q4, AI semiconductor revenue of\n$22.3 billion\nincreased 245% year-over-year,\" said\nHock Tan\n, President and CEO of\nBroadcom Inc.\n\"The robust growth continues in Q1 2027, and we expect AI semiconductor revenue of\n$26.0 billion\n.\""
+                },
+                {
+                  "card_id": "c1:official_ir:5083c8820f366750a5496894#u4",
+                  "card_type": "fact",
+                  "topic": "demand_revenue",
+                  "statement": "Revenue for the fiscal quarter ended November 1, 2026 was $35,442 million.",
+                  "metric": "Revenue",
+                  "value": "35,442",
+                  "unit": "USD_Millions",
+                  "period": "Q4_2026",
+                  "comparison_value": "18,015",
+                  "comparison_period": "Q4_2025",
+                  "materiality_candidate": 5,
+                  "fact_class": "objective_fact",
+                  "source": "official_ir",
+                  "provenance": "primary_or_official",
+                  "unit_id": "official_ir:5083c8820f366750a5496894#u4",
+                  "document_key": "official_ir:5083c8820f366750a5496894",
+                  "quote": "Revenue\n$\n35,442"
+                },
+                {
+                  "card_id": "c1:sec_edgar:0001730168-26-000094:avgo-20261101.htm#structured",
+                  "card_type": "fact",
+                  "topic": "demand_revenue",
+                  "statement": "Revenue from contract with customer excluding assessed tax was 106,531 million USD.",
+                  "metric": "revenue",
+                  "value": "106531",
+                  "unit": "USD",
+                  "materiality_candidate": 5,
+                  "fact_class": "objective_fact",
+                  "source": "sec_edgar",
+                  "provenance": "primary_or_official",
+                  "unit_id": "sec_edgar:0001730168-26-000094:avgo-20261101.htm#structured",
+                  "document_key": "sec_edgar:0001730168-26-000094:avgo-20261101.htm",
+                  "quote": "Revenue from contract with customer excluding assessed tax was 106,531 million USD.",
+                  "metric_type": "other"
+                },
+                {
+                  "card_id": "c1:official_ir:5083c8820f366750a5496894#u5",
+                  "card_type": "fact",
+                  "topic": "demand_revenue",
+                  "statement": "Gross profit on GAAP basis was $23,985 million for the fiscal quarter ended November 1, 2026.",
+                  "metric": "Gross profit",
+                  "value": "23985",
+                  "unit": "USD_MILLIONS",
+                  "period": "Q4_2026",
+                  "materiality_candidate": 3,
+                  "fact_class": "objective_fact",
+                  "source": "official_ir",
+                  "provenance": "primary_or_official",
+                  "unit_id": "official_ir:5083c8820f366750a5496894#u5",
+                  "document_key": "official_ir:5083c8820f366750a5496894",
+                  "quote": "Gross profit on GAAP basis\n$\n23,985",
+                  "metric_type": "other"
+                },
+                {
+                  "card_id": "c4:official_ir:5083c8820f366750a5496894#u1",
+                  "card_type": "guidance",
+                  "topic": "guidance",
+                  "statement": "First quarter fiscal year 2027 revenue guidance is approximately $38.7 billion.",
+                  "metric": "revenue",
+                  "value": "38700",
+                  "unit": "USD_Millions",
+                  "period": "Q1_2027",
+                  "materiality_candidate": 5,
+                  "fact_class": "company_guidance",
+                  "source": "official_ir",
+                  "provenance": "primary_or_official",
+                  "unit_id": "official_ir:5083c8820f366750a5496894#u1",
+                  "document_key": "official_ir:5083c8820f366750a5496894",
+                  "quote": "First quarter fiscal year 2027 revenue guidance of approximately\n$38.7 billion",
+                  "guidance_type": "point"
+                },
+                {
+                  "card_id": "c2:official_ir:5083c8820f366750a5496894#u1",
+                  "card_type": "fact",
+                  "topic": "margin_unit_economics",
+                  "statement": "Fourth quarter fiscal 2026 GAAP operating income was $19,436 million and non-GAAP operating income was $23,551 million.",
+                  "metric": "operating_income",
+                  "value": "19436",
+                  "unit": "USD_Millions",
+                  "period": "Q4_2026",
+                  "materiality_candidate": 4,
+                  "fact_class": "objective_fact",
+                  "source": "official_ir",
+                  "provenance": "primary_or_official",
+                  "unit_id": "official_ir:5083c8820f366750a5496894#u1",
+                  "document_key": "official_ir:5083c8820f366750a5496894",
+                  "quote": "Operating income\n$\n19,436\n$\n7,508\n+159\n%\n$\n23,551\n$\n11,921\n+98\n%"
+                },
+                {
+                  "card_id": "c2:official_ir:5083c8820f366750a5496894#u4",
+                  "card_type": "fact",
+                  "topic": "margin_unit_economics",
+                  "statement": "Gross profit for the fiscal quarter ended November 1, 2026 was $23,985 million.",
+                  "metric": "Gross profit",
+                  "value": "23,985",
+                  "unit": "USD_Millions",
+                  "period": "Q4_2026",
+                  "comparison_value": "12,249",
+                  "comparison_period": "Q4_2025",
+                  "materiality_candidate": 4,
+                  "fact_class": "objective_fact",
+                  "source": "official_ir",
+                  "provenance": "primary_or_official",
+                  "unit_id": "official_ir:5083c8820f366750a5496894#u4",
+                  "document_key": "official_ir:5083c8820f366750a5496894",
+                  "quote": "Gross profit\n23,985"
+                },
+                {
+                  "card_id": "c2:sec_edgar:0001730168-26-000094:avgo-20261101.htm#structured",
+                  "card_type": "fact",
+                  "topic": "margin_unit_economics",
+                  "statement": "Gross profit was 73,013 million USD.",
+                  "metric": "gross_profit",
+                  "value": "73013",
+                  "unit": "USD",
+                  "materiality_candidate": 4,
+                  "fact_class": "objective_fact",
+                  "source": "sec_edgar",
+                  "provenance": "primary_or_official",
+                  "unit_id": "sec_edgar:0001730168-26-000094:avgo-20261101.htm#structured",
+                  "document_key": "sec_edgar:0001730168-26-000094:avgo-20261101.htm",
+                  "quote": "Gross profit was 73,013 million USD.",
+                  "metric_type": "other"
+                },
+                {
+                  "card_id": "c3:sec_edgar:0001730168-26-000094:avgo-20261101.htm#structured",
+                  "card_type": "fact",
+                  "topic": "margin_unit_economics",
+                  "statement": "Operating income loss was 54,742 million USD.",
+                  "metric": "operating_income",
+                  "value": "54742",
+                  "unit": "USD",
+                  "materiality_candidate": 4,
+                  "fact_class": "objective_fact",
+                  "source": "sec_edgar",
+                  "provenance": "primary_or_official",
+                  "unit_id": "sec_edgar:0001730168-26-000094:avgo-20261101.htm#structured",
+                  "document_key": "sec_edgar:0001730168-26-000094:avgo-20261101.htm",
+                  "quote": "Operating income loss was 54,742 million USD.",
+                  "metric_type": "other"
+                },
+                {
+                  "card_id": "c3:official_ir:5083c8820f366750a5496894#u1",
+                  "card_type": "fact",
+                  "topic": "cash_capex",
+                  "statement": "Fourth quarter fiscal 2026 cash flow from operations was $14,289 million and free cash flow was $13,344 million.",
+                  "metric": "free_cash_flow",
+                  "value": "13344",
+                  "unit": "USD_Millions",
+                  "period": "Q4_2026",
+                  "comparison_value": "7466",
+                  "comparison_period": "Q4_2025",
+                  "reported_change": "+79%",
+                  "materiality_candidate": 4,
+                  "fact_class": "objective_fact",
+                  "source": "official_ir",
+                  "provenance": "primary_or_official",
+                  "unit_id": "official_ir:5083c8820f366750a5496894#u1",
+                  "document_key": "official_ir:5083c8820f366750a5496894",
+                  "quote": "Cash flow from operations\n$\n14,289\n$\n7,703\n+85\n%\nFree cash flow\n$\n13,344\n$\n7,466\n+79\n%"
+                },
+                {
+                  "card_id": "c2:official_ir:5083c8820f366750a5496894#u6",
+                  "card_type": "capital",
+                  "topic": "cash_capex",
+                  "statement": "Net cash provided by operating activities was $14,289 million and purchases of property, plant and equipment were $945 million, resulting in free cash flow of $13,344 million for the fiscal quarter ended November 1, 2026.",
+                  "metric": "Free cash flow",
+                  "value": "13344",
+                  "unit": "USD_MILLIONS",
+                  "period": "Q4_2026",
+                  "materiality_candidate": 4,
+                  "fact_class": "objective_fact",
+                  "source": "official_ir",
+                  "provenance": "primary_or_official",
+                  "unit_id": "official_ir:5083c8820f366750a5496894#u6",
+                  "document_key": "official_ir:5083c8820f366750a5496894",
+                  "quote": "Net cash provided by operating activities\n$\n14,289\n$\n14,197\n$\n7,703\n$\n47,239\n$\n27,537\nPurchases of property, plant and equipment\n(945)\n(532)\n(237)\n(1,958)\n(623)\nFree cash flow\n$\n13,344\n$\n13,665\n$\n7,466\n$\n45,281\n$\n26,914",
+                  "metric_type": "standard_fcf",
+                  "reconciliation": [
+                    {
+                      "item": "Net cash provided by operating activities",
+                      "value": "14289",
+                      "unit": "USD_MILLIONS",
+                      "evidence": {
+                        "quote": "Net cash provided by operating activities\n$\n14,289"
+                      }
+                    },
+                    {
+                      "item": "Purchases of property, plant and equipment",
+                      "value": "-945",
+                      "unit": "USD_MILLIONS",
+                      "evidence": {
+                        "quote": "Purchases of property, plant and equipment\n(945)"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "card_id": "c6:official_ir:5083c8820f366750a5496894#u2",
+                  "card_type": "fact",
+                  "topic": "cash_capex",
+                  "statement": "Cash and cash equivalents at the end of the fiscal quarter were $28.6 billion.",
+                  "metric": "cash_and_cash_equivalents",
+                  "value": "28600",
+                  "unit": "USD_Millions",
+                  "period": "Q4_2026",
+                  "materiality_candidate": 3,
+                  "fact_class": "objective_fact",
+                  "source": "official_ir",
+                  "provenance": "primary_or_official",
+                  "unit_id": "official_ir:5083c8820f366750a5496894#u2",
+                  "document_key": "official_ir:5083c8820f366750a5496894",
+                  "quote": "The Company's cash and cash equivalents at the end of the fiscal quarter were\n$28.6 billion"
+                },
+                {
+                  "card_id": "c1:official_ir:5083c8820f366750a5496894#u7",
+                  "card_type": "fact",
+                  "topic": "cash_capex",
+                  "statement": "Cash and cash equivalents at end of period was $28,624 million.",
+                  "metric": "cash_and_cash_equivalents",
+                  "value": "28624",
+                  "unit": "USD_M",
+                  "materiality_candidate": 3,
+                  "fact_class": "objective_fact",
+                  "source": "official_ir",
+                  "provenance": "primary_or_official",
+                  "unit_id": "official_ir:5083c8820f366750a5496894#u7",
+                  "document_key": "official_ir:5083c8820f366750a5496894",
+                  "quote": "Cash and cash equivalents at end of period\n$\n28,624",
+                  "metric_type": "other"
+                }
+              ]
+            },
+            "cards": [
+              {
+                "unit_id": "sec_edgar:0001730168-26-000094:avgo-20261101.htm#structured",
+                "card_type": "fact",
+                "topic": "demand_revenue",
+                "fact_class": "objective_fact",
+                "statement": "Revenue from contract with customer excluding assessed tax was 106,531 million USD.",
+                "materiality_candidate": 5,
+                "quote": "Revenue from contract with customer excluding assessed tax was 106,531 million USD.",
+                "metric": "revenue",
+                "value": "106531",
+                "unit": "USD",
+                "metric_type": "other",
+                "card_id": "c1:sec_edgar:0001730168-26-000094:avgo-20261101.htm#structured",
+                "document_key": "sec_edgar:0001730168-26-000094:avgo-20261101.htm",
+                "source": "sec_edgar",
+                "provenance": "primary_or_official",
+                "position": 0,
+                "evidence": {
+                  "document_key": "sec_edgar:0001730168-26-000094:avgo-20261101.htm",
+                  "quote": "Revenue from contract with customer excluding assessed tax was 106,531 million USD."
+                }
+              },
+              {
+                "unit_id": "sec_edgar:0001730168-26-000094:avgo-20261101.htm#structured",
+                "card_type": "fact",
+                "topic": "margin_unit_economics",
+                "fact_class": "objective_fact",
+                "statement": "Gross profit was 73,013 million USD.",
+                "materiality_candidate": 4,
+                "quote": "Gross profit was 73,013 million USD.",
+                "metric": "gross_profit",
+                "value": "73013",
+                "unit": "USD",
+                "metric_type": "other",
+                "card_id": "c2:sec_edgar:0001730168-26-000094:avgo-20261101.htm#structured",
+                "document_key": "sec_edgar:0001730168-26-000094:avgo-20261101.htm",
+                "source": "sec_edgar",
+                "provenance": "primary_or_official",
+                "position": 0,
+                "evidence": {
+                  "document_key": "sec_edgar:0001730168-26-000094:avgo-20261101.htm",
+                  "quote": "Gross profit was 73,013 million USD."
+                }
+              },
+              {
+                "unit_id": "sec_edgar:0001730168-26-000094:avgo-20261101.htm#structured",
+                "card_type": "fact",
+                "topic": "margin_unit_economics",
+                "fact_class": "objective_fact",
+                "statement": "Operating income loss was 54,742 million USD.",
+                "materiality_candidate": 4,
+                "quote": "Operating income loss was 54,742 million USD.",
+                "metric": "operating_income",
+                "value": "54742",
+                "unit": "USD",
+                "metric_type": "other",
+                "card_id": "c3:sec_edgar:0001730168-26-000094:avgo-20261101.htm#structured",
+                "document_key": "sec_edgar:0001730168-26-000094:avgo-20261101.htm",
+                "source": "sec_edgar",
+                "provenance": "primary_or_official",
+                "position": 0,
+                "evidence": {
+                  "document_key": "sec_edgar:0001730168-26-000094:avgo-20261101.htm",
+                  "quote": "Operating income loss was 54,742 million USD."
+                }
+              },
+              {
+                "unit_id": "official_ir:5083c8820f366750a5496894#u1",
+                "card_type": "fact",
+                "topic": "demand_revenue",
+                "fact_class": "objective_fact",
+                "statement": "Fourth quarter fiscal 2026 revenue was $35,442 million, up 97% year-over-year.",
+                "materiality_candidate": 5,
+                "quote": "Revenue\n$\n35,442\n$\n18,015\n+97\n%",
+                "metric": "revenue",
+                "value": "35442",
+                "unit": "USD_Millions",
+                "period": "Q4_2026",
+                "comparison_value": "18015",
+                "comparison_period": "Q4_2025",
+                "reported_change": "+97%",
+                "card_id": "c1:official_ir:5083c8820f366750a5496894#u1",
+                "document_key": "official_ir:5083c8820f366750a5496894",
+                "source": "official_ir",
+                "provenance": "primary_or_official",
+                "position": 1,
+                "evidence": {
+                  "document_key": "official_ir:5083c8820f366750a5496894",
+                  "quote": "Revenue\n$\n35,442\n$\n18,015\n+97\n%"
+                }
+              },
+              {
+                "unit_id": "official_ir:5083c8820f366750a5496894#u1",
+                "card_type": "fact",
+                "topic": "margin_unit_economics",
+                "fact_class": "objective_fact",
+                "statement": "Fourth quarter fiscal 2026 GAAP operating income was $19,436 million and non-GAAP operating income was $23,551 million.",
+                "materiality_candidate": 4,
+                "quote": "Operating income\n$\n19,436\n$\n7,508\n+159\n%\n$\n23,551\n$\n11,921\n+98\n%",
+                "metric": "operating_income",
+                "value": "19436",
+                "unit": "USD_Millions",
+                "period": "Q4_2026",
+                "card_id": "c2:official_ir:5083c8820f366750a5496894#u1",
+                "document_key": "official_ir:5083c8820f366750a5496894",
+                "source": "official_ir",
+                "provenance": "primary_or_official",
+                "position": 1,
+                "evidence": {
+                  "document_key": "official_ir:5083c8820f366750a5496894",
+                  "quote": "Operating income\n$\n19,436\n$\n7,508\n+159\n%\n$\n23,551\n$\n11,921\n+98\n%"
+                }
+              },
+              {
+                "unit_id": "official_ir:5083c8820f366750a5496894#u1",
+                "card_type": "fact",
+                "topic": "cash_capex",
+                "fact_class": "objective_fact",
+                "statement": "Fourth quarter fiscal 2026 cash flow from operations was $14,289 million and free cash flow was $13,344 million.",
+                "materiality_candidate": 4,
+                "quote": "Cash flow from operations\n$\n14,289\n$\n7,703\n+85\n%\nFree cash flow\n$\n13,344\n$\n7,466\n+79\n%",
+                "metric": "free_cash_flow",
+                "value": "13344",
+                "unit": "USD_Millions",
+                "period": "Q4_2026",
+                "comparison_value": "7466",
+                "comparison_period": "Q4_2025",
+                "reported_change": "+79%",
+                "card_id": "c3:official_ir:5083c8820f366750a5496894#u1",
+                "document_key": "official_ir:5083c8820f366750a5496894",
+                "source": "official_ir",
+                "provenance": "primary_or_official",
+                "position": 1,
+                "evidence": {
+                  "document_key": "official_ir:5083c8820f366750a5496894",
+                  "quote": "Cash flow from operations\n$\n14,289\n$\n7,703\n+85\n%\nFree cash flow\n$\n13,344\n$\n7,466\n+79\n%"
+                }
+              },
+              {
+                "unit_id": "official_ir:5083c8820f366750a5496894#u1",
+                "card_type": "guidance",
+                "topic": "guidance",
+                "fact_class": "company_guidance",
+                "statement": "First quarter fiscal year 2027 revenue guidance is approximately $38.7 billion.",
+                "materiality_candidate": 5,
+                "quote": "First quarter fiscal year 2027 revenue guidance of approximately\n$38.7 billion",
+                "metric": "revenue",
+                "period": "Q1_2027",
+                "guidance_type": "point",
+                "value": "38700",
+                "unit": "USD_Millions",
+                "card_id": "c4:official_ir:5083c8820f366750a5496894#u1",
+                "document_key": "official_ir:5083c8820f366750a5496894",
+                "source": "official_ir",
+                "provenance": "primary_or_official",
+                "position": 1,
+                "evidence": {
+                  "document_key": "official_ir:5083c8820f366750a5496894",
+                  "quote": "First quarter fiscal year 2027 revenue guidance of approximately\n$38.7 billion"
+                }
+              },
+              {
+                "unit_id": "official_ir:5083c8820f366750a5496894#u1",
+                "card_type": "management_claim",
+                "topic": "demand_revenue",
+                "fact_class": "management_claim",
+                "statement": "Q4 AI semiconductor revenue was $22.3 billion, increasing 245% year-over-year, with expected Q1 2027 AI semiconductor revenue of $26.0 billion.",
+                "materiality_candidate": 5,
+                "quote": "In Q4, AI semiconductor revenue of\n$22.3 billion\nincreased 245% year-over-year,\" said\nHock Tan\n, President and CEO of\nBroadcom Inc.\n\"The robust growth continues in Q1 2027, and we expect AI semiconductor revenue of\n$26.0 billion\n.\"",
+                "speaker": "Hock Tan",
+                "card_id": "c5:official_ir:5083c8820f366750a5496894#u1",
+                "document_key": "official_ir:5083c8820f366750a5496894",
+                "source": "official_ir",
+                "provenance": "primary_or_official",
+                "position": 1,
+                "evidence": {
+                  "document_key": "official_ir:5083c8820f366750a5496894",
+                  "quote": "In Q4, AI semiconductor revenue of\n$22.3 billion\nincreased 245% year-over-year,\" said\nHock Tan\n, President and CEO of\nBroadcom Inc.\n\"The robust growth continues in Q1 2027, and we expect AI semiconductor revenue of\n$26.0 billion\n.\""
+                }
+              },
+              {
+                "unit_id": "official_ir:5083c8820f366750a5496894#u2",
+                "card_type": "fact",
+                "topic": "cash_capex",
+                "fact_class": "objective_fact",
+                "statement": "Cash and cash equivalents at the end of the fiscal quarter were $28.6 billion.",
+                "materiality_candidate": 3,
+                "quote": "The Company's cash and cash equivalents at the end of the fiscal quarter were\n$28.6 billion",
+                "metric": "cash_and_cash_equivalents",
+                "value": "28600",
+                "unit": "USD_Millions",
+                "period": "Q4_2026",
+                "card_id": "c6:official_ir:5083c8820f366750a5496894#u2",
+                "document_key": "official_ir:5083c8820f366750a5496894",
+                "source": "official_ir",
+                "provenance": "primary_or_official",
+                "position": 2,
+                "evidence": {
+                  "document_key": "official_ir:5083c8820f366750a5496894",
+                  "quote": "The Company's cash and cash equivalents at the end of the fiscal quarter were\n$28.6 billion"
+                }
+              },
+              {
+                "unit_id": "official_ir:5083c8820f366750a5496894#u4",
+                "card_type": "fact",
+                "topic": "demand_revenue",
+                "fact_class": "objective_fact",
+                "statement": "Revenue for the fiscal quarter ended November 1, 2026 was $35,442 million.",
+                "materiality_candidate": 5,
+                "quote": "Revenue\n$\n35,442",
+                "metric": "Revenue",
+                "value": "35,442",
+                "unit": "USD_Millions",
+                "period": "Q4_2026",
+                "comparison_value": "18,015",
+                "comparison_period": "Q4_2025",
+                "card_id": "c1:official_ir:5083c8820f366750a5496894#u4",
+                "document_key": "official_ir:5083c8820f366750a5496894",
+                "source": "official_ir",
+                "provenance": "primary_or_official",
+                "position": 4,
+                "evidence": {
+                  "document_key": "official_ir:5083c8820f366750a5496894",
+                  "quote": "Revenue\n$\n35,442"
+                }
+              },
+              {
+                "unit_id": "official_ir:5083c8820f366750a5496894#u4",
+                "card_type": "fact",
+                "topic": "margin_unit_economics",
+                "fact_class": "objective_fact",
+                "statement": "Gross profit for the fiscal quarter ended November 1, 2026 was $23,985 million.",
+                "materiality_candidate": 4,
+                "quote": "Gross profit\n23,985",
+                "metric": "Gross profit",
+                "value": "23,985",
+                "unit": "USD_Millions",
+                "period": "Q4_2026",
+                "comparison_value": "12,249",
+                "comparison_period": "Q4_2025",
+                "card_id": "c2:official_ir:5083c8820f366750a5496894#u4",
+                "document_key": "official_ir:5083c8820f366750a5496894",
+                "source": "official_ir",
+                "provenance": "primary_or_official",
+                "position": 4,
+                "evidence": {
+                  "document_key": "official_ir:5083c8820f366750a5496894",
+                  "quote": "Gross profit\n23,985"
+                }
+              },
+              {
+                "unit_id": "official_ir:5083c8820f366750a5496894#u5",
+                "card_type": "fact",
+                "topic": "demand_revenue",
+                "fact_class": "objective_fact",
+                "statement": "Gross profit on GAAP basis was $23,985 million for the fiscal quarter ended November 1, 2026.",
+                "materiality_candidate": 3,
+                "quote": "Gross profit on GAAP basis\n$\n23,985",
+                "metric": "Gross profit",
+                "value": "23985",
+                "unit": "USD_MILLIONS",
+                "period": "Q4_2026",
+                "metric_type": "other",
+                "card_id": "c1:official_ir:5083c8820f366750a5496894#u5",
+                "document_key": "official_ir:5083c8820f366750a5496894",
+                "source": "official_ir",
+                "provenance": "primary_or_official",
+                "position": 5,
+                "evidence": {
+                  "document_key": "official_ir:5083c8820f366750a5496894",
+                  "quote": "Gross profit on GAAP basis\n$\n23,985"
+                }
+              },
+              {
+                "unit_id": "official_ir:5083c8820f366750a5496894#u6",
+                "card_type": "capital",
+                "topic": "cash_capex",
+                "fact_class": "objective_fact",
+                "statement": "Net cash provided by operating activities was $14,289 million and purchases of property, plant and equipment were $945 million, resulting in free cash flow of $13,344 million for the fiscal quarter ended November 1, 2026.",
+                "materiality_candidate": 4,
+                "quote": "Net cash provided by operating activities\n$\n14,289\n$\n14,197\n$\n7,703\n$\n47,239\n$\n27,537\nPurchases of property, plant and equipment\n(945)\n(532)\n(237)\n(1,958)\n(623)\nFree cash flow\n$\n13,344\n$\n13,665\n$\n7,466\n$\n45,281\n$\n26,914",
+                "metric": "Free cash flow",
+                "value": "13344",
+                "unit": "USD_MILLIONS",
+                "period": "Q4_2026",
+                "metric_type": "standard_fcf",
+                "reconciliation": [
+                  {
+                    "item": "Net cash provided by operating activities",
+                    "value": "14289",
+                    "unit": "USD_MILLIONS",
+                    "evidence": {
+                      "quote": "Net cash provided by operating activities\n$\n14,289"
+                    }
+                  },
+                  {
+                    "item": "Purchases of property, plant and equipment",
+                    "value": "-945",
+                    "unit": "USD_MILLIONS",
+                    "evidence": {
+                      "quote": "Purchases of property, plant and equipment\n(945)"
+                    }
+                  }
+                ],
+                "card_id": "c2:official_ir:5083c8820f366750a5496894#u6",
+                "document_key": "official_ir:5083c8820f366750a5496894",
+                "source": "official_ir",
+                "provenance": "primary_or_official",
+                "position": 6,
+                "evidence": {
+                  "document_key": "official_ir:5083c8820f366750a5496894",
+                  "quote": "Net cash provided by operating activities\n$\n14,289\n$\n14,197\n$\n7,703\n$\n47,239\n$\n27,537\nPurchases of property, plant and equipment\n(945)\n(532)\n(237)\n(1,958)\n(623)\nFree cash flow\n$\n13,344\n$\n13,665\n$\n7,466\n$\n45,281\n$\n26,914"
+                }
+              },
+              {
+                "unit_id": "official_ir:5083c8820f366750a5496894#u7",
+                "card_type": "fact",
+                "topic": "cash_capex",
+                "fact_class": "objective_fact",
+                "statement": "Cash and cash equivalents at end of period was $28,624 million.",
+                "materiality_candidate": 3,
+                "quote": "Cash and cash equivalents at end of period\n$\n28,624",
+                "metric": "cash_and_cash_equivalents",
+                "value": "28624",
+                "unit": "USD_M",
+                "metric_type": "other",
+                "card_id": "c1:official_ir:5083c8820f366750a5496894#u7",
+                "document_key": "official_ir:5083c8820f366750a5496894",
+                "source": "official_ir",
+                "provenance": "primary_or_official",
+                "position": 7,
+                "evidence": {
+                  "document_key": "official_ir:5083c8820f366750a5496894",
+                  "quote": "Cash and cash equivalents at end of period\n$\n28,624"
+                }
+              }
+            ],
+            "facts": [
+              {
+                "metric": "revenue",
+                "value": "106531",
+                "unit": "USD",
+                "period": null,
+                "comparison_value": null,
+                "comparison_period": null,
+                "reported_change": null,
+                "evidence": {
+                  "document_key": "sec_edgar:0001730168-26-000094:avgo-20261101.htm",
+                  "quote": "Revenue from contract with customer excluding assessed tax was 106,531 million USD."
+                }
+              },
+              {
+                "metric": "gross_profit",
+                "value": "73013",
+                "unit": "USD",
+                "period": null,
+                "comparison_value": null,
+                "comparison_period": null,
+                "reported_change": null,
+                "evidence": {
+                  "document_key": "sec_edgar:0001730168-26-000094:avgo-20261101.htm",
+                  "quote": "Gross profit was 73,013 million USD."
+                }
+              },
+              {
+                "metric": "operating_income",
+                "value": "54742",
+                "unit": "USD",
+                "period": null,
+                "comparison_value": null,
+                "comparison_period": null,
+                "reported_change": null,
+                "evidence": {
+                  "document_key": "sec_edgar:0001730168-26-000094:avgo-20261101.htm",
+                  "quote": "Operating income loss was 54,742 million USD."
+                }
+              },
+              {
+                "metric": "revenue",
+                "value": "35442",
+                "unit": "USD_Millions",
+                "period": "Q4_2026",
+                "comparison_value": "18015",
+                "comparison_period": "Q4_2025",
+                "reported_change": "+97%",
+                "evidence": {
+                  "document_key": "official_ir:5083c8820f366750a5496894",
+                  "quote": "Revenue\n$\n35,442\n$\n18,015\n+97\n%"
+                }
+              },
+              {
+                "metric": "operating_income",
+                "value": "19436",
+                "unit": "USD_Millions",
+                "period": "Q4_2026",
+                "comparison_value": null,
+                "comparison_period": null,
+                "reported_change": null,
+                "evidence": {
+                  "document_key": "official_ir:5083c8820f366750a5496894",
+                  "quote": "Operating income\n$\n19,436\n$\n7,508\n+159\n%\n$\n23,551\n$\n11,921\n+98\n%"
+                }
+              },
+              {
+                "metric": "free_cash_flow",
+                "value": "13344",
+                "unit": "USD_Millions",
+                "period": "Q4_2026",
+                "comparison_value": "7466",
+                "comparison_period": "Q4_2025",
+                "reported_change": "+79%",
+                "evidence": {
+                  "document_key": "official_ir:5083c8820f366750a5496894",
+                  "quote": "Cash flow from operations\n$\n14,289\n$\n7,703\n+85\n%\nFree cash flow\n$\n13,344\n$\n7,466\n+79\n%"
+                }
+              },
+              {
+                "metric": "cash_and_cash_equivalents",
+                "value": "28600",
+                "unit": "USD_Millions",
+                "period": "Q4_2026",
+                "comparison_value": null,
+                "comparison_period": null,
+                "reported_change": null,
+                "evidence": {
+                  "document_key": "official_ir:5083c8820f366750a5496894",
+                  "quote": "The Company's cash and cash equivalents at the end of the fiscal quarter were\n$28.6 billion"
+                }
+              },
+              {
+                "metric": "Revenue",
+                "value": "35,442",
+                "unit": "USD_Millions",
+                "period": "Q4_2026",
+                "comparison_value": "18,015",
+                "comparison_period": "Q4_2025",
+                "reported_change": null,
+                "evidence": {
+                  "document_key": "official_ir:5083c8820f366750a5496894",
+                  "quote": "Revenue\n$\n35,442"
+                }
+              },
+              {
+                "metric": "Gross profit",
+                "value": "23,985",
+                "unit": "USD_Millions",
+                "period": "Q4_2026",
+                "comparison_value": "12,249",
+                "comparison_period": "Q4_2025",
+                "reported_change": null,
+                "evidence": {
+                  "document_key": "official_ir:5083c8820f366750a5496894",
+                  "quote": "Gross profit\n23,985"
+                }
+              },
+              {
+                "metric": "Gross profit",
+                "value": "23985",
+                "unit": "USD_MILLIONS",
+                "period": "Q4_2026",
+                "comparison_value": null,
+                "comparison_period": null,
+                "reported_change": null,
+                "evidence": {
+                  "document_key": "official_ir:5083c8820f366750a5496894",
+                  "quote": "Gross profit on GAAP basis\n$\n23,985"
+                }
+              },
+              {
+                "metric": "Free cash flow",
+                "value": "13344",
+                "unit": "USD_MILLIONS",
+                "period": "Q4_2026",
+                "comparison_value": null,
+                "comparison_period": null,
+                "reported_change": null,
+                "evidence": {
+                  "document_key": "official_ir:5083c8820f366750a5496894",
+                  "quote": "Net cash provided by operating activities\n$\n14,289\n$\n14,197\n$\n7,703\n$\n47,239\n$\n27,537\nPurchases of property, plant and equipment\n(945)\n(532)\n(237)\n(1,958)\n(623)\nFree cash flow\n$\n13,344\n$\n13,665\n$\n7,466\n$\n45,281\n$\n26,914"
+                }
+              },
+              {
+                "metric": "cash_and_cash_equivalents",
+                "value": "28624",
+                "unit": "USD_M",
+                "period": null,
+                "comparison_value": null,
+                "comparison_period": null,
+                "reported_change": null,
+                "evidence": {
+                  "document_key": "official_ir:5083c8820f366750a5496894",
+                  "quote": "Cash and cash equivalents at end of period\n$\n28,624"
+                }
+              }
+            ],
+            "guidance": [
+              {
+                "metric": "revenue",
+                "period": "Q1_2027",
+                "guidance_type": "point",
+                "value": "38700",
+                "low": null,
+                "midpoint": null,
+                "high": null,
+                "unit": "USD_Millions",
+                "previous_low": null,
+                "previous_midpoint": null,
+                "previous_high": null,
+                "change": null,
+                "evidence": {
+                  "document_key": "official_ir:5083c8820f366750a5496894",
+                  "quote": "First quarter fiscal year 2027 revenue guidance of approximately\n$38.7 billion"
+                }
+              }
+            ],
+            "cash_flow_and_capex": [
+              {
+                "metric": "free_cash_flow",
+                "value": "13344",
+                "unit": "USD_Millions",
+                "period": "Q4_2026",
+                "comparison_value": "7466",
+                "comparison_period": "Q4_2025",
+                "reported_change": "+79%",
+                "evidence": {
+                  "document_key": "official_ir:5083c8820f366750a5496894",
+                  "quote": "Cash flow from operations\n$\n14,289\n$\n7,703\n+85\n%\nFree cash flow\n$\n13,344\n$\n7,466\n+79\n%"
+                },
+                "metric_type": "other",
+                "reconciliation": []
+              },
+              {
+                "metric": "cash_and_cash_equivalents",
+                "value": "28600",
+                "unit": "USD_Millions",
+                "period": "Q4_2026",
+                "comparison_value": null,
+                "comparison_period": null,
+                "reported_change": null,
+                "evidence": {
+                  "document_key": "official_ir:5083c8820f366750a5496894",
+                  "quote": "The Company's cash and cash equivalents at the end of the fiscal quarter were\n$28.6 billion"
+                },
+                "metric_type": "other",
+                "reconciliation": []
+              },
+              {
+                "metric": "Free cash flow",
+                "value": "13344",
+                "unit": "USD_MILLIONS",
+                "period": "Q4_2026",
+                "comparison_value": null,
+                "comparison_period": null,
+                "reported_change": null,
+                "evidence": {
+                  "document_key": "official_ir:5083c8820f366750a5496894",
+                  "quote": "Net cash provided by operating activities\n$\n14,289\n$\n14,197\n$\n7,703\n$\n47,239\n$\n27,537\nPurchases of property, plant and equipment\n(945)\n(532)\n(237)\n(1,958)\n(623)\nFree cash flow\n$\n13,344\n$\n13,665\n$\n7,466\n$\n45,281\n$\n26,914"
+                },
+                "metric_type": "standard_fcf",
+                "reconciliation": [
+                  {
+                    "item": "Net cash provided by operating activities",
+                    "value": "14289",
+                    "unit": "USD_MILLIONS",
+                    "evidence": {
+                      "quote": "Net cash provided by operating activities\n$\n14,289"
+                    }
+                  },
+                  {
+                    "item": "Purchases of property, plant and equipment",
+                    "value": "-945",
+                    "unit": "USD_MILLIONS",
+                    "evidence": {
+                      "quote": "Purchases of property, plant and equipment\n(945)"
+                    }
+                  }
+                ]
+              },
+              {
+                "metric": "cash_and_cash_equivalents",
+                "value": "28624",
+                "unit": "USD_M",
+                "period": null,
+                "comparison_value": null,
+                "comparison_period": null,
+                "reported_change": null,
+                "evidence": {
+                  "document_key": "official_ir:5083c8820f366750a5496894",
+                  "quote": "Cash and cash equivalents at end of period\n$\n28,624"
+                },
+                "metric_type": "other",
+                "reconciliation": []
+              }
+            ],
+            "qa": [],
+            "market_consensus": [],
+            "quote_validation_issues": [
+              "facts.cards[0]:quote_not_found_in_sec_edgar:0001730168-26-000094:avgo-20261101.htm",
+              "facts.cards[1]:quote_not_found_in_sec_edgar:0001730168-26-000094:avgo-20261101.htm",
+              "facts.cards[2]:quote_not_found_in_sec_edgar:0001730168-26-000094:avgo-20261101.htm"
+            ],
+            "extraction_batch_count": 8,
+            "collection_status": {
+              "ir_retrieval_provider": "direct_ir",
+              "ir_retrieval_attempts": [
+                {
+                  "provider": "none",
+                  "ok": false,
+                  "seconds": 0.0,
+                  "documents": 0,
+                  "model": null
+                },
+                {
+                  "provider": "public_transcript",
+                  "ok": false,
+                  "seconds": 0.067,
+                  "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.earningscall.ai/stock/transcript/AVGO-2026-Q4",
+                  "reason": "no_eligible_official_documents"
+                },
+                {
+                  "provider": "direct_ir",
+                  "ok": false,
+                  "seconds": 3.696,
+                  "documents": 0,
+                  "partial": false
+                },
+                {
+                  "provider": "public_transcript",
+                  "ok": false,
+                  "seconds": 0.045,
+                  "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.earningscall.ai/stock/transcript/AVGO-2026-Q4"
+                }
+              ],
+              "ir_retrieval_last_at": "2026-12-16T21:24:03-05:00",
+              "gemini_ir_research_notes": [],
+              "gemini_ir_grounding": {},
+              "gemini_ir_rejected_unofficial_urls": [],
+              "source_manifest": {
+                "document_count": 3,
+                "kinds": {
+                  "other": 1,
+                  "financial_results": 2
+                },
+                "sources": {
+                  "sec_edgar": 1,
+                  "official_ir": 2
+                },
+                "has_primary_results": true,
+                "has_official_ir": true,
+                "has_transcript_or_qa": false,
+                "has_transcript_enrichment": false,
+                "has_financial_tables": false,
+                "has_performance_review": false,
+                "has_presentation": false
+              },
+              "last_collection_check_at": "2026-12-16T21:24:03-05:00",
+              "transcript_status": "NOT_FOUND_AFTER_RETRY",
+              "next_ir_retry_at": "2026-12-16T23:24:03-05:00",
+              "official_ir_checked_at": "2026-12-16T18:25:50-05:00",
+              "official_ir_check_count": 1,
+              "official_ir_last_attempt_incomplete": "2026-12-16T21:24:03-05:00"
+            },
+            "deterministic_validation_issues": [],
+            "deterministic_report_issues": []
+          }
+        },
+        "analysis": {
+          "payload": {
+            "investment_thesis": [
+              {
+                "signal": "AVGO Q4 FY2026 總營收達 $35,442M（年增 97%），其中 AI 半導體營收達 $22.3B（年增 245%），顯示 AI 相關硬體出貨動能強勁。",
+                "why_it_matters": "AI 營收的高速擴張直接推升整體營收規模與獲利水準，帶動 GAAP 營業利益增至 $19,436M，非 GAAP 營業利益達 $23,551M。",
+                "fact_basis": [
+                  "Fourth quarter fiscal 2026 revenue was $35,442 million, up 97% year-over-year.",
+                  "Q4 AI semiconductor revenue was $22.3 billion, increasing 245% year-over-year.",
+                  "Fourth quarter fiscal 2026 GAAP operating income was $19,436 million and non-GAAP operating income was $23,551 million."
+                ],
+                "inference": "AI 產品組合為本季營收與營業利益強勁增長的核心驅動力，反映出特定高階半導體需求的持續滲透，但仍需觀察非 AI 業務的實際復甦或穩定情況。",
+                "confidence": "high"
+              },
+              {
+                "signal": "管理層預期 Q1 FY2027 總營收約 $38.7B，其中 AI 半導體營收將進一步增至 $26.0B。",
+                "why_it_matters": "預期指引顯示短期內 AI 需求未見放緩，有助於支撐未來 1–3 季的 earnings power 延續。",
+                "fact_basis": [
+                  "First quarter fiscal year 2027 revenue guidance of approximately $38.7 billion.",
+                  "Expected Q1 2027 AI semiconductor revenue of $26.0 billion."
+                ],
+                "inference": "這代表管理層對短期出貨能見度具備信心，但由於缺乏外部共識數據，無法直接判定是否優於市場預期。",
+                "confidence": "medium"
+              }
+            ],
+            "earnings_power_bridge": {
+              "revenue_demand": [
+                "Q4 總營收達 $35,442M，較去年同期的 $18,015M 成長 97%。",
+                "Q4 AI 半導體營收達 $22.3B，年增 245%。"
+              ],
+              "margin_unit_economics": [
+                "Q4 GAAP 營業利益為 $19,436M（年增 159%），非 GAAP 營業利益為 $23,551M（年增 98%）。",
+                "Q4 GAAP 毛利率與營業利益的擴張反映出營收規模放大帶來的營運槓桿效益，但官方未提供詳細的單位成本或定價拆解。"
+              ],
+              "cash_capital_intensity": [
+                "Q4 營業現金流達 $14,289M，資本支出（Purchases of property, plant and equipment）為 $945M，自由現金流（FCF）達 $13,344M（年增 79%）。",
+                "截至季末現金與約當現金為 $28,624M（或 $28.6B），資本支出佔營收比例保持在相對低檔，顯示資本配置具備高度現金創造能力。"
+              ]
+            },
+            "guidance_assessment": [
+              "第一季（Q1 FY2027）營收指引約為 $38.7B。",
+              "預期 Q1 FY2027 AI 半導體營收約為 $26.0B。"
+            ],
+            "demand_quality": [
+              "現有證據顯示 AI 半導體營收達到 $22.3B 且預期下季增至 $26.0B，但 Research Packet 未提供客戶數量、集中度、NRR 或 RPO 等細部指標，因此無法判定客戶廣度與擴張品質。"
+            ],
+            "qa_readthrough": [],
+            "competitive_value_chain": [
+              "基於現有財報與官方聲明，營收與獲利顯著成長，但缺乏直接的結構性證據來量化定價能力、轉換成本或確切的市占率變化，高成長本身不直接等同於護城河。"
+            ],
+            "risks_and_disconfirming_evidence": [
+              "若 AI 基礎設施建置速度放緩或客戶集中度過高，可能對後續季度的成長延續性構成風險。",
+              "缺乏足夠的客戶端維度數據，無法完全排除總體經濟波動對非 AI 業務潛在的壓抑。"
+            ],
+            "watch_items": [
+              "追蹤 Q1 FY2027 實際營收是否達成 $38.7B 的指引目標。",
+              "觀察 AI 半導體營收 $26.0B 的實現狀況與後續毛利率變化。"
+            ],
+            "confidence": 85,
+            "telegram_draft": "AVGO FY2026 Q4\n\n💡 投資結論與邏輯:\n• 本季總營收達 $35,442M（年增 97%），主要受 AI 半導體營收 $22.3B（年增 245%）強勁成長驅動，帶動獲利規模擴大。\n• 營運現金流與自由現金流展現高度轉化能力，支撐穩健的財務結構與後續資本配置空間。\n\n📊 關鍵數據與財測:\n• 營收表現：Q4 總營收達 $35,442M，較去年同期 $18,015M 顯著成長；AI 半導體營收為 $22.3B。\n• 獲利表現：Q4 GAAP 營業利益為 $19,436M，非 GAAP 營業利益達 $23,551M。\n• 現金流表現：Q4 營業現金流為 $14,289M，資本支出為 $945M，自由現金流達 $13,344M；期末現金及約當現金為 $28,624M。\n• 下季財測：預期 Q1 FY2027 總營收約 $38.7B，其中 AI 半導體營收預期達 $26.0B。\n• 外部市場共識未納入，本報告不判定 Beat/Miss。\n\n🧭 營運動能與法說攻防:\n• AI 相關硬體出貨動能維持高檔，推升營收與營業利益顯著擴張，反映出規模經濟與營運槓桿效益。\n• Research Packet 未包含 Q&A 逐字稿與問答紀錄，無管理層與分析師之詳細法說攻防細節。\n\n⚠️ 風險、反證與待驗證:\n• 缺乏客戶集中度與廣度數據，無法判定 AI 需求是否過度集中於少數大型客戶。\n• 缺乏非 AI 業務的詳細拆解，無法完全確認傳統業務的復甦軌跡。"
+          }
+        },
+        "audit": {
+          "payload": {
+            "overall_score": 80,
+            "unsupported_claims": [],
+            "numerical_errors": [],
+            "missing_material_points": [],
+            "causal_reasoning_errors": [],
+            "qa_interpretation_errors": [],
+            "accounting_guidance_errors": [],
+            "critical_issues": [
+              "Telegram draft Section 2 contains too many lines or lacks strict adherence to compact metric cluster constraints relative to the auditor specification, and Section 1 repeats metrics found in Section 2.",
+              "deterministic_v5_gate:unverified_source_quotes",
+              "deterministic_v4_gate:interpretation"
+            ],
+            "pass": false,
+            "corrected_telegram_draft": "AVGO FY2026 Q4\n\n💡 投資結論與邏輯:\n• 本季營收與營業利益強勁增長，主要受 AI 半導體營收高速擴張驅動，反映出特定高階半導體需求的持續滲透。\n• 營運現金流與自由現金流展現高度轉化能力，支撐穩健的財務結構與後續資本配置空間。\n\n📊 關鍵數據與財測:\n• 營收與AI表現：Q4 總營收達 $35,442M（年增 97%），其中 AI 半導體營收達 $22.3B（年增 245%）。\n• 獲利表現：Q4 GAAP 營業利益為 $19,436M，非 GAAP 營業利益達 $23,551M。\n• 現金流表現：Q4 營業現金流為 $14,289M，資本支出為 $945M，自由現金流達 $13,344M；期末現金及約當現金為 $28,624M。\n• 下季財測：預期 Q1 FY2027 總營收約 $38.7B，其中 AI 半導體營收預期達 $26.0B。\n• 外部市場共識未納入，本報告不判定 Beat/Miss。\n\n🧭 營運動能與法說攻防:\n• AI 相關硬體出貨維持高檔，推升營收與營業利益顯著擴張，反映規模經濟與營運槓桿效益。\n• Research Packet 未包含 Q&A 逐字稿與問答紀錄，無管理層與分析師之詳細法說攻防細節。\n\n⚠️ 風險、反證與待驗證:\n• 缺乏客戶集中度與廣度數據，無法判定 AI 需求是否過度集中於少數大型客戶。\n• 缺乏非 AI 業務的詳細拆解，無法完全確認傳統業務的復甦軌跡。",
+            "structure_errors": [],
+            "bullet_format_errors": [],
+            "redundancy_errors": [],
+            "period_label_errors": [],
+            "interpretation_errors": [
+              "kpi_without_readthrough:營收與AI表現：Q4 總營收達 $35,442M（年增 97%），其中 AI 半導體營收達 $22.3B（年增 245%）。",
+              "kpi_without_readthrough:獲利表現：Q4 GAAP 營業利益為 $19,436M，非 GAAP 營業利益達 $23,551M。",
+              "kpi_without_readthrough:現金流表現：Q4 營業現金流為 $14,289M，資本支出為 $945M，自由現金流達 $13,344M；期末現金及約當現金為 $28,624M。",
+              "kpi_without_readthrough:下季財測：預期 Q1 FY2027 總營收約 $38.7B，其中 AI 半導體營收預期達 $26.0B。"
+            ],
+            "customer_readthrough_errors": [],
+            "density_errors": [],
+            "numeric_provenance_errors": [],
+            "strong_claim_errors": []
+          }
+        },
+        "revision_analysis": {
+          "payload": {
+            "investment_thesis": [
+              {
+                "signal": "AVGO Q4 AI 半導體營收顯著年增，帶動單季營收與營業利益規模同步放量。",
+                "why_it_matters": "AI 硬體出貨擴張推升獲利規模與現金流創造能力，使經營層能維持極高資本轉化效率。",
+                "fact_basis": [
+                  "Fourth quarter fiscal 2026 revenue was $35,442 million, up 97% year-over-year.",
+                  "Q4 AI semiconductor revenue was $22.3 billion, increasing 245% year-over-year.",
+                  "Fourth quarter fiscal 2026 GAAP operating income was $19,436 million and non-GAAP operating income was $23,551 million."
+                ],
+                "inference": "本季營收與營業利益增長反映特定 AI 半導體硬體出貨成長，但單憑營收與毛利無法證實單價、產品組合或稼動率之確切變化，且非 AI 業務復甦動能仍待觀察。",
+                "confidence": "high"
+              },
+              {
+                "signal": "管理層預期 Q1 營收與 AI 半導體業務保持成長趨勢。",
+                "why_it_matters": "指引延續動能顯示短期出貨能見度尚稱良好，為營運現金流提供支持。",
+                "fact_basis": [
+                  "First quarter fiscal year 2027 revenue guidance of approximately $38.7 billion.",
+                  "Expected Q1 2027 AI semiconductor revenue of $26.0 billion."
+                ],
+                "inference": "指引僅代表管理層當期預期而非已實現結果，且在缺乏外部市場共識下無法評估是否超越市場預測。",
+                "confidence": "medium"
+              }
+            ],
+            "earnings_power_bridge": {
+              "revenue_demand": [
+                "Q4 總營收達 $35,442M（年增 97%），其中 AI 半導體營收達 $22.3B（年增 245%），顯示 AI 半導體出貨擴張，但仍不能證明產品組合或單價提升。"
+              ],
+              "margin_unit_economics": [
+                "Q4 GAAP 營業利益達 $19,436M（年增 159%），非 GAAP 營業利益達 $23,551M（年增 98%），顯示營收放量帶動營業利益規模擴大，但仍不能推導出結構性定價能力或稼動率變化。"
+              ],
+              "cash_capital_intensity": [
+                "Q4 營業現金流達 $14,289M，扣除廠房設備購置 $945M 後自由現金流達 $13,344M（年增 79%），期末現金及約當現金為 $28,624M，反映營運現金轉化能力，但仍不能排除後續資本支出需求變動的可能性。"
+              ]
+            },
+            "guidance_assessment": [
+              "下季指引：預期 Q1 總營收約 $38.7B，其中 AI 半導體營收約 $26.0B，反映管理層對短期出貨能見度的預估，但指引屬預期性質，仍不能視為已實現業績。"
+            ],
+            "demand_quality": [
+              "缺乏客戶集中度、新舊客戶拓展或 RPO 等細部數據，顯示 AI 營收高成長，但仍不能確定客戶覆蓋廣度與長期擴張品質。"
+            ],
+            "qa_readthrough": [],
+            "competitive_value_chain": [
+              "財報數據顯示獲利與營收規模擴大，但缺乏直接的結構性數據，仍不能量化證明護城河或壟斷地位。"
+            ],
+            "risks_and_disconfirming_evidence": [
+              "缺乏客戶端維度數據，若 AI 基礎設施建置放緩或客戶高度集中，可能壓抑後續成長延續性。"
+            ],
+            "watch_items": [
+              "觀察 Q1 總營收 $38.7B 與 AI 半導體營收 $26.0B 之實際達成狀況。"
+            ],
+            "confidence": 85,
+            "telegram_draft": "AVGO FY2026 Q4\n\n💡 投資結論與邏輯:\n• 本季營收與營業利益隨 AI 半導體出貨增加而擴大，推升現金流創造能力，反映特定高階產品需求滲透。\n• 營運現金流轉化為自由現金流之效率維持高檔，支持財務結構，但非 AI 業務之穩定性與復甦軌跡仍待觀察。\n\n📊 關鍵數據與財測:\n• 營收與需求：Q4 總營收達 $35,442M（年增 97%），其中 AI 半導體營收達 $22.3B（年增 245%），顯示 AI 硬體出貨規模擴張，但仍不能證實單價、產品組合優化或稼動率改善。\n• 獲利與 margins：Q4 GAAP 營業利益達 $19,436M，非 GAAP 營業利益達 $23,551M，反映營收放量帶動營業利益規模擴大，但仍不能推導出結構性定價能力增強。\n• 現金流與資本強度：Q4 營業現金流達 $14,289M，廠房設備購置 $945M，自由現金流達 $13,344M（年增 79%），顯示營運現金轉化能力強，但仍不能排除未來資本支出變動的影響。\n• 下季財測：預期 Q1 總營收約 $38.7B，其中 AI 半導體營收預期達 $26.0B，反映管理層對出貨能見度的預估，但指引為管理層預期，仍不能視為已實現業績。\n• 外部市場共識未納入，本報告不判定 Beat/Miss。\n\n🧭 營運動能與法說攻防:\n• AI 相關半導體出貨帶動總營收與獲利規模擴張，判讀為營運規模放量效益，但缺乏相關成本結構拆解數據。\n• 資料來源未包含法說會 Q&A 逐字稿與問答紀錄，無管理層與分析師之法說攻防細節。\n\n⚠️ 風險、反證與待驗證:\n• 缺乏客戶集中度與客戶基底數據，無法判定需求是否集中於少數大型客戶。\n• 未提供非 AI 業務詳細數據，無法確認傳統業務之復甦動能。\n• 指引較高僅反映管理層預估，仍需追蹤實際供應鏈交付與出貨進度。"
+          }
+        },
+        "revision_audit": {
+          "payload": {
+            "overall_score": 80,
+            "unsupported_claims": [],
+            "numerical_errors": [],
+            "missing_material_points": [],
+            "causal_reasoning_errors": [],
+            "qa_interpretation_errors": [],
+            "accounting_guidance_errors": [],
+            "critical_issues": [
+              "deterministic_v5_gate:unverified_source_quotes",
+              "deterministic_v4_gate:strong_claim"
+            ],
+            "pass": false,
+            "corrected_telegram_draft": "AVGO FY2026 Q4\n\n💡 投資結論與邏輯:\n• 本季營收與營業利益隨 AI 半導體出貨增加而擴大，推升現金流創造能力，反映特定高階產品需求滲透。\n• 營運現金流轉化為自由現金流之效率維持高檔，支持財務結構，但非 AI 業務之穩定性與復甦軌跡仍待觀察。\n\n📊 關鍵數據與財測:\n• 營收與需求：Q4 總營收達 $35,442M（年增 97%），其中 AI 半導體營收達 $22.3B（年增 245%），顯示 AI 硬體出貨規模擴張，但仍不能證實單價、產品組合優化或稼動率改善。\n• 獲利與 margins：Q4 GAAP 營業利益達 $19,436M，非 GAAP 營業利益達 $23,551M，反映營收放量帶動營業利益規模擴大，但仍不能推導出結構性定價能力增強。\n• 現金流與資本強度：Q4 營業現金流達 $14,289M，廠房設備購置 $945M，自由現金流達 $13,344M（年增 79%），顯示營運現金轉化能力強，但仍不能排除未來資本支出變動的影響。\n• 下季財測：預期 Q1 總營收約 $38.7B，其中 AI 半導體營收預期達 $26.0B，反映管理層對出貨能見度的預估，但指引為管理層預期，仍不能視為已實現業績。\n• 外部市場共識未納入，本報告不判定 Beat/Miss。\n\n🧭 營運動能與法說攻防:\n• AI 相關半導體出貨帶動總營收與獲利規模擴張，判讀為營運規模放量效益，但缺乏相關成本結構拆解數據。\n• 原始資料未包含法說會 Q&A 逐字稿與問答紀錄，故無管理層與分析師之法說攻防細節。\n\n⚠️ 風險、反證與待驗證:\n• 缺乏客戶集中度與客戶基底數據，無法判定需求是否集中於少數大型客戶。\n• 未提供非 AI 業務詳細數據，無法確認傳統業務之復甦動能。\n• 指引較高僅反映管理層預估，仍需追蹤實際供應鏈交付與出貨進度。",
+            "structure_errors": [],
+            "bullet_format_errors": [],
+            "redundancy_errors": [],
+            "period_label_errors": [],
+            "interpretation_errors": [],
+            "customer_readthrough_errors": [],
+            "density_errors": [],
+            "numeric_provenance_errors": [],
+            "strong_claim_errors": [
+              "strong_claim_without_direct_evidence:pricing_power"
+            ]
           }
         }
       },
