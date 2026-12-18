@@ -3740,7 +3740,7 @@
       "status": "needs_human_review",
       "report_version": 1,
       "last_analyzed_document_count": 1,
-      "updated_at": "2026-12-18T11:47:49-05:00",
+      "updated_at": "2026-12-18T13:14:39-05:00",
       "collection_status": {
         "source_manifest": {
           "document_count": 2,
@@ -4105,7 +4105,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-18T11:47:49-05:00",
+      "updated_at": "2026-12-18T13:14:39-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -4403,7 +4403,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-18T11:47:49-05:00",
+      "updated_at": "2026-12-18T13:14:39-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -4714,7 +4714,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-18T11:47:49-05:00",
+      "updated_at": "2026-12-18T13:14:39-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -4948,7 +4948,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-18T11:47:49-05:00",
+      "updated_at": "2026-12-18T13:14:39-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -5099,7 +5099,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-18T11:47:49-05:00",
+      "updated_at": "2026-12-18T13:14:39-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -5548,7 +5548,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-18T11:47:49-05:00",
+      "updated_at": "2026-12-18T13:14:39-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -5705,7 +5705,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-18T11:47:49-05:00",
+      "updated_at": "2026-12-18T13:14:39-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -5779,7 +5779,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-18T11:47:49-05:00",
+      "updated_at": "2026-12-18T13:14:39-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -5855,7 +5855,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-18T11:47:49-05:00",
+      "updated_at": "2026-12-18T13:14:39-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -6005,7 +6005,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-18T11:47:49-05:00",
+      "updated_at": "2026-12-18T13:14:39-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -6156,7 +6156,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-18T11:47:49-05:00",
+      "updated_at": "2026-12-18T13:14:39-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -6230,7 +6230,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-18T11:47:49-05:00",
+      "updated_at": "2026-12-18T13:14:39-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -6394,7 +6394,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-18T11:47:49-05:00",
+      "updated_at": "2026-12-18T13:14:39-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -6858,7 +6858,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-18T11:47:49-05:00",
+      "updated_at": "2026-12-18T13:14:39-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -6936,7 +6936,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-18T11:47:49-05:00",
+      "updated_at": "2026-12-18T13:14:39-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -7009,7 +7009,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-18T11:47:49-05:00",
+      "updated_at": "2026-12-18T13:14:39-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -7081,7 +7081,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-18T11:47:49-05:00",
+      "updated_at": "2026-12-18T13:14:39-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -7157,7 +7157,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-18T11:47:49-05:00",
+      "updated_at": "2026-12-18T13:14:39-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -7452,7 +7452,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-18T11:47:49-05:00",
+      "updated_at": "2026-12-18T13:14:39-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -7530,7 +7530,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-18T11:47:49-05:00",
+      "updated_at": "2026-12-18T13:14:39-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -7691,7 +7691,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-18T11:47:49-05:00",
+      "updated_at": "2026-12-18T13:14:39-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -7840,7 +7840,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-18T11:47:49-05:00",
+      "updated_at": "2026-12-18T13:14:39-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -7916,7 +7916,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-18T11:47:49-05:00",
+      "updated_at": "2026-12-18T13:14:39-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -7991,7 +7991,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-18T11:47:49-05:00",
+      "updated_at": "2026-12-18T13:14:39-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -8067,7 +8067,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-18T11:47:49-05:00",
+      "updated_at": "2026-12-18T13:14:39-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -8144,7 +8144,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-18T11:47:49-05:00",
+      "updated_at": "2026-12-18T13:14:39-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -8219,7 +8219,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-18T11:47:49-05:00",
+      "updated_at": "2026-12-18T13:14:39-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -8296,7 +8296,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-18T11:47:49-05:00",
+      "updated_at": "2026-12-18T13:14:39-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -8449,7 +8449,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-18T11:47:49-05:00",
+      "updated_at": "2026-12-18T13:14:39-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -8794,7 +8794,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-18T11:47:49-05:00",
+      "updated_at": "2026-12-18T13:14:39-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -8873,7 +8873,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-18T11:47:49-05:00",
+      "updated_at": "2026-12-18T13:14:39-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -9016,7 +9016,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-18T11:47:49-05:00",
+      "updated_at": "2026-12-18T13:14:39-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -9173,7 +9173,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-18T11:47:49-05:00",
+      "updated_at": "2026-12-18T13:14:39-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -9249,7 +9249,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-18T11:47:49-05:00",
+      "updated_at": "2026-12-18T13:14:39-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -9637,10 +9637,10 @@
         "official_ir:a1bf29252e60f36776a1245d",
         "official_ir:951e49a5a7c443d60b6b7506"
       ],
-      "status": "collecting",
-      "report_version": 0,
-      "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-18T11:46:20-05:00",
+      "status": "published",
+      "report_version": 1,
+      "last_analyzed_document_count": 4,
+      "updated_at": "2026-12-18T13:04:20-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -9654,25 +9654,25 @@
           {
             "provider": "public_transcript",
             "ok": false,
-            "seconds": 0.186,
+            "seconds": 0.288,
             "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.earningscall.ai/stock/transcript/MU-2027-Q1",
             "reason": "no_eligible_official_documents"
           },
           {
             "provider": "direct_ir",
             "ok": true,
-            "seconds": 0.548,
+            "seconds": 0.863,
             "documents": 3,
             "partial": false
           },
           {
             "provider": "public_transcript",
             "ok": false,
-            "seconds": 0.173,
+            "seconds": 0.111,
             "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.earningscall.ai/stock/transcript/MU-2027-Q1"
           }
         ],
-        "ir_retrieval_last_at": "2026-12-18T11:46:20-05:00",
+        "ir_retrieval_last_at": "2026-12-18T13:04:20-05:00",
         "gemini_ir_research_notes": [],
         "gemini_ir_grounding": {},
         "gemini_ir_rejected_unofficial_urls": [],
@@ -9695,13 +9695,17 @@
           "has_performance_review": false,
           "has_presentation": true
         },
-        "last_collection_check_at": "2026-12-18T11:46:20-05:00",
-        "official_ir_checked_at": "2026-12-18T11:46:20-05:00",
-        "official_ir_check_count": 3,
-        "transcript_status": "EXPECTED_NOT_YET_AVAILABLE",
-        "next_ir_retry_at": "2026-12-18T12:16:20-05:00"
+        "last_collection_check_at": "2026-12-18T13:04:20-05:00",
+        "official_ir_checked_at": "2026-12-18T13:04:20-05:00",
+        "official_ir_check_count": 4,
+        "transcript_status": "NOT_FOUND_AFTER_RETRY",
+        "next_ir_retry_at": "2026-12-18T15:04:20-05:00"
       },
-      "delivery": {}
+      "delivery": {
+        "status": "accepted",
+        "message_id": 729,
+        "report_version": 1
+      }
     }
   },
   "source_checks": {},
@@ -9714,7 +9718,7 @@
     },
     "direct_ir": {
       "status": "healthy",
-      "last_success_at": "2026-12-18T11:46:20-05:00",
+      "last_success_at": "2026-12-18T13:04:20-05:00",
       "blocked_until": null
     },
     "public_transcript": {
