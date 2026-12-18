@@ -1,0 +1,45 @@
+name: Optics Telegram delivery - JX Metals InP capex decision v1
+on:
+  push:
+    branches: [codex/optics-delivery-jx-metals-inp-capex-decision-20261215-v1]
+    paths: [.github/workflows/optics-delivery-jx-metals-inp-capex-decision-20261215-v1.yml]
+permissions:
+  contents: read
+concurrency:
+  group: optics-delivery-jx-metals-inp-capex-decision-20261215-v1
+  cancel-in-progress: false
+jobs:
+  deliver:
+    if: github.run_attempt == 1
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send verified optics report
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python - <<'PY'
+          import os,json,urllib.request
+          token=os.environ.get("TELEGRAM_BOT_TOKEN")
+          chat=os.environ.get("TELEGRAM_CHAT_ID")
+          if not token or not chat:
+              raise SystemExit("Telegram credentials unavailable")
+          message="AI光通訊重大進展｜JX金屬正式執行1,200億日圓InP基板擴產\n\n1）重大變化及通知門檻\nJX金屬（5016.T）於2026/12/15把6月「未來4年最多投資1,200億日圓」的方針，正式升級為執行全額1,200億日圓的固定資產投資決定。新增明確里程碑為：2030年InP基板產能達2025年度約10倍、2028年度起分階段投產並開始貢獻業績。從可撤回的投資上限變為董事會／公司正式資本支出決定，且金額、產能與投產時程完整，足以改變營收前景與上游競爭判斷。\n\n2）已確認事實\n・事件日／公告日：2026/12/15。\n・投資額：約1,200億日圓；連同既公告投資，InP相關總投資約1,500億日圓。\n・地點：茨城縣磯原工廠增設製造設備；日立那珂地區增建廠房及製造設備。\n・產能指引：2030年為2025年度約10倍，包含既公告擴產；未披露晶圓片數、尺寸組合、良率或ASP。\n・投產：新增設備預計2028年度起分階段運轉；公司預計投資對2027年3月期影響輕微，自2028年度起貢獻業績。以上屬公司指引，非已實現產能或營收。\n・公司稱InP詢價持續旺盛，與主要客戶的中長期供應條件協議已有進展，但沒有公布客戶名稱、簽約數量、價格、預付款或不可取消訂單，不能視為已鎖定收入。\n\n3）供應鏈與競爭位置\nJX金屬是最上游InP單晶／基板供應商。InP基板可進入EML、CW雷射、調變器與探測器等主動光元件，間接服務800G／1.6T可插拔、矽光外部光源及部分NPO／CPO架構；並非所有CPO或矽光BOM都等量受益。可核實競爭者包括住友電工（5802.T）與AXT（AXTI）。AXT 2026Q3亦報告InP需求帶動單季營收7,340萬美元、年增162%，為產業需求的獨立方向性佐證，但不證明JX客戶或訂單。\n對雷射／光元件廠而言，長期供應選擇增加；但JX新增設備要到2028年度才逐步投產，不能推論近期InP供給已立即紓解，也不能由基板緊張外推整條光模組鏈短缺。\n\n4）合理推論\n若設備按期爬坡、良率達標且主要客戶完成認證，JX有機會把InP從成長材料提升為先端材料核心事業，擴大收入與規模效益；成立時間主要在2028年度以後。10倍產能也會提高JX相對既有大廠的競爭壓力與供應鏈多元化價值。\n反證是：6月已宣布最高1,200億日圓方針，因此本次不是全新需求事件；真正新增證據是全額落實、10倍目標與投產／損益時程。尚無訂單金額，不能量化新增營收或毛利。\n\n5）投資機會與風險\n直接受益候選為JX金屬；下游EML／CW雷射與矽光供應商可能因2028年後基板供應增加而降低瓶頸風險。競爭者AXT、住友電工可能面臨JX擴產與價格競爭，但也可能共同受惠需求成長，現階段無法判定市占轉移。\n風險包括：建廠延誤、晶體良率／大尺寸基板認證、需求低於10倍產能假設、2028–2030集中擴產導致過剩與價格下滑、折舊與自由現金流壓力，以及技術架構降低單位頻寬InP用量。未查即時股價，不判斷是否已反映。\n\n6）待驗證與追蹤\n追蹤：年度資本支出執行額、日立那珂廠投產節點、實際晶圓產能與尺寸、良率、客戶長約／預付款、價格、InP事業收入與折舊、競爭者同步擴產。去重：既有GitHub投遞分支及提交未發現JX／5016同事件；外部通知歷史無法完全取得，故不宣稱全面去重。\n\nJX官方適時揭露（2026/12/15）：\nhttps://contents.xj-storage.jp/xcontents/AS82809/67be0552/02f7/4560/a05f/8841e8df9284/140120261215597017.pdf\nJX 6月原始投資方針：\nhttps://www.jx-nmm.com/newsrelease/2026/20260616_01.html\nAXT Q3官方交叉驗證：\nhttps://investors.axt.com/Investors/news/news-details/2026/AXT-Inc--Announces-Third-Quarter-2026-Financial-Results/default.aspx"
+          payload=json.dumps({"chat_id":chat,"text":message,"link_preview_options":{"is_disabled":True}}).encode()
+          req=urllib.request.Request("https://api.telegram.org/bot"+token+"/sendMessage",data=payload,headers={"Content-Type":"application/json"})
+          try:
+              with urllib.request.urlopen(req,timeout=30) as response:
+                  result=json.load(response)
+          except Exception:
+              raise SystemExit("Telegram delivery failed or unknown; do not retry blindly")
+          mid=result.get("result",{}).get("message_id")
+          if result.get("ok") is not True or type(mid) is not int or mid<=0:
+              raise SystemExit("Telegram receipt invalid")
+          receipt={"accepted":True,"message_id":mid,"event":"jx-metals-inp-capex-decision-20261215","version":1}
+          with open("telegram-receipt.json","w") as f: json.dump(receipt,f)
+          print(json.dumps(receipt))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: optics-telegram-receipt-jx-metals-inp-capex-decision-20261215-v1
+          path: telegram-receipt.json
