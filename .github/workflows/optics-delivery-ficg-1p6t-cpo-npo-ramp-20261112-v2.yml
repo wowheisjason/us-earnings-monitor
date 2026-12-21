@@ -1,0 +1,81 @@
+name: Optics delivery FICG 1.6T CPO NPO ramp v2
+on:
+  push:
+    branches: [codex/optics-delivery-ficg-1p6t-cpo-npo-ramp-20261112-v2]
+    paths: [.github/workflows/optics-delivery-ficg-1p6t-cpo-npo-ramp-20261112-v2.yml]
+permissions:
+  contents: read
+concurrency:
+  group: optics-delivery-ficg-1p6t-cpo-npo-ramp-20261112-v2
+  cancel-in-progress: false
+jobs:
+  deliver:
+    if: github.run_attempt == 1
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send verified optics report
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          REPORT_TEXT: |
+            AI光通訊重大進展｜FICG／PRO3C馬來西亞擴產資金正式落地（v2）
+            
+            【1｜重大變化及通知理由】
+            大眾全球投資控股（FICG，TWSE：3701）原已揭露PRO3C新山廠量產800G／1.6T並規劃擴線；本次新增的可核實里程碑，是母公司於2026/12/18董事會通過對PRO3C Malaysia現金增資最高新台幣14.545億元，子公司再於12/21決議發行馬幣86,430,571令吉新股，明定用於擴產及營運資金。相較先前的產能規劃，資金已進入正式公司決議與發股階段，降低8條SMT線擴至18條計畫的執行不確定性，因此達續報門檻。
+            
+            【2｜已確認事實】
+            • 事件日：母公司董事會2026/12/18；PRO3C Malaysia董事會2026/12/21。公告日分別為12/18及12/21。
+            • 母公司核准對PRO3C Malaysia現金增資，以新台幣1,454,500,000元（或等值美元）為上限；實際投資時程由董事長決定，資金來源可為自有資金、銀行借款或資本市場籌資。這是上限與授權，不是已匯款實績。
+            • 子公司決議現金增資馬幣86,430,571令吉、發行86,430,571股、每股面額1令吉，由新股東全額認購，資金用途為擴產及充實營運資金。公告未說明認購者名稱、付款日或兩筆金額是否為同一完整交易，不能將新台幣上限與馬幣發股金額相加。
+            • FICG 2026/10/20官方規劃：新山廠8條SMT線，預計2027年底前增至18條；即增加10條、線數約增125%，總線數為現有2.25倍，但仍受市場需求與營運條件影響。
+            • 既有通知已確認800G、1.6T及其Flip-Chip產品量產出貨；3.2T CPO、6.4T NPO仍為試產。本次增資不等於CPO／NPO已量產、取得正式訂單或開始認列營收。
+            
+            官方來源：
+            MOPS重大訊息（公司代號3701；查詢12/18、12/21）https://mops.twse.com.tw/mops/#/web/t05sr01_1
+            FICG擴線與CAPE合作（2026/10/20）https://www.ficg.com.tw/ficg-pro3c-cape-moa/
+            FICG新山廠量產基準（2026/10/15）https://www.ficg.com.tw/ficg-pro3c-grand-opening-js-sez/
+            公告原文鏡像核對（12/18）https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=79822a2b-34f5-440d-9ef8-e6662b097520
+            公告原文鏡像核對（12/21）https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E5%A4%A7%E7%9C%BE%E6%8E%A7%E4%BB%A3%E5%AD%90%E5%85%AC%E5%8F%B8pro3c-malaysia-sdn-bhd-084007008.html
+            
+            【3｜供應鏈角色】
+            • FICG／PRO3C（3701.TW）：高速光模組PCBA製造、組裝與測試，屬直接受益／直接承擔擴產風險者。
+            • 800G／1.6T模組品牌與AI資料中心客戶：需求端，但新公告未具名，不推測客戶。
+            • DSP、TIA／Driver、EML／CW雷射、SiPh PIC、FAU及PCB供應商：僅屬間接曝險；本次資本投入不證明任何上游已取得新增訂單，也不能推論整條InP／EML鏈全面缺貨。
+            • CPO、NPO與可插拔模組為不同架構；PRO3C可插拔產品量產不代表CPO量產。
+            
+            【4｜合理推論】
+            若資金如期到位、8至18條線擴建按計畫完成，PRO3C可提高海外交付與承接更多客戶的能力，並改善FICG光通訊營收成長上限。傳導路徑為「資金到位→設備／人力／營運資金→認證與良率爬坡→出貨→營收與固定成本吸收」。但毛利改善仍取決於稼動率、良率、產品組合及客戶拉貨；目前沒有足夠資料量化新增營收或獲利。
+            
+            【5｜潛在機會與風險】
+            受益候選為FICG；催化劑包括實際匯款、設備到廠、SMT線數增加、1.6T月產出／良率披露及新客戶導入。風險包括實際投資低於上限、借款或資本市場籌資造成財務成本／稀釋、擴產先於需求、客戶集中、良率爬坡與價格競爭，以及CPO／NPO試產未轉正式量產。未核對即時股價與估值，不判斷市場是否已反映。
+            
+            【6｜待驗證與去重】
+            下一步追蹤：認購者身分、實際繳款與匯款日期、14.545億元與馬幣86,430,571令吉的交易對應、18條線完成時點、月產能／稼動率／良率、光通訊營收與毛利、CPO／NPO客戶認證及正式訂單。已比對既有事件ficg-1p6t-cpo-npo-ramp-20261112 v1；v1已報產品量產／試產與擴產需求，本v2只續報新增的正式增資與發股決議。
+        run: |
+          python - <<'PY'
+          import os,json,urllib.request
+          token=os.environ.get("TELEGRAM_BOT_TOKEN")
+          chat=os.environ.get("TELEGRAM_CHAT_ID")
+          message=os.environ.get("REPORT_TEXT")
+          if not token or not chat:
+              raise SystemExit("Telegram credentials unavailable")
+          if not message or len(message)>4096:
+              raise SystemExit("Telegram message invalid")
+          payload=json.dumps({"chat_id":chat,"text":message,"link_preview_options":{"is_disabled":True}},ensure_ascii=False).encode()
+          req=urllib.request.Request("https://api.telegram.org/bot"+token+"/sendMessage",data=payload,headers={"Content-Type":"application/json"})
+          try:
+              with urllib.request.urlopen(req,timeout=30) as response:
+                  result=json.load(response)
+          except Exception:
+              raise SystemExit("Telegram delivery failed or unknown; do not retry blindly")
+          mid=result.get("result",{}).get("message_id")
+          if result.get("ok") is not True or type(mid) is not int or mid<=0:
+              raise SystemExit("Telegram receipt invalid")
+          receipt={"accepted":True,"ok":True,"message_id":mid,"event":"ficg-1p6t-cpo-npo-ramp-20261112","version":2}
+          with open("telegram-receipt.json","w") as f: json.dump(receipt,f)
+          print(json.dumps(receipt))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: optics-telegram-receipt-ficg-1p6t-cpo-npo-ramp-20261112-v2
+          path: telegram-receipt.json
