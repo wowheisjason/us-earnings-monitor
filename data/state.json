@@ -3740,7 +3740,7 @@
       "status": "needs_human_review",
       "report_version": 1,
       "last_analyzed_document_count": 1,
-      "updated_at": "2026-12-18T21:41:40-05:00",
+      "updated_at": "2026-12-21T11:53:12-05:00",
       "collection_status": {
         "source_manifest": {
           "document_count": 2,
@@ -4105,7 +4105,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-18T21:41:40-05:00",
+      "updated_at": "2026-12-21T11:53:12-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -4403,7 +4403,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-18T21:41:40-05:00",
+      "updated_at": "2026-12-21T11:53:12-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -4714,7 +4714,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-18T21:41:40-05:00",
+      "updated_at": "2026-12-21T11:53:12-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -4948,7 +4948,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-18T21:41:40-05:00",
+      "updated_at": "2026-12-21T11:53:12-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -5099,7 +5099,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-18T21:41:40-05:00",
+      "updated_at": "2026-12-21T11:53:12-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -5548,7 +5548,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-18T21:41:40-05:00",
+      "updated_at": "2026-12-21T11:53:12-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -5705,7 +5705,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-18T21:41:40-05:00",
+      "updated_at": "2026-12-21T11:53:12-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -5779,7 +5779,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-18T21:41:40-05:00",
+      "updated_at": "2026-12-21T11:53:12-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -5855,7 +5855,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-18T21:41:40-05:00",
+      "updated_at": "2026-12-21T11:53:12-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -6005,7 +6005,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-18T21:41:40-05:00",
+      "updated_at": "2026-12-21T11:53:12-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -6156,7 +6156,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-18T21:41:40-05:00",
+      "updated_at": "2026-12-21T11:53:12-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -6230,7 +6230,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-18T21:41:40-05:00",
+      "updated_at": "2026-12-21T11:53:12-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -6394,7 +6394,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-18T21:41:40-05:00",
+      "updated_at": "2026-12-21T11:53:12-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -6858,7 +6858,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-18T21:41:40-05:00",
+      "updated_at": "2026-12-21T11:53:12-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -6936,7 +6936,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-18T21:41:40-05:00",
+      "updated_at": "2026-12-21T11:53:12-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -7009,7 +7009,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-18T21:41:40-05:00",
+      "updated_at": "2026-12-21T11:53:12-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -7081,7 +7081,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-18T21:41:40-05:00",
+      "updated_at": "2026-12-21T11:53:12-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -7157,7 +7157,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-18T21:41:40-05:00",
+      "updated_at": "2026-12-21T11:53:12-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -7452,7 +7452,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-18T21:41:40-05:00",
+      "updated_at": "2026-12-21T11:53:12-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -7530,7 +7530,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-18T21:41:40-05:00",
+      "updated_at": "2026-12-21T11:53:12-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -7691,7 +7691,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-18T21:41:40-05:00",
+      "updated_at": "2026-12-21T11:53:12-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -7840,7 +7840,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-18T21:41:40-05:00",
+      "updated_at": "2026-12-21T11:53:12-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -7916,7 +7916,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-18T21:41:40-05:00",
+      "updated_at": "2026-12-21T11:53:12-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -7991,7 +7991,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-18T21:41:40-05:00",
+      "updated_at": "2026-12-21T11:53:12-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -8067,7 +8067,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-18T21:41:40-05:00",
+      "updated_at": "2026-12-21T11:53:12-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -8144,7 +8144,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-18T21:41:40-05:00",
+      "updated_at": "2026-12-21T11:53:12-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -8219,7 +8219,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-18T21:41:40-05:00",
+      "updated_at": "2026-12-21T11:53:12-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -8296,7 +8296,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-18T21:41:40-05:00",
+      "updated_at": "2026-12-21T11:53:12-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -8449,7 +8449,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-18T21:41:40-05:00",
+      "updated_at": "2026-12-21T11:53:12-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -8794,7 +8794,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-18T21:41:40-05:00",
+      "updated_at": "2026-12-21T11:53:12-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -8873,7 +8873,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-18T21:41:40-05:00",
+      "updated_at": "2026-12-21T11:53:12-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -8943,39 +8943,39 @@
       "status": "collecting",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-18T21:04:25-05:00",
+      "updated_at": "2026-12-21T11:51:29-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
           {
-            "provider": "none",
+            "provider": "gemini_search",
             "ok": false,
-            "seconds": 0.0,
-            "documents": 0,
-            "model": null
+            "seconds": 0.214,
+            "error": "GeminiSearchUnavailable: Gemini Search Grounding quota blocked: {\"code\": \"too_many_requests\", \"status\": null, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \", \"details\": null}",
+            "category": "search_quota_blocked"
           },
           {
             "provider": "public_transcript",
             "ok": false,
-            "seconds": 0.092,
+            "seconds": 0.135,
             "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.earningscall.ai/stock/transcript/NVDA-2027-Q3",
             "reason": "no_eligible_official_documents"
           },
           {
             "provider": "direct_ir",
             "ok": true,
-            "seconds": 0.348,
+            "seconds": 0.261,
             "documents": 0,
             "partial": false
           },
           {
             "provider": "public_transcript",
             "ok": false,
-            "seconds": 0.055,
+            "seconds": 0.05,
             "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.earningscall.ai/stock/transcript/NVDA-2027-Q3"
           }
         ],
-        "ir_retrieval_last_at": "2026-12-18T21:04:25-05:00",
+        "ir_retrieval_last_at": "2026-12-21T11:51:29-05:00",
         "gemini_ir_research_notes": [],
         "gemini_ir_grounding": {},
         "gemini_ir_rejected_unofficial_urls": [],
@@ -8995,11 +8995,11 @@
           "has_performance_review": false,
           "has_presentation": false
         },
-        "last_collection_check_at": "2026-12-18T21:04:25-05:00",
-        "official_ir_checked_at": "2026-12-18T21:04:25-05:00",
-        "official_ir_check_count": 19,
+        "last_collection_check_at": "2026-12-21T11:51:29-05:00",
+        "official_ir_checked_at": "2026-12-21T11:51:29-05:00",
+        "official_ir_check_count": 20,
         "transcript_status": "NOT_FOUND_AFTER_RETRY",
-        "next_ir_retry_at": "2026-12-19T09:04:25-05:00"
+        "next_ir_retry_at": "2026-12-21T23:51:29-05:00"
       },
       "delivery": {}
     },
@@ -9016,16 +9016,16 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-18T21:41:40-05:00",
+      "updated_at": "2026-12-21T11:53:12-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
           {
-            "provider": "none",
+            "provider": "gemini_search",
             "ok": false,
             "seconds": 0.0,
-            "documents": 0,
-            "model": null
+            "error": "GeminiSearchUnavailable: Gemini Search Grounding quota blocked: {\"code\": \"too_many_requests\", \"status\": null, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \", \"details\": null}",
+            "category": "search_quota_blocked"
           },
           {
             "provider": "public_transcript",
@@ -9037,8 +9037,8 @@
           },
           {
             "provider": "direct_ir",
-            "ok": true,
-            "seconds": 0.657,
+            "ok": false,
+            "seconds": 3.416,
             "documents": 0,
             "partial": false
           },
@@ -9051,7 +9051,7 @@
             "provenance": null
           }
         ],
-        "ir_retrieval_last_at": "2026-12-18T21:04:25-05:00",
+        "ir_retrieval_last_at": "2026-12-21T11:51:29-05:00",
         "gemini_ir_research_notes": [],
         "gemini_ir_grounding": {},
         "gemini_ir_rejected_unofficial_urls": [],
@@ -9071,11 +9071,12 @@
           "has_performance_review": false,
           "has_presentation": false
         },
-        "last_collection_check_at": "2026-12-18T21:04:25-05:00",
+        "last_collection_check_at": "2026-12-21T11:51:29-05:00",
         "transcript_status": "NOT_FOUND_AFTER_RETRY",
-        "next_ir_retry_at": "2026-12-19T09:04:25-05:00",
+        "next_ir_retry_at": "2026-12-21T23:51:29-05:00",
         "official_ir_checked_at": "2026-12-18T21:04:25-05:00",
-        "official_ir_check_count": 3
+        "official_ir_check_count": 3,
+        "official_ir_last_attempt_incomplete": "2026-12-21T11:51:29-05:00"
       },
       "delivery": {}
     },
@@ -9095,39 +9096,39 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-18T21:05:47-05:00",
+      "updated_at": "2026-12-21T11:51:29-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
           {
-            "provider": "none",
+            "provider": "gemini_search",
             "ok": false,
             "seconds": 0.0,
-            "documents": 0,
-            "model": null
+            "error": "GeminiSearchUnavailable: Gemini Search Grounding quota blocked: {\"code\": \"too_many_requests\", \"status\": null, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \", \"details\": null}",
+            "category": "search_quota_blocked"
           },
           {
             "provider": "public_transcript",
             "ok": false,
-            "seconds": 0.046,
+            "seconds": 0.029,
             "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.earningscall.ai/stock/transcript/AMAT-2026-Q4",
             "reason": "no_eligible_official_documents"
           },
           {
             "provider": "direct_ir",
-            "ok": true,
-            "seconds": 3.284,
-            "documents": 3,
+            "ok": false,
+            "seconds": 1.171,
+            "documents": 0,
             "partial": false
           },
           {
             "provider": "public_transcript",
             "ok": false,
-            "seconds": 0.052,
+            "seconds": 0.047,
             "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.earningscall.ai/stock/transcript/AMAT-2026-Q4"
           }
         ],
-        "ir_retrieval_last_at": "2026-12-18T21:04:25-05:00",
+        "ir_retrieval_last_at": "2026-12-21T11:51:29-05:00",
         "gemini_ir_research_notes": [],
         "gemini_ir_grounding": {},
         "gemini_ir_rejected_unofficial_urls": [],
@@ -9150,11 +9151,12 @@
           "has_performance_review": false,
           "has_presentation": true
         },
-        "last_collection_check_at": "2026-12-18T21:04:25-05:00",
+        "last_collection_check_at": "2026-12-21T11:51:29-05:00",
         "official_ir_checked_at": "2026-12-18T21:04:25-05:00",
         "official_ir_check_count": 2,
         "transcript_status": "NOT_FOUND_AFTER_RETRY",
-        "next_ir_retry_at": "2026-12-19T09:04:25-05:00"
+        "next_ir_retry_at": "2026-12-21T23:51:29-05:00",
+        "official_ir_last_attempt_incomplete": "2026-12-21T11:51:29-05:00"
       },
       "delivery": {}
     },
@@ -9171,16 +9173,16 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-18T21:41:40-05:00",
+      "updated_at": "2026-12-21T11:53:12-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
           {
-            "provider": "none",
+            "provider": "gemini_search",
             "ok": false,
             "seconds": 0.0,
-            "documents": 0,
-            "model": null
+            "error": "GeminiSearchUnavailable: Gemini Search Grounding quota blocked: {\"code\": \"too_many_requests\", \"status\": null, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \", \"details\": null}",
+            "category": "search_quota_blocked"
           },
           {
             "provider": "public_transcript",
@@ -9193,7 +9195,7 @@
           {
             "provider": "direct_ir",
             "ok": true,
-            "seconds": 0.503,
+            "seconds": 0.336,
             "documents": 0,
             "partial": false
           },
@@ -9206,7 +9208,7 @@
             "provenance": null
           }
         ],
-        "ir_retrieval_last_at": "2026-12-18T21:04:25-05:00",
+        "ir_retrieval_last_at": "2026-12-21T11:51:29-05:00",
         "gemini_ir_research_notes": [],
         "gemini_ir_grounding": {},
         "gemini_ir_rejected_unofficial_urls": [],
@@ -9226,11 +9228,11 @@
           "has_performance_review": false,
           "has_presentation": false
         },
-        "last_collection_check_at": "2026-12-18T21:04:25-05:00",
-        "official_ir_checked_at": "2026-12-18T21:04:25-05:00",
-        "official_ir_check_count": 14,
+        "last_collection_check_at": "2026-12-21T11:51:29-05:00",
+        "official_ir_checked_at": "2026-12-21T11:51:29-05:00",
+        "official_ir_check_count": 15,
         "transcript_status": "NOT_FOUND_AFTER_RETRY",
-        "next_ir_retry_at": "2026-12-19T09:04:25-05:00"
+        "next_ir_retry_at": "2026-12-21T23:51:29-05:00"
       },
       "delivery": {}
     },
@@ -9247,16 +9249,16 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-18T21:41:40-05:00",
+      "updated_at": "2026-12-21T11:53:12-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
           {
-            "provider": "none",
+            "provider": "gemini_search",
             "ok": false,
             "seconds": 0.0,
-            "documents": 0,
-            "model": null
+            "error": "GeminiSearchUnavailable: Gemini Search Grounding quota blocked: {\"code\": \"too_many_requests\", \"status\": null, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \", \"details\": null}",
+            "category": "search_quota_blocked"
           },
           {
             "provider": "public_transcript",
@@ -9269,7 +9271,7 @@
           {
             "provider": "direct_ir",
             "ok": true,
-            "seconds": 0.324,
+            "seconds": 0.246,
             "documents": 0,
             "partial": false
           },
@@ -9282,7 +9284,7 @@
             "provenance": null
           }
         ],
-        "ir_retrieval_last_at": "2026-12-18T21:04:25-05:00",
+        "ir_retrieval_last_at": "2026-12-21T11:51:29-05:00",
         "gemini_ir_research_notes": [],
         "gemini_ir_grounding": {},
         "gemini_ir_rejected_unofficial_urls": [],
@@ -9302,11 +9304,11 @@
           "has_performance_review": false,
           "has_presentation": false
         },
-        "last_collection_check_at": "2026-12-18T21:04:25-05:00",
-        "official_ir_checked_at": "2026-12-18T21:04:25-05:00",
-        "official_ir_check_count": 14,
+        "last_collection_check_at": "2026-12-21T11:51:29-05:00",
+        "official_ir_checked_at": "2026-12-21T11:51:29-05:00",
+        "official_ir_check_count": 15,
         "transcript_status": "NOT_FOUND_AFTER_RETRY",
-        "next_ir_retry_at": "2026-12-19T09:04:25-05:00"
+        "next_ir_retry_at": "2026-12-21T23:51:29-05:00"
       },
       "delivery": {}
     },
@@ -9323,16 +9325,16 @@
       "status": "published_sec_pending",
       "report_version": 1,
       "last_analyzed_document_count": 1,
-      "updated_at": "2026-12-18T21:04:25-05:00",
+      "updated_at": "2026-12-21T11:51:29-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
           {
-            "provider": "none",
+            "provider": "gemini_search",
             "ok": false,
             "seconds": 0.0,
-            "documents": 0,
-            "model": null
+            "error": "GeminiSearchUnavailable: Gemini Search Grounding quota blocked: {\"code\": \"too_many_requests\", \"status\": null, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \", \"details\": null}",
+            "category": "search_quota_blocked"
           },
           {
             "provider": "public_transcript",
@@ -9344,8 +9346,8 @@
           },
           {
             "provider": "direct_ir",
-            "ok": true,
-            "seconds": 0.351,
+            "ok": false,
+            "seconds": 1.056,
             "documents": 0,
             "partial": false
           },
@@ -9358,7 +9360,7 @@
             "provenance": null
           }
         ],
-        "ir_retrieval_last_at": "2026-12-18T21:04:25-05:00",
+        "ir_retrieval_last_at": "2026-12-21T11:51:29-05:00",
         "gemini_ir_research_notes": [],
         "gemini_ir_grounding": {},
         "gemini_ir_rejected_unofficial_urls": [],
@@ -9378,11 +9380,12 @@
           "has_performance_review": false,
           "has_presentation": false
         },
-        "last_collection_check_at": "2026-12-18T21:04:25-05:00",
+        "last_collection_check_at": "2026-12-21T11:51:29-05:00",
         "transcript_status": "NOT_FOUND_AFTER_RETRY",
-        "next_ir_retry_at": "2026-12-19T09:04:25-05:00",
+        "next_ir_retry_at": "2026-12-21T23:51:29-05:00",
         "official_ir_checked_at": "2026-12-18T21:04:25-05:00",
-        "official_ir_check_count": 3
+        "official_ir_check_count": 3,
+        "official_ir_last_attempt_incomplete": "2026-12-21T11:51:29-05:00"
       },
       "delivery": {
         "status": "accepted",
@@ -9403,39 +9406,39 @@
       "status": "collecting",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-18T16:08:23-05:00",
+      "updated_at": "2026-12-21T11:51:29-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
           {
             "provider": "gemini_search",
             "ok": false,
-            "seconds": 0.148,
+            "seconds": 0.0,
             "error": "GeminiSearchUnavailable: Gemini Search Grounding quota blocked: {\"code\": \"too_many_requests\", \"status\": null, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \", \"details\": null}",
             "category": "search_quota_blocked"
           },
           {
             "provider": "public_transcript",
             "ok": false,
-            "seconds": 0.093,
+            "seconds": 0.131,
             "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.earningscall.ai/stock/transcript/ORCL-2027-Q2",
             "reason": "no_eligible_official_documents"
           },
           {
             "provider": "direct_ir",
             "ok": true,
-            "seconds": 0.502,
+            "seconds": 0.138,
             "documents": 0,
             "partial": false
           },
           {
             "provider": "public_transcript",
             "ok": false,
-            "seconds": 0.053,
+            "seconds": 0.099,
             "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.earningscall.ai/stock/transcript/ORCL-2027-Q2"
           }
         ],
-        "ir_retrieval_last_at": "2026-12-18T16:08:23-05:00",
+        "ir_retrieval_last_at": "2026-12-21T11:51:29-05:00",
         "gemini_ir_research_notes": [],
         "gemini_ir_grounding": {},
         "gemini_ir_rejected_unofficial_urls": [],
@@ -9455,11 +9458,11 @@
           "has_performance_review": false,
           "has_presentation": false
         },
-        "last_collection_check_at": "2026-12-18T16:08:23-05:00",
-        "official_ir_checked_at": "2026-12-18T16:08:23-05:00",
-        "official_ir_check_count": 15,
+        "last_collection_check_at": "2026-12-21T11:51:29-05:00",
+        "official_ir_checked_at": "2026-12-21T11:51:29-05:00",
+        "official_ir_check_count": 16,
         "transcript_status": "NOT_FOUND_AFTER_RETRY",
-        "next_ir_retry_at": "2026-12-19T04:08:23-05:00"
+        "next_ir_retry_at": "2026-12-21T23:51:29-05:00"
       },
       "delivery": {}
     },
@@ -9478,39 +9481,39 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2026-12-18T21:05:47-05:00",
+      "updated_at": "2026-12-21T11:51:29-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
           {
-            "provider": "none",
+            "provider": "gemini_search",
             "ok": false,
             "seconds": 0.0,
-            "documents": 0,
-            "model": null
+            "error": "GeminiSearchUnavailable: Gemini Search Grounding quota blocked: {\"code\": \"too_many_requests\", \"status\": null, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \", \"details\": null}",
+            "category": "search_quota_blocked"
           },
           {
             "provider": "public_transcript",
             "ok": false,
-            "seconds": 0.051,
+            "seconds": 0.028,
             "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.earningscall.ai/stock/transcript/AVGO-2026-Q4",
             "reason": "no_eligible_official_documents"
           },
           {
             "provider": "direct_ir",
-            "ok": true,
-            "seconds": 1.29,
-            "documents": 3,
+            "ok": false,
+            "seconds": 3.323,
+            "documents": 0,
             "partial": false
           },
           {
             "provider": "public_transcript",
             "ok": false,
-            "seconds": 0.046,
+            "seconds": 0.041,
             "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.earningscall.ai/stock/transcript/AVGO-2026-Q4"
           }
         ],
-        "ir_retrieval_last_at": "2026-12-18T21:04:25-05:00",
+        "ir_retrieval_last_at": "2026-12-21T11:51:29-05:00",
         "gemini_ir_research_notes": [],
         "gemini_ir_grounding": {},
         "gemini_ir_rejected_unofficial_urls": [],
@@ -9532,11 +9535,12 @@
           "has_performance_review": false,
           "has_presentation": false
         },
-        "last_collection_check_at": "2026-12-18T21:04:25-05:00",
+        "last_collection_check_at": "2026-12-21T11:51:29-05:00",
         "transcript_status": "NOT_FOUND_AFTER_RETRY",
-        "next_ir_retry_at": "2026-12-19T09:04:25-05:00",
+        "next_ir_retry_at": "2026-12-21T23:51:29-05:00",
         "official_ir_checked_at": "2026-12-18T21:04:25-05:00",
-        "official_ir_check_count": 2
+        "official_ir_check_count": 2,
+        "official_ir_last_attempt_incomplete": "2026-12-21T11:51:29-05:00"
       },
       "delivery": {}
     },
@@ -9553,16 +9557,16 @@
       "status": "published_sec_pending",
       "report_version": 1,
       "last_analyzed_document_count": 1,
-      "updated_at": "2026-12-18T19:22:25-05:00",
+      "updated_at": "2026-12-21T11:51:29-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
           {
-            "provider": "none",
+            "provider": "gemini_search",
             "ok": false,
             "seconds": 0.0,
-            "documents": 0,
-            "model": null
+            "error": "GeminiSearchUnavailable: Gemini Search Grounding quota blocked: {\"code\": \"too_many_requests\", \"status\": null, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \", \"details\": null}",
+            "category": "search_quota_blocked"
           },
           {
             "provider": "public_transcript",
@@ -9575,7 +9579,7 @@
           {
             "provider": "direct_ir",
             "ok": true,
-            "seconds": 0.452,
+            "seconds": 0.436,
             "documents": 0,
             "partial": false
           },
@@ -9588,7 +9592,7 @@
             "provenance": null
           }
         ],
-        "ir_retrieval_last_at": "2026-12-18T19:22:25-05:00",
+        "ir_retrieval_last_at": "2026-12-21T11:51:29-05:00",
         "gemini_ir_research_notes": [],
         "gemini_ir_grounding": {},
         "gemini_ir_rejected_unofficial_urls": [],
@@ -9608,11 +9612,11 @@
           "has_performance_review": false,
           "has_presentation": false
         },
-        "last_collection_check_at": "2026-12-18T19:22:25-05:00",
+        "last_collection_check_at": "2026-12-21T11:51:29-05:00",
         "transcript_status": "NOT_FOUND_AFTER_RETRY",
-        "next_ir_retry_at": "2026-12-19T07:22:25-05:00",
-        "official_ir_checked_at": "2026-12-18T19:22:25-05:00",
-        "official_ir_check_count": 9
+        "next_ir_retry_at": "2026-12-21T23:51:29-05:00",
+        "official_ir_checked_at": "2026-12-21T11:51:29-05:00",
+        "official_ir_check_count": 10
       },
       "delivery": {
         "status": "accepted",
@@ -9636,39 +9640,39 @@
       "status": "published",
       "report_version": 1,
       "last_analyzed_document_count": 4,
-      "updated_at": "2026-12-18T21:40:17-05:00",
+      "updated_at": "2026-12-21T11:51:29-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
           {
-            "provider": "none",
+            "provider": "gemini_search",
             "ok": false,
             "seconds": 0.0,
-            "documents": 0,
-            "model": null
+            "error": "GeminiSearchUnavailable: Gemini Search Grounding quota blocked: {\"code\": \"too_many_requests\", \"status\": null, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \", \"details\": null}",
+            "category": "search_quota_blocked"
           },
           {
             "provider": "public_transcript",
             "ok": false,
-            "seconds": 0.209,
+            "seconds": 0.025,
             "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.earningscall.ai/stock/transcript/MU-2027-Q1",
             "reason": "no_eligible_official_documents"
           },
           {
             "provider": "direct_ir",
             "ok": true,
-            "seconds": 0.911,
+            "seconds": 0.469,
             "documents": 3,
             "partial": false
           },
           {
             "provider": "public_transcript",
             "ok": false,
-            "seconds": 0.078,
+            "seconds": 0.024,
             "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.earningscall.ai/stock/transcript/MU-2027-Q1"
           }
         ],
-        "ir_retrieval_last_at": "2026-12-18T21:40:17-05:00",
+        "ir_retrieval_last_at": "2026-12-21T11:51:29-05:00",
         "gemini_ir_research_notes": [],
         "gemini_ir_grounding": {},
         "gemini_ir_rejected_unofficial_urls": [],
@@ -9691,11 +9695,11 @@
           "has_performance_review": false,
           "has_presentation": true
         },
-        "last_collection_check_at": "2026-12-18T21:40:17-05:00",
-        "official_ir_checked_at": "2026-12-18T21:40:17-05:00",
-        "official_ir_check_count": 7,
+        "last_collection_check_at": "2026-12-21T11:51:29-05:00",
+        "official_ir_checked_at": "2026-12-21T11:51:29-05:00",
+        "official_ir_check_count": 8,
         "transcript_status": "NOT_FOUND_AFTER_RETRY",
-        "next_ir_retry_at": "2026-12-18T23:40:17-05:00"
+        "next_ir_retry_at": "2026-12-21T23:51:29-05:00"
       },
       "delivery": {
         "status": "accepted",
@@ -9708,13 +9712,13 @@
   "provider_health": {
     "gemini_search": {
       "status": "search_quota_blocked",
-      "last_failure_at": "2026-12-18T16:08:23-05:00",
-      "blocked_until": "2026-12-18T22:08:23-05:00",
+      "last_failure_at": "2026-12-21T11:51:29-05:00",
+      "blocked_until": "2026-12-21T17:51:29-05:00",
       "error": "GeminiSearchUnavailable: Gemini Search Grounding quota blocked: {\"code\": \"too_many_requests\", \"status\": null, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \", \"details\": null}"
     },
     "direct_ir": {
       "status": "healthy",
-      "last_success_at": "2026-12-18T21:40:17-05:00",
+      "last_success_at": "2026-12-21T11:51:29-05:00",
       "blocked_until": null
     },
     "public_transcript": {
