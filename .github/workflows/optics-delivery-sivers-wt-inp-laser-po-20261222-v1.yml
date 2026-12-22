@@ -1,0 +1,84 @@
+name: Optics delivery - Sivers WT InP laser PO v1
+on:
+  push:
+    branches: [codex/optics-delivery-sivers-wt-inp-laser-po-20261222-v1]
+    paths: [.github/workflows/optics-delivery-sivers-wt-inp-laser-po-20261222-v1.yml]
+permissions:
+  contents: read
+concurrency:
+  group: optics-delivery-sivers-wt-inp-laser-po-20261222-v1
+  cancel-in-progress: false
+jobs:
+  deliver:
+    if: github.run_attempt == 1
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send verified optics report
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python - <<'PY'
+          import os,json,urllib.request
+          token=os.environ.get("TELEGRAM_BOT_TOKEN")
+          chat=os.environ.get("TELEGRAM_CHAT_ID")
+          if not token or not chat:
+              raise SystemExit("Telegram credentials unavailable")
+          message="""AI光通訊重大進展｜Sivers取得文曄580萬美元InP CW雷射初始採購單
+公告／事件日：2026/12/22；預計客戶認證與量產爬坡：2027年；格拉斯哥新增產能貢獻：2028年起（公司指引）
+
+1）重大變化及通知門檻
+Sivers Semiconductors（Nasdaq Stockholm：SIVE）宣布收到文曄科技（TWSE：3036）580萬美元的首筆採購單，產品為100mW InP連續波分布回授（CW DFB）雷射，支援多家客戶開發800G／1.6T AI資料中心可插拔光模組。相較11/11僅有全球經銷協議，新增的是具金額、可核實的實際採購承諾，代表商業化由通路合作推進至訂單，達到通知門檻。
+
+2）已確認事實
+• 訂單金額：US$5.8m；買方為文曄、賣方為Sivers；產品可為裸晶或CoS。公告未披露顆數、單價、交期、付款／取消條款、已出貨額或收入認列期間。
+• 用途是文曄對多家客戶的需求開發，目標為800G與1.6T可插拔模組。Sivers稱認證與量產爬坡將在2027年推進；這是管理層展望，不是終端客戶已認證或量產實績。
+• Sivers 11/30財報先前披露：三家模組廠正做100mW雷射系統層級評估，預期其中數家於2027下半年進入量產；Q3營收SEK30.8m、2026年前九月營收SEK140.3m。此次公告沒有更新終端客戶名單。
+• 產能方面，Sivers稱2027年先由現有代工夥伴支援放量；格拉斯哥US$30m擴建案目標年產能逾1億顆CW DFB，較早規劃於2027年第4季營運、最新說法為新增產能自2028年起貢獻。代工夥伴未公開。
+• 截至本次核對，未找到文曄MOPS／IR對這筆訂單的獨立公告；現有媒體多轉載Sivers同一來源。Sivers將公告標為「Non Regulatory」。
+
+官方來源：
+Sivers 12/22訂單：https://www.sivers-semiconductors.com/press/sivers-semiconductors-announces-5-8m-initial-inp-laser-purchase-order-from-wt-microelectronics/
+Sivers 11/30 Q3財報：https://www.sivers-semiconductors.com/wp-content/uploads/2026/11/Sivers-Interim-report-Q326-261130.pdf
+Nasdaq 11/11經銷協議：https://view.news.eu.nasdaq.com/view?id=b95faedc1d36dab09914b77a9ae1c9a5f&lang=en&src=listed
+Sivers 9/3擴產：https://www.sivers-semiconductors.com/press/sivers-semiconductors-invests-usd-30-million-to-expand-european-photonics-manufacturing-for-ai-datacenters/
+
+3）供應鏈角色與曝險
+• Sivers（SIVE）：InP CW DFB雷射供應商，直接訂單受益者。
+• 文曄（3036）：全球電子元件代理商，直接買方；可能增加AI光通訊料號與客戶覆蓋，但US$5.8m相對其營收規模不宜直接推論重大獲利。
+• 模組廠／AI資料中心客戶：未具名，仍處需求開發與認證，不能猜測。
+• Lumentum（LITE）、Coherent（COHR）、Broadcom（AVGO）、住友電工（TSE：5802）、AOI（AAOI）等為相關InP/CW雷射競爭或替代供應來源；實際客戶份額未公開。
+本訂單是矽光可插拔架構的CW光源，不是EML訂單，也不是CPO量產訂單；EML與外置CW＋矽光調變器依距離、功耗與封裝而競爭，不能直接一比一替代。
+
+4）合理推論
+若文曄能把庫存／需求開發轉成模組廠認證與重複訂單，Sivers 2027產品收入可見度與亞洲通路地位將提升，並可在自有擴產完成前利用代工彈性放量。反之，若終端認證未通過或文曄sell-through偏弱，採購單不等於持續性收入；成立條件是實際交付、回款、終端design-in及後續補單。
+
+5）投資機會與風險
+潛在受益：Sivers最直接；文曄為間接受益；InP基板／磊晶與封裝供應商因未揭露不可歸因。催化劑包括出貨認列、第二筆訂單、具名模組廠認證及2027量產爬坡。
+主要風險：代理商備貨不等於終端採用、認證延遲／失敗、代工產能與良率、InP材料供應、ASP下滑、格拉斯哥擴產延期或過剩，以及客戶改採EML或其他CW供應商。未核對即時股價，不判斷是否已反映或低估。
+
+6）待驗證與追蹤
+追蹤交貨與收入認列季度、實際顆數／ASP、文曄庫存與sell-through、重複採購、具名模組廠design-in、2027代工產量／良率，以及格拉斯哥設備進場、試產與2028爬坡。任何「約100萬顆」說法目前不是公司正式披露，不納入事實。
+
+去重：事件鍵sivers-wt-inp-laser-po-20261222，版本1；未發現既有同事件投遞。"""
+          if len(message) > 4096:
+              raise SystemExit("Telegram message exceeds limit")
+          payload=json.dumps({"chat_id":chat,"text":message,"link_preview_options":{"is_disabled":True}},ensure_ascii=False).encode("utf-8")
+          req=urllib.request.Request("https://api.telegram.org/bot"+token+"/sendMessage",data=payload,headers={"Content-Type":"application/json"})
+          try:
+              with urllib.request.urlopen(req,timeout=30) as response:
+                  result=json.load(response)
+          except Exception:
+              raise SystemExit("Telegram delivery failed or unknown; do not retry blindly")
+          mid=result.get("result",{}).get("message_id")
+          if result.get("ok") is not True or type(mid) is not int or mid<=0:
+              raise SystemExit("Telegram receipt invalid")
+          receipt={"accepted":True,"ok":True,"message_id":mid,"event":"sivers-wt-inp-laser-po-20261222","version":1}
+          with open("telegram-receipt.json","w") as f:
+              json.dump(receipt,f)
+          print(json.dumps(receipt))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: optics-telegram-receipt-sivers-wt-inp-laser-po-20261222-v1
+          path: telegram-receipt.json
