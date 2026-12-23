@@ -1,0 +1,45 @@
+name: Optics Telegram delivery marvell-lumentum-ai-optics-combination-20261102-v3
+on:
+  push:
+    branches: [codex/optics-delivery-marvell-lumentum-ai-optics-combination-20261102-v3]
+    paths: [.github/workflows/optics-delivery-marvell-lumentum-ai-optics-combination-20261102-v3.yml]
+permissions:
+  contents: read
+concurrency:
+  group: optics-delivery-marvell-lumentum-ai-optics-combination-20261102-v3
+  cancel-in-progress: false
+jobs:
+  deliver:
+    if: github.run_attempt == 1 && github.event.before == '9ebe15d088742842871f4c2118d636f91e0d8b83'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send verified optics report
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python - <<'PY'
+          import os,json,urllib.request
+          token=os.environ.get("TELEGRAM_BOT_TOKEN")
+          chat=os.environ.get("TELEGRAM_CHAT_ID")
+          if not token or not chat:
+              raise SystemExit("Telegram credentials unavailable")
+          message="AI 光通訊重大進展｜Marvell／Lumentum：FTC 發出第二次資料要求\n事件：marvell-lumentum-ai-optics-combination-20261102｜v3\n\n1) 重大變化與門檻\n前次通知是併購協議，本次是實際發生的美國反壟斷審查升級。FTC 在首輪等待期屆滿前向雙方發出第二次資料要求（Second Request），使成交時程與附帶條件的不確定性升高，足以改變對整合效益的評估。不是否決，也沒有新出貨或訂單。\n\n2) 已確認事實\n• 雙方於 2026/11/19 提交 HSR 申報，原等待期預定 12/21 23:59（美東）屆滿；雙方於 12/21 收到 FTC 要求，12/22 在 SEC 正式聯合委託書／公開說明書揭露。通常須等雙方實質完成補件後，再起算 30 天；除非提早終止等待或另有延長／不交割承諾。不是從發函日起算 30 天。\n• 兩家公司特別股東會均訂於 2027/2/9 10:00（美西）。公司仍以 2027 年底前交割為目標，並未在本文件宣布延期；股東批准、美國及中國等必要監管程序仍未完成。此為交割目標，並非光學產品量產日。\n• Marvell 與 Lumentum 各自的 SEC 申報可互核，但同為聯合文件，不算獨立確認。未見 FTC 公開說明審查範圍或要求的補救措施。\n\n3) 供應鏈角色\nMarvell（NASDAQ: MRVL）供應光 DSP、驅動器、TIA、光子積體電路與交換／互連晶片；Lumentum（NASDAQ: LITE）供應 InP 雷射、光模組及光路交換器。雙方產品在可插拔與 NPO 可互補；在 CPO 則可把雷射、光子晶片和驅動／接收元件共同設計。Broadcom（AVGO）與 Coherent（COHR）是部分產品層級的競爭對照，並非本次已證實受益者；沒有已確認轉單或客戶採用變動。\n\n4) 合理推論\n若補件拖長、交割延後或核准附帶剝離／供應條件，跨雷射、DSP 和光引擎的聯合設計、量產整合與成本協同可能遞延或縮水。不據此下調兩家公司獨立營運的近期營收，也不把審查外推成 EML、CW 雷射或整條光通訊鏈缺貨。\n\n5) 投資機會與風險\n投票通過、補件完成與監管放行是催化劑；等待期拉長、補救條件和未成交則是風險。若客戶因整併風險擴大第二來源，競爭者才可能受益；目前沒有轉單證據。未查即時估值，不判斷是否已反映。\n\n6) 待驗證／去重\n追蹤 2/9 投票、雙方實質完成補件日、HSR 等待期結束、中國等審查與任何補救條件、交割目標是否修正。核對既有分支與執行紀錄：v1 已送，v2 未找到成功收據且不補送；此 v3 只就 FTC 新里程碑續報。\n\n官方原始文件（2026/12/22）：\nMarvell 424B3：https://www.sec.gov/Archives/edgar/data/1835632/000110465926140110/tm2630233-11_424b3.htm\nLumentum DEFM14A：https://www.sec.gov/Archives/edgar/data/1633978/000110465926140133/tm2632407-1_defm14a.htm"
+          payload=json.dumps({"chat_id":chat,"text":message,"link_preview_options":{"is_disabled":True}}).encode()
+          req=urllib.request.Request("https://api.telegram.org/bot"+token+"/sendMessage",data=payload,headers={"Content-Type":"application/json"})
+          try:
+              with urllib.request.urlopen(req,timeout=30) as response:
+                  result=json.load(response)
+          except Exception:
+              raise SystemExit("Telegram delivery failed or unknown; do not retry blindly")
+          mid=result.get("result",{}).get("message_id")
+          if result.get("ok") is not True or type(mid) is not int or mid<=0:
+              raise SystemExit("Telegram receipt invalid")
+          receipt={"accepted":True,"ok":True,"message_id":mid,"event":"marvell-lumentum-ai-optics-combination-20261102","version":3}
+          with open("telegram-receipt.json","w") as f: json.dump(receipt,f)
+          print(json.dumps(receipt))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: optics-telegram-receipt-marvell-lumentum-ai-optics-combination-20261102-v3
+          path: telegram-receipt.json
