@@ -1,0 +1,45 @@
+name: Optics Telegram delivery injoinic-eochip-optical-analog-acquisition-20261224-v1
+on:
+  push:
+    branches: [codex/optics-delivery-injoinic-eochip-optical-analog-acquisition-20261224-v1]
+    paths: [.github/workflows/optics-delivery-injoinic-eochip-optical-analog-acquisition-20261224-v1.yml]
+permissions:
+  contents: read
+concurrency:
+  group: optics-delivery-injoinic-eochip-optical-analog-acquisition-20261224-v1
+  cancel-in-progress: false
+jobs:
+  deliver:
+    if: github.run_attempt == 1 && github.event.before == '38d60a1ce28d3516d4358c821dd34bc2dcb516bb'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send verified optics report
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python - <<'PY'
+          import os,json,urllib.request
+          token=os.environ.get("TELEGRAM_BOT_TOKEN")
+          chat=os.environ.get("TELEGRAM_CHAT_ID")
+          if not token or not chat:
+              raise SystemExit("Telegram credentials unavailable")
+          message="AI 光通訊重大進展｜英集芯擬以約人民幣 6.48 億元取得億芯源控制權\n事件：injoinic-eochip-optical-analog-acquisition-20261224｜v1\n\n1) 重大變化與門檻\n英集芯（688209.SH）簽約取得光通訊電晶片商億芯源控制權。實質意義是擬將一家已有營收、且有資料中心 TIA／驅動器產品組合的公司納入合併範圍，本案不是新品展示或已確認 800G／1.6T 出貨。\n\n2) 已確認事實\n• 2026/12/23 董事會通過並簽股本重組協議；12/24 公告（2026-049）。一攬子交易擬付人民幣 647,998,827.22 元，完成後持股 65.00%。若未取得兩家國有股東須公開交易的股權、其餘步驟完成，仍可持有 63.55% 並取得控制權。\n• 公告仍列交割條件：股權解除司法凍結等法院程序、工商變更、部分股權的國資審批及公開交易。未公告已交割、已合併或完成日期。\n• 標的經審計 2025 全年營收人民幣 10,652.86 萬元、淨損 4,190.36 萬元；2026 年截至 9/30 營收 10,325.53 萬元、淨損 93.60 萬元。期間不同，不直接計算年增率；數字含標的多種業務，不是 AI 光通訊營收。\n• 標的官網列 4×100G TIA／VCSEL 驅動器及 LPO 電晶片。4×100G 是四通道規格，不等於 400G／lane，也不證明 800G／1.6T 量產；未見本交易披露高速新品訂單或認證成果。\n\n3) 供應鏈角色\n英集芯為電源管理／數模混合晶片商與直接收購方；未上市億芯源供應 TIA、驅動器等光模組電晶片。Semtech（SMTC）及 MACOM（MTSI）是在部分 TIA／驅動器領域的比較對象，不代表本案將取代其訂單。這是電訊號前端，不是 InP、EML 或 CW 雷射產能。\n\n4) 合理推論\n若交割並表，英集芯可取得既有收入來源及光類比前端能力；是否增厚獲利取決於標的能否持續改善損益、成本及新品轉量產，不能把歷史營收直接加到今年實績，也不能假設 CPO 已採用。\n\n5) 投資機會與風險\n機會是既有模組客戶的交叉銷售、更多資料中心產品認證；風險包括司法和國資程序拖延、融資及現金流負擔、整合與商譽減值、海外同業價格競爭、下一代 TIA／驅動器認證及良率。未查即時估值。\n\n6) 待驗證／去重\n追蹤實際完成持股與對價、並表日、光通訊收入拆分、具體規格的認證及量產出貨。可見投遞分支與執行未發現同事件版本。\n\n官方 12/24 公告：https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-12-24/688209_20261224_5I8V.pdf\n上交所公告索引：https://www.sse.com.cn/assortment/stock/list/info/announcement/index.shtml?productId=688209\n億芯源產品：https://www.eochip.com/"
+          payload=json.dumps({"chat_id":chat,"text":message,"link_preview_options":{"is_disabled":True}}).encode()
+          req=urllib.request.Request("https://api.telegram.org/bot"+token+"/sendMessage",data=payload,headers={"Content-Type":"application/json"})
+          try:
+              with urllib.request.urlopen(req,timeout=30) as response:
+                  result=json.load(response)
+          except Exception:
+              raise SystemExit("Telegram delivery failed or unknown; do not retry blindly")
+          mid=result.get("result",{}).get("message_id")
+          if result.get("ok") is not True or type(mid) is not int or mid<=0:
+              raise SystemExit("Telegram receipt invalid")
+          receipt={"accepted":True,"ok":True,"message_id":mid,"event":"injoinic-eochip-optical-analog-acquisition-20261224","version":1}
+          with open("telegram-receipt.json","w") as f: json.dump(receipt,f)
+          print(json.dumps(receipt))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: optics-telegram-receipt-injoinic-eochip-optical-analog-acquisition-20261224-v1
+          path: telegram-receipt.json
