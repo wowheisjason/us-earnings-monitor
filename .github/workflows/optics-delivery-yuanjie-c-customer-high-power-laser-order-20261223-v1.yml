@@ -1,0 +1,45 @@
+name: Optics Telegram delivery yuanjie-c-customer-high-power-laser-order-20261223-v1
+on:
+  push:
+    branches: [codex/optics-delivery-yuanjie-c-customer-high-power-laser-order-20261223-v1]
+    paths: [.github/workflows/optics-delivery-yuanjie-c-customer-high-power-laser-order-20261223-v1.yml]
+permissions:
+  contents: read
+concurrency:
+  group: optics-delivery-yuanjie-c-customer-high-power-laser-order-20261223-v1
+  cancel-in-progress: false
+jobs:
+  deliver:
+    if: github.run_attempt == 1 && github.event.before == '38d60a1ce28d3516d4358c821dd34bc2dcb516bb'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send verified optics report
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python - <<'PY'
+          import os,json,urllib.request
+          token=os.environ.get("TELEGRAM_BOT_TOKEN")
+          chat=os.environ.get("TELEGRAM_CHAT_ID")
+          if not token or not chat:
+              raise SystemExit("Telegram credentials unavailable")
+          message="AI 光通訊重大進展｜源杰科技再獲人民幣 24.60 億元大功率雷射晶片訂單\n事件：yuanjie-c-customer-high-power-laser-order-20261223｜v1\n\n1) 重大變化與門檻\n源杰科技（688498.SH）新披露匿名「C 客戶」的採購單，金額約人民幣 24.60 億元（未稅、美元計價）。這是不同於 12/16「A 客戶」17.80 億元的新增公告與訂單，不是重刊。單筆相當於公司 2026 年前三季營收約 1.53 倍，足以提高未來收入能見度，也提高產能配置與履約的重要性；比較僅供衡量規模，不是營收預測。\n\n2) 已確認事實\n• 公告日 2026/12/23（編號 2026-072）；公司僅稱「近日收到」，未公開精確收單日。生效條件為收到採購單並確認；期限只載至履約完成，未給分批交付、固定完成日或量產日。\n• 標的是大功率雷射晶片；未公開數量、單價、功率、預付款、終端用途或客戶身分。公司稱對方為非關聯方，未見客戶端獨立確認。此為採購訂單，非已出貨或認列收入；部分型號、金額及履約可能變動。\n• 三季報：2026 年 1–9 月未經審計營收人民幣 1,609,007,250.59 元。11/14「B」、12/16「A」及本次「C」三份公告名目金額分別 17.44、17.80、24.60 億元，單純合計 59.84 億元；不是期末在手訂單餘額，不能證明三個獨立企業集團或相同年度的營收。\n\n3) 供應鏈角色\n源杰是雷射晶片 IDM、直接承接訂單。仕佳光子（688313）、Coherent（COHR）、Lumentum（LITE）、住友電工（5802）僅為部分雷射／光元件市場的比較對象，無證據顯示轉單。未披露與本單相關的上游材料、封測、模組或終端客戶。公告未指明 InP 規格、CW／EML、800G／1.6T 或可插拔／CPO 架構；不能依公司既有產品線替此單定性。\n\n4) 合理推論\n若設備、人力和良率能支撐交付，且依約驗收，訂單可在履約期間轉為營收，利用率提升可能改善單位成本。反之，產品變更、產能爬坡或良率不如預期，會推遲認列並可能增加成本；美元結算使人民幣收入與獲利受匯率影響。西咸一期原規劃 2027 年底具備設備搬入條件、2028 年全面投產，並非本單交付時程或新產能實績。\n\n5) 投資機會與風險\n催化劑是首批驗收、後續出貨節奏與營收認列。風險是匿名買方集中度、訂單變更／中止、良率與擴產折舊、價格與匯率。若矽光外置 CW、EML 或其他光源方案的採用組合改變，特定型號產能可能錯配；因規格未知，不能量化。未查即時估值，不判斷是否已反映。\n\n6) 待驗證／去重\n追蹤首批交貨與驗收、分期交付及認列、月產能與良率、後續型號／金額變更和收款。已查可見的投遞分支及紀錄：12/16「A 客戶」事件已送，本次只報新增「C 客戶」事件；未發現同版紀錄。\n\n官方 12/23 訂單公告：\nhttps://static.cninfo.com.cn/finalpage/2026-12-23/1225739295.PDF\n官方 12/16「A」、11/14「B」公告：\nhttps://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-12-16/688498_20261216_7JIF.pdf\nhttps://static.cninfo.com.cn/finalpage/2026-11-14/1225671575.PDF\n官方三季報及西咸一期原規劃：\nhttps://dataclouds.cninfo.com.cn/shgonggao/hsomarket/2026/20261030/9f0688552dee407d977350cdc4c0533d.PDF\nhttps://www.yj-semitech.com/html/industry/356.html"
+          payload=json.dumps({"chat_id":chat,"text":message,"link_preview_options":{"is_disabled":True}}).encode()
+          req=urllib.request.Request("https://api.telegram.org/bot"+token+"/sendMessage",data=payload,headers={"Content-Type":"application/json"})
+          try:
+              with urllib.request.urlopen(req,timeout=30) as response:
+                  result=json.load(response)
+          except Exception:
+              raise SystemExit("Telegram delivery failed or unknown; do not retry blindly")
+          mid=result.get("result",{}).get("message_id")
+          if result.get("ok") is not True or type(mid) is not int or mid<=0:
+              raise SystemExit("Telegram receipt invalid")
+          receipt={"accepted":True,"ok":True,"message_id":mid,"event":"yuanjie-c-customer-high-power-laser-order-20261223","version":1}
+          with open("telegram-receipt.json","w") as f: json.dump(receipt,f)
+          print(json.dumps(receipt))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: optics-telegram-receipt-yuanjie-c-customer-high-power-laser-order-20261223-v1
+          path: telegram-receipt.json
