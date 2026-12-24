@@ -1,0 +1,45 @@
+name: Optics Telegram delivery xihe-silicon-photonics-ipo-funded-20261224-v1
+on:
+  push:
+    branches: [codex/optics-delivery-xihe-silicon-photonics-ipo-funded-20261224-v1]
+    paths: [.github/workflows/optics-delivery-xihe-silicon-photonics-ipo-funded-20261224-v1.yml]
+permissions:
+  contents: read
+concurrency:
+  group: optics-delivery-xihe-silicon-photonics-ipo-funded-20261224-v1
+  cancel-in-progress: false
+jobs:
+  deliver:
+    if: github.run_attempt == 1 && github.event.before == '8edc8bbdd09af59296a68db84bd84a781c2f48c2'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send verified optics report
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python - <<'PY'
+          import os,json,urllib.request
+          token=os.environ.get("TELEGRAM_BOT_TOKEN")
+          chat=os.environ.get("TELEGRAM_CHAT_ID")
+          if not token or not chat:
+              raise SystemExit("Telegram credentials unavailable")
+          message="AI 光通訊重大進展｜羲禾科技 IPO 資金已到位，矽光擴產獲資金支持\n事件：xihe-silicon-photonics-ipo-funded-20261224｜v1\n\n1) 重大變化與門檻\n羲禾科技（688815.SH）IPO 淨募人民幣 26.95306 億元，已有會計師驗資。這不是股價或單純上市消息：一家已有 800G／1.6T 矽光晶片營收的獨立供應商，實收資金比原擬募 18.30 億元多 8.65306 億元、約 47.3%，足以改變擴產與下一代產品投入的資金條件。超募不等於追加產能，額外資金用途未據此推定。\n\n2) 已確認事實\n• 2026/12/22 會計師出具驗資報告；12/24 上市公告書揭露總募資 288,695.62 萬元、淨額 269,530.60 萬元；上交所安排股票自 12/25 起上市交易。12/25 不是新增產線投產日。\n• 原計畫包括 AI／資料中心矽光晶片產業化能力提升、下一代矽光研發及產業化、研發中心。前兩項規劃建設期分別為三年、五年，包含單通道 400G 及面向 NPO／CPO 的晶片；不是已達產或既定客戶出貨日。\n• 2026 年上半年已有 800G、1.6T 產品收入，分別為人民幣 9,179.31 萬元、10,265.62 萬元；400G 仍占主營收入約 65.75%，NPO／CPO 收發一體晶片僅 29.82 萬元。以上為歷史基準、早先招股文件已披露，不是此次新增出貨。\n• 新易盛（300502.SZ）、劍橋科技（603083.SH）、立訊精密（002475.SZ）參與戰略配售；股權投資不等於採購承諾、CPO 認證或訂單。驗資支持資金到位，不獨立證明量產良率或終端採用。\n\n3) 供應鏈角色\n羲禾為第三方矽光 PIC 設計與供應商，直接曝險於模組客戶導入。模組廠的自研 PIC、其他商用 PIC 供應商是競爭參照；外部 CW 雷射、驅動器、封測依架構可能互補。公告未顯示任何指定供應商新接單或失單，亦非新增 InP／EML 產能。\n\n4) 合理推論\n若募投轉成合格產能、外部晶圓及封測供應到位、客戶按期認證，高速 PIC 出貨能力才會提升。毛利取決於良率、利用率及售價，不能以募資金額換算晶片月產或營收。NPO／CPO 歷史收入規模仍小，不宜視作近期放量主體。\n\n5) 投資機會與風險\n催化劑是實際資本支出、1.6T 出貨組合、單通道 400G 與 NPO／CPO 由驗證轉量產。風險包括建設期長、晶圓與封測依賴、客戶自研替代、同業擴產與價格下滑、利用率不足。未查即時估值，不判斷是否反映。\n\n6) 待驗證／去重\n追蹤超募用途、設備驗收、設計與有效產能、良率、各速率季度收入、新品認證到量產的時間。比對可見投遞分支與紀錄，未見同版；本次新增依據是 12/22 驗資及 12/24 正式揭露，不重報舊招股數字為新成果。\n\n官方上市公告書（12/24）：https://static.cninfo.com.cn/finalpage/2026-12-24/1225741407.PDF\n官方招股意向書（12/8）：https://static.cninfo.com.cn/finalpage/2026-12-08/1225712511.PDF\n上交所上市公告（12/24）：https://big5.sse.com.cn/site/cht/www.sse.com.cn/disclosure/announcement/listing/ipo/c/c_20261224_10842047.shtml"
+          payload=json.dumps({"chat_id":chat,"text":message,"link_preview_options":{"is_disabled":True}}).encode()
+          req=urllib.request.Request("https://api.telegram.org/bot"+token+"/sendMessage",data=payload,headers={"Content-Type":"application/json"})
+          try:
+              with urllib.request.urlopen(req,timeout=30) as response:
+                  result=json.load(response)
+          except Exception:
+              raise SystemExit("Telegram delivery failed or unknown; do not retry blindly")
+          mid=result.get("result",{}).get("message_id")
+          if result.get("ok") is not True or type(mid) is not int or mid<=0:
+              raise SystemExit("Telegram receipt invalid")
+          receipt={"accepted":True,"ok":True,"message_id":mid,"event":"xihe-silicon-photonics-ipo-funded-20261224","version":1}
+          with open("telegram-receipt.json","w") as f: json.dump(receipt,f)
+          print(json.dumps(receipt))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: optics-telegram-receipt-xihe-silicon-photonics-ipo-funded-20261224-v1
+          path: telegram-receipt.json
