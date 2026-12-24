@@ -1,0 +1,45 @@
+name: Optics Telegram delivery innolight-orders-2027-20261023-v5
+on:
+  push:
+    branches: [codex/optics-delivery-innolight-orders-2027-20261023-v5]
+    paths: [.github/workflows/optics-delivery-innolight-orders-2027-20261023-v5.yml]
+permissions:
+  contents: read
+concurrency:
+  group: optics-delivery-innolight-orders-2027-20261023-v5
+  cancel-in-progress: false
+jobs:
+  deliver:
+    if: github.run_attempt == 1 && github.event.before == '38d60a1ce28d3516d4358c821dd34bc2dcb516bb'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send verified optics report
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python - <<'PY'
+          import os,json,urllib.request
+          token=os.environ.get("TELEGRAM_BOT_TOKEN")
+          chat=os.environ.get("TELEGRAM_CHAT_ID")
+          if not token or not chat:
+              raise SystemExit("Telegram credentials unavailable")
+          message="AI 光通訊重大進展｜中際旭創：部分未下單需求調整，兩大客戶提高 2027 年 NPO 需求\n事件：innolight-orders-2027-20261023｜v5\n\n1) 重大變化與門檻\n相較 10/29 管理層未見下調的說法，12/23 法說確認個別客戶調整 2027 年尚未下單的需求指引；同時兩大客戶近期上調 2027 年 NPO 需求。這改變的是可插拔與 NPO 的需求組合、以及 NPO 可能放量的幅度，不是公司已接 PO 遭砍，也不是 NPO 量產提前。\n\n2) 已確認事實\n• 電話會議：2026/12/23；公司 IR 活動紀錄 2026-011，巨潮公告歸檔日 12/24。管理層說基本所有客戶已提供 2027 年需求指引，絕大部分已下全年訂單；公司未見已下訂單遭更改或取消，並稱已下訂單含違約金條款。未披露下調幅度、條款強度、訂單金額或顆數，這是公司陳述，沒有客戶端獨立確認。\n• 公司稱在手訂單含 800G、1.6T、NPO、XPO；未拆分各類金額，也未將兩大客戶上調的 NPO 需求指引逐筆對應至已簽 PO。至少一家重點客戶已給 2028 年需求指引，採購金額相較 2027 年有望增加，多數增量預期來自新品；指引不等於已下單。\n• 管理層維持 NPO／XPO／2.4T 於 2027 年下半年起逐步出貨或放量的展望，預期 2028 年加速。這不是實際模組出貨或認列；前次 Tower 公告的 early production 是矽光元件階段。公司另稱已是 CPO 相關 FAU／ELS 的供應商，未披露份額或出貨量；不將它併入 NPO 訂單。\n\n3) 供應鏈角色\n中際旭創（300308.SZ／3308.HK）直接承接可插拔光模組及 NPO 等專案；Tower（TSEM）是先前公開的 NPO 矽光代工夥伴，僅在相關晶圓訂單轉量產時受益。新易盛（300502.SZ）、Coherent（COHR）是模組競爭參照，無轉單證據。雷射、DSP、封測與終端客戶未具名，不推測個股或 CW／EML 份額。\n\n4) 合理推論\n短期應把未下單指引調整與在手訂單分開：只有訂單實際重排、取消或出貨指引下修，才有直接下修收入的依據。若 NPO 上調轉成採購單、客戶按期部署算力晶片，且良率、供料與認證達標，2027 下半年新品組合可能優於原預期；較高毛利是管理層看法，尚非實績。不外推整條 InP／EML 鏈供應短缺或緩解。\n\n5) 投資機會與風險\n催化劑：1.6T 出貨、NPO 增量轉單、首批驗收與 2028 年更多客戶給出指引。風險：指引再變動、PO 交期重排、物料／良率、ASP 壓力、擴產折舊、NPO 與 CPO／可插拔路線競爭。未查即時估值。\n\n6) 待驗證／去重\n追蹤指引轉 PO 比率、既有訂單變更、各速率出貨與毛利、NPO 首批驗收及 2028 年實際資本支出。沿用既有事件鍵，v5 只報指引調整、NPO 需求上修及新增訂單條款證據；不重報 2027 下半年時程或 Tower 早期生產。\n\n官方 12/24 紀錄：https://static.cninfo.com.cn/finalpage/2026-12-24/1225742057.PDF\n官方前次 10/29 紀錄：https://static.cninfo.com.cn/finalpage/2026-10-29/1225645972.PDF"
+          payload=json.dumps({"chat_id":chat,"text":message,"link_preview_options":{"is_disabled":True}}).encode()
+          req=urllib.request.Request("https://api.telegram.org/bot"+token+"/sendMessage",data=payload,headers={"Content-Type":"application/json"})
+          try:
+              with urllib.request.urlopen(req,timeout=30) as response:
+                  result=json.load(response)
+          except Exception:
+              raise SystemExit("Telegram delivery failed or unknown; do not retry blindly")
+          mid=result.get("result",{}).get("message_id")
+          if result.get("ok") is not True or type(mid) is not int or mid<=0:
+              raise SystemExit("Telegram receipt invalid")
+          receipt={"accepted":True,"ok":True,"message_id":mid,"event":"innolight-orders-2027-20261023","version":5}
+          with open("telegram-receipt.json","w") as f: json.dump(receipt,f)
+          print(json.dumps(receipt))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: optics-telegram-receipt-innolight-orders-2027-20261023-v5
+          path: telegram-receipt.json
