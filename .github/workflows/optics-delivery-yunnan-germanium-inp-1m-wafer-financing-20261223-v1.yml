@@ -1,0 +1,45 @@
+name: Optics Telegram delivery yunnan-germanium-inp-1m-wafer-financing-20261223-v1
+on:
+  push:
+    branches: [codex/optics-delivery-yunnan-germanium-inp-1m-wafer-financing-20261223-v1]
+    paths: [.github/workflows/optics-delivery-yunnan-germanium-inp-1m-wafer-financing-20261223-v1.yml]
+permissions:
+  contents: read
+concurrency:
+  group: optics-delivery-yunnan-germanium-inp-1m-wafer-financing-20261223-v1
+  cancel-in-progress: false
+jobs:
+  deliver:
+    if: github.run_attempt == 1 && github.event.before == '7e0d3ab92b65ca97223cb2017de06e104bf447fb'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send verified optics report
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python - <<'PY'
+          import os,json,urllib.request
+          token=os.environ.get("TELEGRAM_BOT_TOKEN")
+          chat=os.environ.get("TELEGRAM_CHAT_ID")
+          if not token or not chat:
+              raise SystemExit("Telegram credentials unavailable")
+          message="【AI 光通訊｜InP 上游】雲南鍺業提出新建年產 100 萬片（6 吋當量）磷化銦基板項目\n\n1｜為何通知：雲南鍺業（002428.SZ）董事會 2026/12/21 通過定增相關議案，文件於 12/23 披露，為昆明與黃岡的新建 InP 單晶基板項目提出具體投資、融資及建設期。這與已通知的 11 月既有產線追加設備案不同；新案的規模足以改變中期供給與資本支出判斷。現階段是董事會通過的預案，不是融資到位、開工、量產或出貨。\n\n2｜確認事實：擬定增募資上限人民幣 36.2456 億元；新建項目總投資 31.8722 億元，擬使用募資 27.2456 億元。新增名目年產 100 萬片是 6 吋當量，實際產品涵蓋 3／4／6 吋，不是 100 萬片實體 6 吋晶圓。昆明 85 萬片當量、計畫建設期 30 個月；黃岡 15 萬片當量、15 個月。這是建設工期，未給確定開工、投產或達產日。備案與環評仍在辦理；定增仍須股東會、深交所審核及證監會同意註冊。公司稱既有 6 吋品具小批量生產能力，相關研發 2025/8 通過九峰山實驗室驗證，不代表新案或具名客戶已完成量產認證。另擬以 3 億元收購雲南鑫耀 8.3333% 股權；如收購及後續增資均完成，持股由 55.8324% 升至 70.8324%，不改變合併範圍。\n\n3｜供應鏈：雲南鍺業及其控股的雲南鑫耀、湖北鑫耀是上游基板供應方，直接曝險於合格產出與客戶認證；AXT（AXTI）等現有 InP 基板供應商為競爭比較對象，沒有轉單證據。下游是磊晶、光元件及雷射廠；新案沒有公布具名採購方，不能把舊長約當作新廠包銷。基板可供不同 InP 元件使用，不等於 EML、CW 雷射、800G／1.6T 模組或 CPO 本身已擴產。\n\n4｜合理推論：若兩地順利建成，且大尺寸晶圓的良率、平整度與客戶認證達標，將提高區域內可用基板供給；在已核准出口的市場也可能增加來源選擇。黃岡若依計畫先完成，仍須等試產與認證才可能形成收入。生產成本能否下降，取決於合格產出和利用率；短期不能從此案推論現貨缺口或交期已改善。\n\n5｜機會與風險：雲南鑫耀可增加大尺寸合格供應；若多家同時完成擴產，既有供應商可能面臨價格壓力，下游可能受惠於第二來源。反面是募資稀釋、許可和環評、出口限制、良率與認證、折舊先於營收，以及同業同步擴產造成產能過剩。未查即時價格，不做估值判斷。\n\n6｜待驗證及去重：追蹤股東會與監管審批、實際募資、兩廠開工及分期設備到廠、3／4／6 吋實際出貨組合、6 吋良率及具名客戶認證。11 月舊案是既有線調整設備，未上修原定新增 30 萬片／年（4 吋當量）；這次是兩地新項目與融資，單位不同不可直接相加。本事件版本 1 在可查通知及發送紀錄中未曾送出。\n\n原始來源：\n公司募資可行性報告（12/23）https://static.cninfo.com.cn/finalpage/2026-12-23/1225739018.PDF\n公司定增提示公告（12/23）https://static.cninfo.com.cn/finalpage/2026-12-23/1225739019.PDF\n公司子公司增資公告（12/23）https://static.cninfo.com.cn/finalpage/2026-12-23/1225739012.PDF\n公司舊案調整（11/18）https://static.cninfo.com.cn/finalpage/2026-11-18/1225676124.PDF\n媒體核對（財聯社；引述公告，非獨立營運驗證）https://www.cls.cn/detail/2569446"
+          payload=json.dumps({"chat_id":chat,"text":message,"link_preview_options":{"is_disabled":True}}).encode()
+          req=urllib.request.Request("https://api.telegram.org/bot"+token+"/sendMessage",data=payload,headers={"Content-Type":"application/json"})
+          try:
+              with urllib.request.urlopen(req,timeout=30) as response:
+                  result=json.load(response)
+          except Exception:
+              raise SystemExit("Telegram delivery failed or unknown; do not retry blindly")
+          mid=result.get("result",{}).get("message_id")
+          if result.get("ok") is not True or type(mid) is not int or mid<=0:
+              raise SystemExit("Telegram receipt invalid")
+          receipt={"accepted":True,"ok":True,"message_id":mid,"event":"yunnan-germanium-inp-1m-wafer-financing-20261223","version":1}
+          with open("telegram-receipt.json","w") as f: json.dump(receipt,f)
+          print(json.dumps(receipt))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: optics-telegram-receipt-yunnan-germanium-inp-1m-wafer-financing-20261223-v1
+          path: telegram-receipt.json
