@@ -1,0 +1,45 @@
+name: Optics Telegram delivery xingyao-8inch-silicon-photonics-line-first-wafer-20261226-v1
+on:
+  push:
+    branches: [codex/optics-delivery-xingyao-8inch-silicon-photonics-line-first-wafer-20261226-v1]
+    paths: [.github/workflows/optics-delivery-xingyao-8inch-silicon-photonics-line-first-wafer-20261226-v1.yml]
+permissions:
+  contents: read
+concurrency:
+  group: optics-delivery-xingyao-8inch-silicon-photonics-line-first-wafer-20261226-v1
+  cancel-in-progress: false
+jobs:
+  deliver:
+    if: github.run_attempt == 1 && github.event.before == '7e0d3ab92b65ca97223cb2017de06e104bf447fb'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send verified optics report
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python - <<'PY'
+          import os,json,urllib.request
+          token=os.environ.get("TELEGRAM_BOT_TOKEN")
+          chat=os.environ.get("TELEGRAM_CHAT_ID")
+          if not token or not chat:
+              raise SystemExit("Telegram credentials unavailable")
+          message="【AI 光通訊｜2026/12/26】星鑰光子 8 吋矽光代工線通線、揭幕首片投產晶圓\n\n1｜為何通知：相較長光華芯 11/26 只確認設備進場、預計年底通線，星鑰光子 12/26 已在蘇州通線，同日揭幕首片投產晶圓。實體產線里程碑落實，降低了建線階段的執行風險，讓中國境內新增矽光晶圓代工選項更具體。這不是客戶認證、穩態量產或營收認列。\n\n2｜確認事實：8 吋（200 mm）、90 nm；一期規劃年產能為 6 萬片晶圓（不是 6 萬顆晶片，也不是實際產出），一期投資規模人民幣 12 億元，50 億元為整體規劃。工藝佈局包括低損耗氮化矽波導、鍺／鍺矽磊晶與多材料異質整合。公司 3/25 表示預計 2027 年初投產，屬早期規劃；商業量產及首次交貨日期未確認。央視記者獨立報導通線與規劃產能；首片晶圓揭幕有產業媒體報導，但電光性能與良率未經獨立驗證。\n\n3｜供應鏈：星鑰光子是直接的矽光晶圓代工業者。長光華芯（688048.SH，雷射／光晶片）透過全資研究院持股 24.4035%；擬增資人民幣 8,000 萬元，完成後為 33.1094%，依 11/26 公告尚待股東會審議，並非取得控制或將代工營收併表。亨通光電（600487.SH，光纖與光通訊）與東輝光學同列共同發起方，不等於已下單。對其他矽光代工商，只有在製程、可靠度和客戶認證可比時才構成替代壓力。\n\n4｜合理推論：若客戶可用製程設計套件（PDK）完成設計、流片和可靠度驗證，且合格產量穩定，後續才可能形成代工收入、分散部分本地客戶的供應風險。長光華芯的雷射或其他光晶片能否搭配銷售，須有獨立設計導入或供應訂單佐證。矽光晶圓產線不等於 InP／EML 擴產，也不等於 800G／1.6T 可插拔模組或 CPO 光引擎出貨。\n\n5｜機會與風險：可觀察本地矽光設計商與光引擎業者是否取得合格的第二來源；既有代工廠面臨的壓力取決於客戶移轉與重新認證成本。折舊、良率爬坡、利用率不足、重複擴產及替代平台競爭，都可能延後獲利。未查即時價格，不做估值判斷。\n\n6｜待驗證：對外 PDK／多專案晶圓（MPW）時程、首個具名量產客戶、實際月投片與合格出貨、重複訂單、良率／利用率，以及擬增資的股東會結果。按公司、產線、事件與里程碑比對可查的通知及 Actions 紀錄，本次為首報；不重發既有的羲禾科技或其他代工事件。\n\n原始來源：\n長光華芯官網（3/25，規格、投資與投產規劃）https://www.everbrightphotonics.com/news_details/26.html\n上交所公告（11/26，前一里程碑、持股及擬增資）https://star.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-11-26/688048_20261126_I4D6.pdf\n蘇州市政府（3/25，開工與發起方）https://www.suzhou.gov.cn/szsrmzf/qxkx/202603/e872c7121d4a47bbbcb71fcfc2ef5b91.shtml\n央視新聞（12/26，通線及規劃產能，北京日報刊載）https://xinwen.bjd.com.cn/content/s6b2f761ae4b0e42f8f04a2ed.html\n訊石光通訊網（12/26，首片晶圓揭幕）https://www.iccsz.com/site/cn/News/2026/12/26/20261226060412801155.htm"
+          payload=json.dumps({"chat_id":chat,"text":message,"link_preview_options":{"is_disabled":True}}).encode()
+          req=urllib.request.Request("https://api.telegram.org/bot"+token+"/sendMessage",data=payload,headers={"Content-Type":"application/json"})
+          try:
+              with urllib.request.urlopen(req,timeout=30) as response:
+                  result=json.load(response)
+          except Exception:
+              raise SystemExit("Telegram delivery failed or unknown; do not retry blindly")
+          mid=result.get("result",{}).get("message_id")
+          if result.get("ok") is not True or type(mid) is not int or mid<=0:
+              raise SystemExit("Telegram receipt invalid")
+          receipt={"accepted":True,"ok":True,"message_id":mid,"event":"xingyao-8inch-silicon-photonics-line-first-wafer-20261226","version":1}
+          with open("telegram-receipt.json","w") as f: json.dump(receipt,f)
+          print(json.dumps(receipt))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: optics-telegram-receipt-xingyao-8inch-silicon-photonics-line-first-wafer-20261226-v1
+          path: telegram-receipt.json
