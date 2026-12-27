@@ -1,0 +1,45 @@
+name: Optics Telegram delivery huilv-junheng-ezhou-phase3-million-modules-20261224-v1
+on:
+  push:
+    branches: [codex/optics-delivery-huilv-junheng-ezhou-phase3-million-modules-20261224-v1]
+    paths: [.github/workflows/optics-delivery-huilv-junheng-ezhou-phase3-million-modules-20261224-v1.yml]
+permissions:
+  contents: read
+concurrency:
+  group: optics-delivery-huilv-junheng-ezhou-phase3-million-modules-20261224-v1
+  cancel-in-progress: false
+jobs:
+  deliver:
+    if: github.run_attempt == 1 && github.event.before == '7e0d3ab92b65ca97223cb2017de06e104bf447fb'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send verified optics report
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python - <<'PY'
+          import os,json,urllib.request
+          token=os.environ.get("TELEGRAM_BOT_TOKEN")
+          chat=os.environ.get("TELEGRAM_CHAT_ID")
+          if not token or not chat:
+              raise SystemExit("Telegram credentials unavailable")
+          message="【AI 光通訊｜光模組產能】匯綠生態旗下鈞恒簽署鄂州三期投資合約，規劃年產 100 萬支光模組\n\n1｜為何通知：相較 2026/6/25 董事會只核准子公司增資，匯綠生態（001267.SZ）12/25 公告確認，武漢鈞恒以自有資金對湖北鈞恒的人民幣 1.1 億元增資已完成，並於 12/24 與鄂州市臨空經濟區管委會簽下三期投資合約。資金與合約兩個里程碑已落實，光模組產能的執行風險下降；這不是客戶訂單、裝機或達產。\n\n2｜已確認事實：湖北鈞恒負責實施；註冊資本由人民幣 5,000 萬元升至 1.6 億元。三期合約總投資人民幣 1 億元，全數列為固定資產投資，主要為光模組設備。增資額與投資額不同，不可相加。規劃年產量為 100 萬支光模組，公告沒有按速率／架構拆分，不能算成 100 萬支 800G 或 1.6T。按合約，取得租用廠房後 3 個月內完成裝機並試運轉，仍須法定前置許可，未公布確定廠房交付、量產與達產日。公司此前表示出貨主力仍是 400G／800G，1.6T 以矽光為主攻方向；那是公司業務背景，不是三期產品配置。\n\n3｜供應鏈：匯綠生態持有武漢鈞恒 51.0001%，後者全資持有湖北鈞恒；鈞恒是光模組與光引擎製造方，三期為光模組案。12/25 公司刊載的財務顧問報告顯示，索爾思光電（東山精密 002384.SZ 旗下）及 Coherent（NYSE: COHR）過往既是鈞恒下游客戶，也供應光／電晶片；這是歷史業務關係，不是三期訂單、供貨承諾或市占變動。三期沒有具名客戶。\n\n4｜合理推論：租用廠房並集中購置設備，若能如期交付、通過許可、取得合格晶片且良率達標，可能先擴大可承接的光模組訂單，再依認證及出貨形成營收。產品組合、利用率與耦合良率將影響單位成本及毛利；現階段不能推論 CPO、InP 或 EML 供給增加。\n\n5｜機會與風險：鈞恒有機會提升交付彈性；若既有客戶擴單，晶片／光學零件供應商可能間接受益，但尚無新案分配依據。風險包括租賃與環評延後、關鍵物料受限、客戶驗證、同業擴產後價格競爭與產能利用率不足。未查即時股價，不做估值判斷。\n\n6｜待驗證與去重：追蹤廠房交付、環評與備案、設備驗收和首批試運轉、800G／1.6T 實際配置、量產訂單與良率。比對可查通知分支及執行紀錄，為鄂州三期新里程碑的首報；不是 6 月的增資核准重刊，也不是另外的研發基地或重組案。\n\n官方披露：巨潮資訊公司公告索引 https://www.cninfo.com.cn/new/disclosure/stock?orgId=gssz0000765&stockCode=001267\n公司原始公告 2026-122（12/25，原始 PDF 由新浪公告庫存檔）https://file.finance.sina.com.cn/211.154.219.97%3A9494/MRGG/CNSESZ_STOCK/2026/2026-12/2026-12-25/9178ACBFF9-A6087C128481CD96E3BADB9502128E7D.PDF\n公司刊載的財務顧問報告（12/25）https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12781264&stockid=001267\n人民財訊（12/24，引公司公告，非獨立驗證產能）https://egs.stcn.com/news/detail/2377251.html\n證券日報（12/4，公司對 400G／800G 及 1.6T 的回應）https://finance.eastmoney.com/a/202612043947549338.html"
+          payload=json.dumps({"chat_id":chat,"text":message,"link_preview_options":{"is_disabled":True}}).encode()
+          req=urllib.request.Request("https://api.telegram.org/bot"+token+"/sendMessage",data=payload,headers={"Content-Type":"application/json"})
+          try:
+              with urllib.request.urlopen(req,timeout=30) as response:
+                  result=json.load(response)
+          except Exception:
+              raise SystemExit("Telegram delivery failed or unknown; do not retry blindly")
+          mid=result.get("result",{}).get("message_id")
+          if result.get("ok") is not True or type(mid) is not int or mid<=0:
+              raise SystemExit("Telegram receipt invalid")
+          receipt={"accepted":True,"ok":True,"message_id":mid,"event":"huilv-junheng-ezhou-phase3-million-modules-20261224","version":1}
+          with open("telegram-receipt.json","w") as f: json.dump(receipt,f)
+          print(json.dumps(receipt))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: optics-telegram-receipt-huilv-junheng-ezhou-phase3-million-modules-20261224-v1
+          path: telegram-receipt.json
