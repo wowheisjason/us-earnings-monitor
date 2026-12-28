@@ -1,0 +1,45 @@
+name: Optics Telegram delivery taiwan-itri-sipho-test-lab-win-holy-els-validation-20261228-v1
+on:
+  push:
+    branches: [codex/optics-delivery-taiwan-itri-sipho-test-lab-win-holy-els-validation-20261228-v1]
+    paths: [.github/workflows/optics-delivery-taiwan-itri-sipho-test-lab-win-holy-els-validation-20261228-v1.yml]
+permissions:
+  contents: read
+concurrency:
+  group: optics-delivery-taiwan-itri-sipho-test-lab-win-holy-els-validation-20261228-v1
+  cancel-in-progress: false
+jobs:
+  deliver:
+    if: github.run_attempt == 1 && github.event.before == '7e0d3ab92b65ca97223cb2017de06e104bf447fb'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send verified optics report
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python - <<'PY'
+          import os,json,urllib.request
+          token=os.environ.get("TELEGRAM_BOT_TOKEN")
+          chat=os.environ.get("TELEGRAM_CHAT_ID")
+          if not token or not chat:
+              raise SystemExit("Telegram credentials unavailable")
+          message="【AI 光互連｜12/28 台灣】穩懋、合聖完成外接雷射模組驗證；工研院建置高速矽光子驗測設施\n\n1｜為何通知：經濟部 2026/12/28 揭露兩個已完成的里程碑：穩懋與合聖在模組層級完成外接雷射驗證，並公布輸出與耦光數字；工研院的高速驗測設施已建置，可提供從晶圓到光電模組的試產與驗測服務。價值在於增加可進入客戶驗證的本土光源選項，以及部分測試可在台灣進行，不是 3.2 Tbps 展示或政策市占目標本身。\n\n2｜已確認：穩懋已建 4 吋晶圓量產平台；兩家公司採 400 mW 雷射參考設計，經濟部公布光纖端輸出達 200 mW 以上、耦光效率 70%。400 mW 是參考設計，非模組出光，也不能用三個數字反推實測條件。公告日 12/28；實際驗證完成日、樣本數、驗證規範、量產日及出貨量未披露。平台可量產不等於這款外接模組已量產。\n驗測設施投資新台幣 2 億元，經濟部稱可做單通道 200G 驗測、涵蓋約九成項目，檢驗平均由三週縮至一週、成本少逾 20%；未公布客戶樣本、比較基準細節或第三方稽核，不能視為業界普遍實績。工研院另列單通道 224 Gbps PAM4 量測設備及 8／12 吋晶圓級探針台，可交叉核對服務能力，不等於獨立驗證成本。400G 多通道擴充與國際交互認證仍屬計畫；3.2 Tbps 是研發成果，不是商業出貨。\n\n3｜供應鏈：穩懋（3105.TW）是晶圓平台／光元件製造方；合聖科技（興櫃 7928）是模組整合與驗證夥伴，不是已確認的終端買家。工研院提供試產與驗測服務。Coherent（COHR）等高功率 CW 雷射供應商可作技術比較，但裸雷射或晶片載體功率與外接模組光纖輸出不能直接比較。此次未公布具名終端客戶或採購數量。\n\n4｜合理推論：若光源在工作溫度與老化條件下維持輸出，並通過系統客戶的可靠度、介面與可維修性驗證，才可能進入第二來源名單，之後才有試單、量產和收入。本地驗測若能被客戶接受，可減少反覆跨境送測；不等於終端認證必定縮短兩週。此為外接光源架構，不是 EML 訂單或 InP 基板擴產，也未確認 CPO 交換器或 800G／1.6T 可插拔模組出貨。\n\n5｜機會與風險：穩懋與合聖可爭取光源設計導入；本地光引擎團隊有機會降低部分測試支出。國際供應商是否承壓取決於可替換性、量產良率與成本；熱衰減、壽命、客戶指定規格、認證延遲與擴產後利用率不足，均可能讓驗證不轉化為營收或毛利。未查即時價格，不做估值判斷。\n\n6｜待驗證與去重：追蹤光纖端功率隨溫度／壽命變化、模組良率與首位具名客戶、送樣／認證／採購進度；另追蹤實驗室付費送測件數、實際交期與國際互認。比對可查通知與投遞紀錄，本次首報這兩項實質里程碑，未把既有聯發科、上詮或其他展示視為新增採用。\n\n原始來源：\n經濟部（2026/12/28）https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124962\n工研院量測服務 https://www.itri.org.tw/ListStyle.aspx?DisplayStyle=01_content&MGID=1034737430724246504&MmmID=1036461235100031417&SiteID=1\n櫃買中心合聖公告（代號 7928）https://www.tpex.org.tw/storage/eb_data/11506/11500036061.html\nCoherent（既有 CW 雷射規格）https://ir.coherent.com/news-releases/news-release-details/coherent-samples-low-noise-400-mw-cw-lasers-co-packaged-optics\n中央社現場報導（12/28，非第三方測試）https://www.cna.com.tw/news/afe/202612280092.aspx"
+          payload=json.dumps({"chat_id":chat,"text":message,"link_preview_options":{"is_disabled":True}}).encode()
+          req=urllib.request.Request("https://api.telegram.org/bot"+token+"/sendMessage",data=payload,headers={"Content-Type":"application/json"})
+          try:
+              with urllib.request.urlopen(req,timeout=30) as response:
+                  result=json.load(response)
+          except Exception:
+              raise SystemExit("Telegram delivery failed or unknown; do not retry blindly")
+          mid=result.get("result",{}).get("message_id")
+          if result.get("ok") is not True or type(mid) is not int or mid<=0:
+              raise SystemExit("Telegram receipt invalid")
+          receipt={"accepted":True,"ok":True,"message_id":mid,"event":"taiwan-itri-sipho-test-lab-win-holy-els-validation-20261228","version":1}
+          with open("telegram-receipt.json","w") as f: json.dump(receipt,f)
+          print(json.dumps(receipt))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: optics-telegram-receipt-taiwan-itri-sipho-test-lab-win-holy-els-validation-20261228-v1
+          path: telegram-receipt.json
