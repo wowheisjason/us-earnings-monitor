@@ -1,0 +1,45 @@
+name: Optics Telegram delivery sigurd-hsinchu-photonic-engine-test-park-approval-20261223-v1
+on:
+  push:
+    branches: [codex/optics-delivery-sigurd-hsinchu-photonic-engine-test-park-approval-20261223-v1]
+    paths: [.github/workflows/optics-delivery-sigurd-hsinchu-photonic-engine-test-park-approval-20261223-v1.yml]
+permissions:
+  contents: read
+concurrency:
+  group: optics-delivery-sigurd-hsinchu-photonic-engine-test-park-approval-20261223-v1
+  cancel-in-progress: false
+jobs:
+  deliver:
+    if: github.run_attempt == 1 && github.event.before == '7e0d3ab92b65ca97223cb2017de06e104bf447fb'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send verified optics report
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python - <<'PY'
+          import os,json,urllib.request
+          token=os.environ.get("TELEGRAM_BOT_TOKEN")
+          chat=os.environ.get("TELEGRAM_CHAT_ID")
+          if not token or not chat:
+              raise SystemExit("Telegram credentials unavailable")
+          message="【AI 光互連｜台灣封測】矽格竹科 10 億元測試投資案獲准，涵蓋矽光子晶片與光引擎\n\n1｜為何通知：國科會科學園區審議會 2026/12/23 通過矽格（6257.TW）竹科分公司投資案，竹科管理局同日公布新台幣 10 億元及服務範圍。相較矽格既有矽光子測試服務，新增的是有明確地點、金額及服務項目的商業測試基地獲准，降低設點的不確定性；不是新設備到位、量產或客戶採用。\n\n2｜已確認：10 億元是整案投資，包括矽光子與高速光通訊測試設備研發及服務、AI ASIC 晶圓、CoWoS 封裝後晶片及通用 IC 測試，不全是光學設備。竹科兩案合計 11.28 億元，另 1.28 億元屬雷泰光電的宜蘭案，未算入矽格。申請案規劃用既有 MAP／MAP-RF 平台結合高速電測、光學量測、精密定位與自動化，提供 PIC、光引擎及 EIC 測試。公司網站已列 112G／224G PAM4 電測及光引擎 BERT／TDECQ 測試能力，這是既有能力，不是新基地的出貨。未披露新基地的設備數、測試吞吐量、裝機、商用日期或實際資金投入。12/17 公告的 2027 年全公司資本支出約 69.2 億元是預算；未說明是否含此 10 億元，不可相加。\n\n3｜供應鏈：矽格是直接參與的商業封裝測試服務商，介於元件／光引擎設計商與系統組裝之間。工研院 12/28 公布的試產與驗測設施是另一個項目，偏工程驗證，不能視為矽格客戶或同筆投資。其他具光電測試能力的商業封測商可能競合；本案未公開客戶或設備供應商，不列受惠訂單。\n\n4｜合理推論：若設備與探針／載具到位，光電聯測穩定性和測試節拍通過客戶驗收，矽格有機會把工程驗證轉為可計費的批量測試。對營收和毛利的影響取決於利用率、測試時間、設備折舊與產品組合。核准不等於 800G／1.6T 光模組新增出貨，也不是 CPO 交換器或 InP／EML 產能。\n\n5｜機會與風險：若客戶需要增加外包或第二來源，矽格可能承接新案；若客戶改採內製、既有承包商維持主供或不同封裝架構需要重做治具，新增設備可能延後變現。另有裝機／驗收延遲、客戶集中及同業擴產導致閒置的風險。未查即時價格，不做估值判斷。\n\n6｜待驗證與去重：追蹤實際資本支出及光測占比、裝機時間、每小時測試吞吐量、具名客戶資格及量產測試收入。可查投遞紀錄未見本案；與工研院驗測設施和雷泰光電案分開，不用同一則園區會議消息重複計算。\n\n原始來源：\n竹科管理局（12/23，10 億元及投資範圍）https://www.sipa.gov.tw/home.jsp?contlink=ap%2Finformation_1_view.jsp&dataserno=202612230006&menudata=CHINESEMENU&mserno=201001210001&serno=201001210002\n國科會（12/23，核准名單）https://www.nstc.gov.tw/folksonomy/detail/16517454-9b9e-4a25-9908-42736fcaa87f?l=CH\n矽格既有矽光子測試服務 https://www.sigurd.com.tw/core-technologies/siph-testing-services\n公司 12/17 重大訊息原文（轉載）https://www.tenmz.com/stocks/6257/announcements/1151217-5"
+          payload=json.dumps({"chat_id":chat,"text":message,"link_preview_options":{"is_disabled":True}}).encode()
+          req=urllib.request.Request("https://api.telegram.org/bot"+token+"/sendMessage",data=payload,headers={"Content-Type":"application/json"})
+          try:
+              with urllib.request.urlopen(req,timeout=30) as response:
+                  result=json.load(response)
+          except Exception:
+              raise SystemExit("Telegram delivery failed or unknown; do not retry blindly")
+          mid=result.get("result",{}).get("message_id")
+          if result.get("ok") is not True or type(mid) is not int or mid<=0:
+              raise SystemExit("Telegram receipt invalid")
+          receipt={"accepted":True,"ok":True,"message_id":mid,"event":"sigurd-hsinchu-photonic-engine-test-park-approval-20261223","version":1}
+          with open("telegram-receipt.json","w") as f: json.dump(receipt,f)
+          print(json.dumps(receipt))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: optics-telegram-receipt-sigurd-hsinchu-photonic-engine-test-park-approval-20261223-v1
+          path: telegram-receipt.json
