@@ -1,0 +1,45 @@
+name: Optics Telegram delivery fittech-optical-test-ramp-20261228-v1
+on:
+  push:
+    branches: [codex/optics-delivery-fittech-optical-test-ramp-20261228-v1]
+    paths: [.github/workflows/optics-delivery-fittech-optical-test-ramp-20261228-v1.yml]
+permissions:
+  contents: read
+concurrency:
+  group: optics-delivery-fittech-optical-test-ramp-20261228-v1
+  cancel-in-progress: false
+jobs:
+  deliver:
+    if: github.run_attempt == 1 && github.event.before == 'e2dbda645c832878a6770f2bc14b4c034396ffb1'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send verified optics report
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python - <<'PY'
+          import os,json,urllib.request
+          token=os.environ.get("TELEGRAM_BOT_TOKEN")
+          chat=os.environ.get("TELEGRAM_CHAT_ID")
+          if not token or not chat:
+              raise SystemExit("Telegram credentials unavailable")
+          message="【AI 光互連供應鏈｜2026-12-29 JST】\n惠特（6706，台灣證交所）：光元件測試代工已有 2–3 家客戶量產，2027 年底測試產能目標約為目前 2.8 倍\n\n1｜重大變化\n12/28 凱基法說中，惠特管理層表示，光通訊測試代工已有 2–3 家客戶進入量產、出貨逐步增加，並提出具金額及時點的擴產計畫。已進入量產的客戶數和擴產幅度，比單純器材展示更能改變惠特 2027 年測試營收的判斷。這不是 CPO 交換器量產消息。\n\n2｜已確認與待驗證的事實\n• 公司於 12/23 公告受邀，12/28 召開法說。惠特官網確認代工涵蓋邊射型雷射、EML 與 PIN 光偵測器；官網未公布哪一類產品由這 2–3 家客戶量產、個別量產起始日或終端速率。\n• 《經濟日報》與 MoneyDJ 分別引述同場管理層：目前測試產能約 12KK，規劃投入逾新台幣 15 億元建置無塵室與設備，目標 2027 年底 34KK，長期 60–80KK、未見確切日期。照相同口徑相除約 2.8 倍；公開報導未明確交代 KK 的計數對象及按月或按年，不換算顆數或模組。15 億元和 34KK 是計畫與目標，非已投入或已到位。\n• 矽光子／CPO 設備另計：PIC 晶粒測試、光學元件檢測、主動光學對位及光纖陣列單元（FAU）製作；四類累計合作客戶逾 10 家，有設備驗證或交付，但不是 10 家終端量產。兩篇獨立採訪仍同源於法說；未取得客戶方佐證或本場官方簡報／影音原檔。媒體對 2027 年營收目標分別報導「倍增」與「成長一成」，不採用任一數字，也不將掌握度視為已簽訂單。\n\n3｜供應鏈曝險\n惠特直接曝險於光元件後段點測／分選、PIC 相關設備及光學組裝設備，不生產 InP 基板或 EML 晶片。與其他光測設備廠在部分測試環節競爭；與將點測外包的雷射／PD 廠互補，而能自行測試的元件廠也可能替代外包。未公開客戶及料號，不能指認任何美日台晶片商、模組商或資料中心客戶受益。\n\n4｜合理推論\n若量產客戶持續下單、產線通過驗收且新增產能逐步用滿，惠特較可能先在 2027 年看到測試服務認列增加，之後才有機會靠設備自製及較高稼動率攤薄單位成本。設備端另取決於客戶何時從驗證／交付走到多線複製。不能外推 800G／1.6T 模組出貨、CPO 外置 CW 雷射需求或全產業 InP／EML 缺貨。\n\n5｜機會與風險\n催化劑是新增客戶轉量產、設備驗收及測試收入可辨識地增加。若外包需求轉弱或客戶轉為內製，擴產折舊與低稼動率可能反而壓毛利；驗證延遲、自動化競品及不同光源／封裝架構也會改變設備需求。未查即時估值，不判斷市場是否已反映。\n\n6｜下一步與去重\n追蹤 34KK 的量測口徑、核准及實支金額、廠房／機台驗收、量產客戶數、稼動率和分項營收。已比對可取得的既有通知、GitHub 事件分支及執行紀錄，未發現同事件版本；不同於前次矽光子驗證平台及矽格投資案，不宣稱涵蓋未留存通知。\n\n官方來源｜惠特 LD 點測分選規格：https://zh-tw.fittech.com.tw/ld-testing-oem\n官方來源｜惠特矽光子方案：https://zh-tw.fittech.com.tw/silicon-photonics-solutions\n12/23 公開資訊觀測站原公告轉錄：https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=285d5719-46eb-4cc0-be73-cd5433c07ab7\n12/28 法說採訪｜經濟日報：https://money.udn.com/money/story/5612/9966892\n12/28 法說採訪｜MoneyDJ：https://www.moneydj.com/KMDJ/news/newsviewer.aspx?a=8da9ca90-0e2a-466c-b4cf-f30c14d42fab"
+          payload=json.dumps({"chat_id":chat,"text":message,"link_preview_options":{"is_disabled":True}}).encode()
+          req=urllib.request.Request("https://api.telegram.org/bot"+token+"/sendMessage",data=payload,headers={"Content-Type":"application/json"})
+          try:
+              with urllib.request.urlopen(req,timeout=30) as response:
+                  result=json.load(response)
+          except Exception:
+              raise SystemExit("Telegram delivery failed or unknown; do not retry blindly")
+          mid=result.get("result",{}).get("message_id")
+          if result.get("ok") is not True or type(mid) is not int or mid<=0:
+              raise SystemExit("Telegram receipt invalid")
+          receipt={"accepted":True,"ok":True,"message_id":mid,"event":"fittech-optical-test-ramp-20261228","version":1}
+          with open("telegram-receipt.json","w") as f: json.dump(receipt,f)
+          print(json.dumps(receipt))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: optics-telegram-receipt-fittech-optical-test-ramp-20261228-v1
+          path: telegram-receipt.json
