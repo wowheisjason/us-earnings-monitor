@@ -1,0 +1,45 @@
+name: Optics Telegram delivery xinjuhong-innolight-eoptolink-strategic-allotment-20261228-v1
+on:
+  push:
+    branches: [codex/optics-delivery-xinjuhong-innolight-eoptolink-strategic-allotment-20261228-v1]
+    paths: [.github/workflows/optics-delivery-xinjuhong-innolight-eoptolink-strategic-allotment-20261228-v1.yml]
+permissions:
+  contents: read
+concurrency:
+  group: optics-delivery-xinjuhong-innolight-eoptolink-strategic-allotment-20261228-v1
+  cancel-in-progress: false
+jobs:
+  deliver:
+    if: github.run_attempt == 1 && github.event.before == 'e779f74cf53a7f0eae0d4baa411e11fc9318b9f7'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send verified optics report
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python - <<'PY'
+          import os,json,urllib.request
+          token=os.environ.get("TELEGRAM_BOT_TOKEN")
+          chat=os.environ.get("TELEGRAM_CHAT_ID")
+          if not token or not chat:
+              raise SystemExit("Telegram credentials unavailable")
+          message="【AI 光通訊重大進展｜2026/12/30】\n中際旭創、新易盛合計認購鑫巨宏人民幣 1.318 億元；兩大客戶以股權深化高速光模組零件合作\n\n1｜重大變化與門檻\n無錫鑫巨宏（北交所代碼 920316）最終配售結果顯示，兩大既有光模組客戶的認購資金已匯至主承銷商指定帳戶。兩家合占鑫巨宏 2026 上半年營收 66.39%；此次不只簽合作意向，而是配售與繳款落實，加上 IPO 募資淨額約人民幣 6.61 億元，改善供應商擴產的資金條件。股權認購不是元件採購訂單。\n\n2｜已確認事實\n• 發行申購繳款截止為 12/23；發行結果文件（2026-093）署 12/28，披露索引列 12/25，兩者口徑不同。北交所日曆列 12/31 上市，尚非已開始交易或新產線已投產。\n• 中際旭創透過全資子公司旭創投資獲配 849,563 股、人民幣 63,165,009.05 元；新易盛直接獲配 923,437 股、68,657,540.95 元；合計 1,773,000 股、131,822,550 元，約為發行後 7,300 萬股的 2.43%，各自自上市起限售 6 個月。整體發行 985 萬新股、每股 74.35 元，淨籌約 6.61 億元；不可把全額都算作光模組專用資金，募投也含車載光學與研發等。\n• 招股文件：2026 上半年對中際旭創銷售人民幣 37,861.46 萬元（34.05%），對新易盛 35,957.19 萬元（32.34%）。承銷商核查報告列雙方合作方向，包括高速模組晶片基座、透鏡陣列、MPO／FAU 等，並對接 800G／1.6T 及以上需求；實際品項、數量、價格、交期及驗收另由後續合約或訂單決定。未披露新增採購量或各速率出貨。\n\n3｜供應鏈角色\n鑫巨宏供應搭載與散熱用的晶片基座、耦光用透鏡陣列及高密度連接件；中際旭創（300308.SZ／3308.HK）與新易盛（300502.SZ）是彼此競爭的光模組商，與鑫巨宏則互補。這不是 InP 磊晶、EML／CW 雷射出貨或 CPO 交換器量產，也無證據顯示終端雲端客戶直接採購本案零件。\n\n4｜合理推論\n若新增設備如期安裝驗收，基座與光學件達到熱管理、精度和良率要求，且合作轉為正式採購，鑫巨宏的交付上限才會提升；放量後才可能攤薄固定成本。兩家模組商有機會提高零件供應可預測性，但少數持股不等於保留產能、優先交貨或獨家供應。\n\n5｜投資機會與風險\n關鍵催化劑是擴產支出、量產驗收與 1.6T 相關零件訂單。兩客戶合占營收逾六成，也帶來議價與集中風險；若驗證延後、替代設計改變元件需求、同業擴產壓價或利用率不足，折舊可能先壓毛利。未查即時估值。\n\n6｜待驗證與去重\n追蹤募資實際使用、基座與連接件產能／良率、正式採購量和交期、800G／1.6T 分項收入。本次是鑫巨宏配售落實，與既有中際旭創訂單或劍橋科技擴產不是同事件；可取得的通知、分支與執行未發現同版本。集邦可交叉核對新聞日期與敘述，但其配售資料源自同批文件。\n\n北交所 12/28 發行結果、12/31 上市日曆：https://www.bse.cn/issue/issue_calendar.html\n北交所招股意向書：https://www.bse.cn/disclosure/2026/2026-12-14/833e9e4dfe0f4b7b935327b5f1e38941.pdf#page=146\n發行結果 2026-093 公司公告全文轉載：https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12783658&stockid=920316\n主承銷商戰略投資者核查報告轉載：https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12773055&stockid=920316"
+          payload=json.dumps({"chat_id":chat,"text":message,"link_preview_options":{"is_disabled":True}}).encode()
+          req=urllib.request.Request("https://api.telegram.org/bot"+token+"/sendMessage",data=payload,headers={"Content-Type":"application/json"})
+          try:
+              with urllib.request.urlopen(req,timeout=30) as response:
+                  result=json.load(response)
+          except Exception:
+              raise SystemExit("Telegram delivery failed or unknown; do not retry blindly")
+          mid=result.get("result",{}).get("message_id")
+          if result.get("ok") is not True or type(mid) is not int or mid<=0:
+              raise SystemExit("Telegram receipt invalid")
+          receipt={"accepted":True,"ok":True,"message_id":mid,"event":"xinjuhong-innolight-eoptolink-strategic-allotment-20261228","version":1}
+          with open("telegram-receipt.json","w") as f: json.dump(receipt,f)
+          print(json.dumps(receipt))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: optics-telegram-receipt-xinjuhong-innolight-eoptolink-strategic-allotment-20261228-v1
+          path: telegram-receipt.json
