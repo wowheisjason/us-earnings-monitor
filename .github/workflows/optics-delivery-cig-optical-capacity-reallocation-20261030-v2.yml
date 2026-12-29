@@ -1,0 +1,45 @@
+name: Optics Telegram delivery cig-optical-capacity-reallocation-20261030-v2
+on:
+  push:
+    branches: [codex/optics-delivery-cig-optical-capacity-reallocation-20261030-v2]
+    paths: [.github/workflows/optics-delivery-cig-optical-capacity-reallocation-20261030-v2.yml]
+permissions:
+  contents: read
+concurrency:
+  group: optics-delivery-cig-optical-capacity-reallocation-20261030-v2
+  cancel-in-progress: false
+jobs:
+  deliver:
+    if: github.run_attempt == 1 && github.event.before == '653a00c5b493f04c1889db3d8a040f8a25b91632'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send verified optics report
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python - <<'PY'
+          import os,json,urllib.request
+          token=os.environ.get("TELEGRAM_BOT_TOKEN")
+          chat=os.environ.get("TELEGRAM_CHAT_ID")
+          if not token or not chat:
+              raise SystemExit("Telegram credentials unavailable")
+          message="【AI 光通訊重大進展｜2026/12/29】\n劍橋科技：股東會通過將 17.685 億港元轉投 800G／1.6T 等光模組產能\n\n1｜新增里程碑與通知門檻\n劍橋科技（603083.SH／6166.HK）10/30 董事會提出的既有募資改用途案，12/29 獲股東會通過。新增證據是股東批准，移除了原方案尚待表決的條件；不是另募 17.685 億港元，也不是產線已投產。金額占截至 10/30 預估未用 H 股募資 20.301 億港元約 87.1%，足以改變公司擴產資金可用性與業務優先順序。\n\n2｜已確認事實與時點\n• 事件日 2026/12/29；公司決議文本所列公告日期 12/30（公告轉載已可查）。資金用途變更議案獲 50,164,489 票贊成，為出席有效表決股數 50,451,639 股的 99.4308%，不是全體已發行股份的同意比例。官方 12/23 港交所文件核對議案內容；表決數字取自公司決議公告全文轉載，並非獨立第三方驗證。\n• 12.754 億港元由寬頻及無線擴產餘額轉入，4.931 億港元來自部分研發及市場拓展預留，合計 17.685 億港元。用途含機器、設備、原料、設備升級與自動化；預定 2027 年底前使用，是支用計畫，不是量產日。\n• 公司稱原有光模組產能用途 12.893 億港元已使用；2026 年 9 月初的基準是月設計產能約 100 萬支，不等於當月出貨。公司稱訂單增速高於產能增速，未公開本次新增月產能、稼動率、良率、客戶名單或訂單金額。\n\n3｜供應鏈角色\n劍橋科技直接曝險於高速可插拔光模組；雷射與矽光晶片、PCB、光學組裝及自動化廠屬潛在互補供應商，是否受益取決於實際採購，名單未公開。中際旭創（300308.SZ／3308.HK）等高速模組商是競爭參照，本案無新轉單證據。不是 CPO 交換器部署，也不能單憑資金改用途推論 EML、CW 雷射或 InP 全面短缺。\n\n4｜合理推論\n若資金轉成設備與料件採購、產線按期驗收，且客戶拉貨與量產良率同步，2027 年交付上限有望提高，自動化才有機會降低單位製造成本。若設備先到但驗證或供料延遲，會先看到折舊或庫存，不一定先看到營收或毛利改善。\n\n5｜機會與風險\n最直接的催化劑是資金支用、機台驗收、可交付產能增加及 1.6T 出貨占比上升。風險為關鍵料件分配、客戶集中、認證延遲、同業同期擴產後的價格壓力，以及未來客戶改用 NPO／CPO 對可插拔產品組合的影響。寬頻／無線失去這部分募資額度，公司認為可用自有及自籌資金支應，但仍需追蹤。未查即時估值。\n\n6｜待驗證與去重\n以實支、設備數與驗收季度、月產量與稼動率、800G／1.6T 出貨及光模組毛利為下一步檢查點。沿用 10/30 原事件鍵，v2 只報股東核准；v1 舊嘗試無成功收據，不重送原提案。可取得的事件分支、執行與收據未發現 v2。\n\n港交所 12/23 公司股東會文件原件：https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1223/2026122301447_c.pdf\n港交所 10/30 公司用途變更公告原件：https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1030/2026103002345.pdf\n公司 12/29 股東會決議（公告日期 12/30，全文轉載）：https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12790217&stockid=603083"
+          payload=json.dumps({"chat_id":chat,"text":message,"link_preview_options":{"is_disabled":True}}).encode()
+          req=urllib.request.Request("https://api.telegram.org/bot"+token+"/sendMessage",data=payload,headers={"Content-Type":"application/json"})
+          try:
+              with urllib.request.urlopen(req,timeout=30) as response:
+                  result=json.load(response)
+          except Exception:
+              raise SystemExit("Telegram delivery failed or unknown; do not retry blindly")
+          mid=result.get("result",{}).get("message_id")
+          if result.get("ok") is not True or type(mid) is not int or mid<=0:
+              raise SystemExit("Telegram receipt invalid")
+          receipt={"accepted":True,"ok":True,"message_id":mid,"event":"cig-optical-capacity-reallocation-20261030","version":2}
+          with open("telegram-receipt.json","w") as f: json.dump(receipt,f)
+          print(json.dumps(receipt))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: optics-telegram-receipt-cig-optical-capacity-reallocation-20261030-v2
+          path: telegram-receipt.json
