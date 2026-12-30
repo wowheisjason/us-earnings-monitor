@@ -1,0 +1,45 @@
+name: Optics Telegram delivery jx-metals-inp-capex-decision-20261215-v2
+on:
+  push:
+    branches: [codex/optics-delivery-jx-metals-inp-capex-decision-20261215-v2]
+    paths: [.github/workflows/optics-delivery-jx-metals-inp-capex-decision-20261215-v2.yml]
+permissions:
+  contents: read
+concurrency:
+  group: optics-delivery-jx-metals-inp-capex-decision-20261215-v2
+  cancel-in-progress: false
+jobs:
+  deliver:
+    if: github.run_attempt == 1 && github.event.before == 'ac07656cb47a352f1b045528e7733eefa700ad0c'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send verified optics report
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python - <<'PY'
+          import os,json,urllib.request
+          token=os.environ.get("TELEGRAM_BOT_TOKEN")
+          chat=os.environ.get("TELEGRAM_CHAT_ID")
+          if not token or not chat:
+              raise SystemExit("Telegram credentials unavailable")
+          message="AI 光通訊｜JX 金屬：截至 2029 財年的 InP 基板詢單高於計畫增量，近期優先供應 3 吋\n\n1）重大變化及通知門檻\n上次（Telegram #727）報的是擴產定案；本次新增的是需求與供貨順序。JX 先端材料事業本部長諏訪邉武史具名表示，目前收到、對應截至 2029 財年的 InP 基板詢單，已高於一連串擴產計畫所能提供的增量；近期會先放大現行主力 3 吋供應，再推進 4 吋量產。這比「詢單旺盛」更具體，會影響對近期供應與新增產能利用率的評估。詢單不是簽約、積壓訂單或營收承諾。\n\n2）已確認事實及證據強度\n・主管訪談見《電子デバイス産業新聞》2026/12/24 紙本、12/25 網路版；訪談進行日未公開。主管稱目前主要出貨 3 吋、同步推進 4 吋，6 吋仍看需求；沒有披露各尺寸出貨片數、良率、客戶、交期、售價或簽約量。這是公開具名的公司說法；尚未見 JX 以正式 IR 量化同一詢單口徑，亦無買方驗證。\n・JX 12/15 官方適時揭露：已決定約 1,200 億日圓追加設備投資，含先前計畫合計約 1,500 億日圓；預計 2028 財年起分階段投產，2030 年產能目標為 2025 財年約 10 倍。這些是既有投資決定與管理層計畫，不是本週新增產能或已投產。不能把 2029 財年詢單與 2030 年名目產能直接換算成缺口百分比。\n\n3）供應鏈及曝險\nJX 金屬（東證 5016）為上游 InP 基板供應商，直接曝險；AXT（Nasdaq AXTI）與住友電工（東證 5802）是基板競爭者。AXT 10/29 財報也指出 InP 需求強，屬不同供應商、不同時點的產業佐證，不能驗證 JX 的詢單。EML 與 CW 雷射廠為下游：部分 800G／1.6T 可插拔使用 EML，部分矽光模組或 CPO 以 CW 雷射供光。各架構的 InP 用量及替代性不同，不能據此認定整條光通訊鏈缺貨。\n\n4）合理推論\n短期若客戶需求集中在已認證的 3 吋規格，先擴現有尺寸有助拉高可交付量；未確認 4 吋爬坡前，不宜把大尺寸帶來的單位成本改善提前計入。2028 財年起，若詢單轉為長約且設備、良率和認證如期，新增產能才可能提高 JX 營收及固定成本吸收；若買方重複詢價或需求延後，新增折舊反而會壓毛利。\n\n5）投資機會與風險\nJX 的主要催化劑是 3 吋實際出貨增加、長約與新產線爬坡；同業有機會承接被分散的採購，尚無份額轉移證據。下游若綁定特定尺寸或單一來源，可能承受交期壓力。主要反證是詢單可重複、規格可更換，且大尺寸良率與客戶轉換速度未明；同業同步擴產或替代光源若降低 InP 用量，供需可能反轉。未查即時股價，不作估值結論。\n\n6）待驗證與去重\n優先追蹤：具約束力的長約、預付款及交貨排程；3／4 吋出貨與良率；2028 財年投產節點、實際開工率及 ASP。已核對同事件 v1 原報與 Telegram 收據 #727；本次為 v2，只就詢單相對擴產增量與 3 吋供貨優先續報。無法取得其他渠道完整通知史。\n\n原始來源\nJX 主管具名訪談（2026/12/25 網路版）：\nhttps://sangyo-times.jp/article.aspx?ID=15301\nJX 官方適時揭露（2026/12/15）：\nhttps://contents.xj-storage.jp/xcontents/AS82809/67be0552/02f7/4560/a05f/8841e8df9284/140120261215597017.pdf\nJX 官網擴產原始公告（2026/06/16）：\nhttps://www.jx-nmm.com/newsrelease/2026/20260616_01.html\nAXT 官方財報（2026/10/29）：\nhttps://investors.axt.com/Investors/news/news-details/2026/AXT-Inc--Announces-Third-Quarter-2026-Financial-Results/default.aspx"
+          payload=json.dumps({"chat_id":chat,"text":message,"link_preview_options":{"is_disabled":True}}).encode()
+          req=urllib.request.Request("https://api.telegram.org/bot"+token+"/sendMessage",data=payload,headers={"Content-Type":"application/json"})
+          try:
+              with urllib.request.urlopen(req,timeout=30) as response:
+                  result=json.load(response)
+          except Exception:
+              raise SystemExit("Telegram delivery failed or unknown; do not retry blindly")
+          mid=result.get("result",{}).get("message_id")
+          if result.get("ok") is not True or type(mid) is not int or mid<=0:
+              raise SystemExit("Telegram receipt invalid")
+          receipt={"accepted":True,"ok":True,"message_id":mid,"event":"jx-metals-inp-capex-decision-20261215","version":2}
+          with open("telegram-receipt.json","w") as f: json.dump(receipt,f)
+          print(json.dumps(receipt))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: optics-telegram-receipt-jx-metals-inp-capex-decision-20261215-v2
+          path: telegram-receipt.json
