@@ -1,0 +1,45 @@
+name: Optics Telegram delivery xingyao-8inch-silicon-photonics-line-first-wafer-20261226-v2
+on:
+  push:
+    branches: [codex/optics-delivery-xingyao-8inch-silicon-photonics-line-first-wafer-20261226-v2]
+    paths: [.github/workflows/optics-delivery-xingyao-8inch-silicon-photonics-line-first-wafer-20261226-v2.yml]
+permissions:
+  contents: read
+concurrency:
+  group: optics-delivery-xingyao-8inch-silicon-photonics-line-first-wafer-20261226-v2
+  cancel-in-progress: false
+jobs:
+  deliver:
+    if: github.run_attempt == 1 && github.event.before == '0adb8150e4407d62a8c06d851dd12c24f575edf5'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send verified optics report
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python - <<'PY'
+          import os,json,urllib.request
+          token=os.environ.get("TELEGRAM_BOT_TOKEN")
+          chat=os.environ.get("TELEGRAM_CHAT_ID")
+          if not token or not chat:
+              raise SystemExit("Telegram credentials unavailable")
+          message="AI 光通訊｜長光華芯股東會通過對星鑰光子增資人民幣 8,000 萬元\n\n1）重大變化：上次 #739 報的是 8 吋矽光線通線及首片晶圓，並列增資尚待股東會。這次新證據是出資案已獲股東會核准，排除了已知的內部審批障礙。若交割，長光華芯間接持股將由 24.4035% 升至 33.1094%，增加 8.7059 個百分點。是策略持股與融資進度，不是已收妥資金或新增量產。\n\n2）已確認：2026/12/30 表決，12/31 具名公告（2026-052）；關聯股東迴避，投票同意 39,907,280 票，占該議案有效表決口徑 99.0795%；持股 5% 以下股東同意率為 76.8876%。依 11/26 增資公告，由全資研究院出資人民幣 8,000 萬元，其中新增註冊資本 1,739.1304 萬元，餘額不等於新註冊資本。未見最終協議已簽、出資已繳或工商變更完成。蘇州市政府 12/28 另確認 12/26 通線；8 吋、90 nm 與一期年產 6 萬片是此前規格／規劃，非實際良品出貨。政府報導的「開始接單」及八家簽約未披露訂單金額、投片量或是否承諾量產，不能視為八張量產訂單。\n\n3）供應鏈：星鑰光子直接從事矽光晶圓代工，長光華芯（688048.SH）為雷射／光晶片商，主要是股權及潛在技術協同曝險。不能由持股比率逕認取得控制或代工營收併表，也不是 InP／EML 或 800G／1.6T 模組出貨。\n\n4）合理推論：若如期交割，資金可支持已通線後的製程驗證、日常營運與商業爬坡；若 PDK、客戶流片、可靠度和良率達標，才可能形成穩定代工收入或合格第二來源。現階段不能把設計產能或合作簽約推成營收。\n\n5）機會與風險：機會是提高本地設計客戶取得代工的選擇、以及長光華芯可能的雷射配套；需有獨立設計導入或訂單。風險是簽約／交割延後、良率拉長、折舊、低利用率與其他代工平台競爭；長光華芯官方稱本次交易不會對其財務或經營業績造成重大影響。未查即時價格，不作估值判斷。\n\n6）待驗證／去重：追蹤簽約、生效、實際到資與工商登記，其次是具名客戶付費流片、重複訂單、實際投片及良率。已核對 v1 原報與 Telegram 收據 #739；本次為 v2，只續報必要審批通過和最新商業證據界線，其他渠道通知史未完整取得。\n\n12/31 長光華芯官方決議（公告 2026-052，內附原件）：\nhttps://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12796537&stockid=688048\n11/26 增資條款（上交所原件）：\nhttps://star.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-11-26/688048_20261126_I4D6.pdf\n12/28 蘇州市政府通線及合作簽約說明：\nhttps://www.suzhou.gov.cn/szsrmzf/qxkx/202612/1a687b6966494cf38abc4abfc50895ee.shtml"
+          payload=json.dumps({"chat_id":chat,"text":message,"link_preview_options":{"is_disabled":True}}).encode()
+          req=urllib.request.Request("https://api.telegram.org/bot"+token+"/sendMessage",data=payload,headers={"Content-Type":"application/json"})
+          try:
+              with urllib.request.urlopen(req,timeout=30) as response:
+                  result=json.load(response)
+          except Exception:
+              raise SystemExit("Telegram delivery failed or unknown; do not retry blindly")
+          mid=result.get("result",{}).get("message_id")
+          if result.get("ok") is not True or type(mid) is not int or mid<=0:
+              raise SystemExit("Telegram receipt invalid")
+          receipt={"accepted":True,"ok":True,"message_id":mid,"event":"xingyao-8inch-silicon-photonics-line-first-wafer-20261226","version":2}
+          with open("telegram-receipt.json","w") as f: json.dump(receipt,f)
+          print(json.dumps(receipt))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: optics-telegram-receipt-xingyao-8inch-silicon-photonics-line-first-wafer-20261226-v2
+          path: telegram-receipt.json
