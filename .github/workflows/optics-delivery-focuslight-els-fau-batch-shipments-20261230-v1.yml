@@ -1,0 +1,45 @@
+name: Optics Telegram delivery focuslight-els-fau-batch-shipments-20261230-v1
+on:
+  push:
+    branches: [codex/optics-delivery-focuslight-els-fau-batch-shipments-20261230-v1]
+    paths: [.github/workflows/optics-delivery-focuslight-els-fau-batch-shipments-20261230-v1.yml]
+permissions:
+  contents: read
+concurrency:
+  group: optics-delivery-focuslight-els-fau-batch-shipments-20261230-v1
+  cancel-in-progress: false
+jobs:
+  deliver:
+    if: github.run_attempt == 1 && github.event.before == '0adb8150e4407d62a8c06d851dd12c24f575edf5'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send verified optics report
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python - <<'PY'
+          import os,json,urllib.request
+          token=os.environ.get("TELEGRAM_BOT_TOKEN")
+          chat=os.environ.get("TELEGRAM_CHAT_ID")
+          if not token or not chat:
+              raise SystemExit("Telegram credentials unavailable")
+          message="AI 光通訊｜炬光科技（688167.SH）：外置雷射耦合光學件開始批量出貨，V 型槽陣列開始交付\n\n1）重大變化：12/30 公司正式調研紀錄確認，外置雷射耦合光學件已取得多家客戶批量訂單並開始批量出貨；V 型槽陣列已取得批量訂單並交付。相較 12/25 問詢回覆主要確認雙錐透鏡／高通道 V 型槽已有批量訂單、部分產品仍處於驗證或試產，這次新增的是交付證據，不是重報 11 月訂單餘額。\n\n2）已確認：調研期間為 2026/12/1–12/30，公告 12/30；首批實際出貨日、客戶名稱、件數、價格及收入認列均未披露，尚無買方獨立確認。2026 前三季公司光通訊應用營收人民幣 10,570 萬元、年增 166%。既有口徑：相關募投產品 7/1–11/16 發貨 6,955 萬元；11/16 正式訂單未出貨 10,393 萬元；框架協議預估需求 12,825 萬元並非承諾，不與正式訂單或發貨相加。東莞精密模壓目標為 2027 年初約 400 萬件／月，是既有規劃。2026 前三季精密模壓實際產量 285.88 萬件、利用率 95.29%；光刻／反應離子蝕刻線實際產量 1,099.71 萬件、利用率 61.09%，公司指出部分客戶調整提貨節奏。兩者都是整條工藝線口徑，不能當成單一品項產量或良率。\n\n3）供應鏈：炬光科技直接供應被動耦合微光學件與 V 型槽陣列；外置雷射耦合透鏡與 CW 雷射晶粒互補，V 型槽用於光纖陣列（FAU）精密定位。可插拔光模組的玻璃透鏡、光路交換器（OCS）透鏡及 CPO/NPO 耦合光學件不能合併當成同一產品。未證明特定 800G／1.6T 模組、CPO 系統或終端客戶已量產採用，也不是 InP／EML 晶片出貨。\n\n4）合理推論：客戶批量交付若轉成重複訂單，且驗收、良率與排程穩定，擴充模壓線可增加可交付量並攤薄固定成本；貢獻時點仍取決於交付和驗收。不同工藝線不能直接互換，不能用 95.29% 推論所有光學件產能吃緊。\n\n5）機會與風險：直接催化劑是多客戶複購與東莞產能實際爬坡。主要風險是客戶遞延提貨、合格率與單價不及預期、折舊及產能閒置，或客戶改採其他耦合設計；蝕刻線利用率已提供反證。未查即時股價，不判斷估值。\n\n6）待驗證／去重：追蹤 ELS 耦合件與 V 型槽的出貨量、複購、光通訊營收／毛利，以及東莞和韶關實際產量、利用率。已比對可讀的既有投遞分支、執行與前次公司披露，未見同事件收據；其他渠道歷史未完整取得。\n\n公司 12/30 官方調研原件（編號 2026-010，公告頁含 PDF）：\nhttps://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12794423&stockid=688167\n公司及保薦人 12/25 問詢回覆（上交所專案）：\nhttps://www.sse.com.cn/listing/renewal/refinancing/index_listing_detail.shtml?auditId=1001381&bussinesType=3\n公司 12/25 問詢回覆全文：\nhttps://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12784724&stockid=688167"
+          payload=json.dumps({"chat_id":chat,"text":message,"link_preview_options":{"is_disabled":True}}).encode()
+          req=urllib.request.Request("https://api.telegram.org/bot"+token+"/sendMessage",data=payload,headers={"Content-Type":"application/json"})
+          try:
+              with urllib.request.urlopen(req,timeout=30) as response:
+                  result=json.load(response)
+          except Exception:
+              raise SystemExit("Telegram delivery failed or unknown; do not retry blindly")
+          mid=result.get("result",{}).get("message_id")
+          if result.get("ok") is not True or type(mid) is not int or mid<=0:
+              raise SystemExit("Telegram receipt invalid")
+          receipt={"accepted":True,"ok":True,"message_id":mid,"event":"focuslight-els-fau-batch-shipments-20261230","version":1}
+          with open("telegram-receipt.json","w") as f: json.dump(receipt,f)
+          print(json.dumps(receipt))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: optics-telegram-receipt-focuslight-els-fau-batch-shipments-20261230-v1
+          path: telegram-receipt.json
