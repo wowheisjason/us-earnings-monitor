@@ -1,0 +1,45 @@
+name: Optics Telegram delivery yongding-cig-dingxin-equity-transfer-20261231-v1
+on:
+  push:
+    branches: [codex/optics-delivery-yongding-cig-dingxin-equity-transfer-20261231-v1]
+    paths: [.github/workflows/optics-delivery-yongding-cig-dingxin-equity-transfer-20261231-v1.yml]
+permissions:
+  contents: read
+concurrency:
+  group: optics-delivery-yongding-cig-dingxin-equity-transfer-20261231-v1
+  cancel-in-progress: false
+jobs:
+  deliver:
+    if: github.run_attempt == 1 && github.event.before == '6885e114a1a6d74329084a5ebd7176b112c2a325'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send verified optics report
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python - <<'PY'
+          import os,json,urllib.request
+          token=os.environ.get("TELEGRAM_BOT_TOKEN")
+          chat=os.environ.get("TELEGRAM_CHAT_ID")
+          if not token or not chat:
+              raise SystemExit("Telegram credentials unavailable")
+          message="AI 光通訊｜永鼎股東會通過蘇州鼎芯 20% 股權轉讓，劍橋科技保供布局移除一項交割障礙\n\n1）重大變化：永鼎股份 12/31 股東會通過轉讓蘇州鼎芯 20% 股權、補充協議及設備合約承接／租賃。人民幣 15.20 億元交易從待賣方股東核准走到已有表決結果；若交割，永鼎將失去控制並停止併表，劍橋科技則提高持股並取得參與治理與優先保供的安排。並非已付款或交割。\n\n2）已確認：會議日 2026/12/31，已可查的公司決議文本列公告日為 2027/1/1（臨 2027-001）。股權轉讓與補充協議分別獲 387,093,828 和 387,090,828 票同意，均通過。買賣雙方 12/20 簽補充協議、12/21 揭露；總對價 15.20 億元人民幣不變，首期固定對價 10.64 億元，2027／2028 年對應的或有款分別 3.04／1.52 億元。各期須符合經審計營收分別超過 12／15 億元且優先保供等條件，不是營收指引。依補充協議，協議生效且首期價款付清才是交割日；工商變更另辦。目前未見付款或交割公告。永鼎原估一次性歸母淨利影響約 33 億元，需以實際交割時點及年度審計為準，不能視為已認列或經常性獲利。\n\n3）供應鏈：劍橋科技（603083.SH／6166.HK）是高速模組廠、也是鼎芯既有客戶與股東，交割後預計持 20.5525%，不併表；永鼎（600105.SH）為賣方。蘇州鼎芯是 InP 光晶片 IDM，公司文件稱已量產 70／100 mW CW-DFB 與 25G／100G EML 等產品；不等於這次新增量產，亦未證明採用這些晶片的特定 800G／1.6T 可插拔模組、CPO 光引擎或終端客戶。\n\n4）合理推論：交割並實際執行優先供貨後，劍橋才可能改善部分 InP 光晶片取得與交付排程，幅度取決於合格品產能、認證與供貨條件。永鼎出表將改變未來營收與獲利比較基準；股權出售收益不能與光晶片本業成長混算。\n\n5）機會與風險：劍橋可能提高保供及議價能力，但首期現金支出可能壓縮其他營運資金；其少數持股不等於排他採購。永鼎回收資金的同時，未來不再併列鼎芯營收，或有款仍取決於業績和供貨。晶片良率、買方產品認證、同業擴產和 EML／矽光 CW 架構替代，都可能改變保供價值。未查即時股價，不作估值判斷。\n\n6）待驗證與去重：追蹤首期到款、交割、工商登記、實際優先供應片數及永鼎出表與審計。已比對可查通知、分支與執行，未見同事件收據；這與已推播的劍橋科技 17.685 億港元募資用途變更案不同。其他渠道通知史未完整取得。\n\n永鼎股東會決議原件（臨 2027-001，公告頁附 PDF）\nhttps://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12798147&stockid=600105\n永鼎 12/25 股東會文件（含補充條款）\nhttps://static.cninfo.com.cn/finalpage/2026-12-25/1225744138.PDF#page=35\n劍橋 12/21 補充協議公告\nhttps://static.cninfo.com.cn/finalpage/2026-12-21/1225735528.PDF#page=1\n上交所原始問詢函\nhttps://www.sse.com.cn/disclosure/credibility/supervision/inquiries/enquiry/c/10839868/files/cd1543589216441eb05ffc4de3fdbf2e.pdf"
+          payload=json.dumps({"chat_id":chat,"text":message,"link_preview_options":{"is_disabled":True}}).encode()
+          req=urllib.request.Request("https://api.telegram.org/bot"+token+"/sendMessage",data=payload,headers={"Content-Type":"application/json"})
+          try:
+              with urllib.request.urlopen(req,timeout=30) as response:
+                  result=json.load(response)
+          except Exception:
+              raise SystemExit("Telegram delivery failed or unknown; do not retry blindly")
+          mid=result.get("result",{}).get("message_id")
+          if result.get("ok") is not True or type(mid) is not int or mid<=0:
+              raise SystemExit("Telegram receipt invalid")
+          receipt={"accepted":True,"ok":True,"message_id":mid,"event":"yongding-cig-dingxin-equity-transfer-20261231","version":1}
+          with open("telegram-receipt.json","w") as f: json.dump(receipt,f)
+          print(json.dumps(receipt))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: optics-telegram-receipt-yongding-cig-dingxin-equity-transfer-20261231-v1
+          path: telegram-receipt.json
