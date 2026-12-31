@@ -1,0 +1,45 @@
+name: Optics Telegram delivery guangzhi-coherent-6inch-inp-supply-20261106-v1
+on:
+  push:
+    branches: [codex/optics-delivery-guangzhi-coherent-6inch-inp-supply-20261106-v1]
+    paths: [.github/workflows/optics-delivery-guangzhi-coherent-6inch-inp-supply-20261106-v1.yml]
+permissions:
+  contents: read
+concurrency:
+  group: optics-delivery-guangzhi-coherent-6inch-inp-supply-20261106-v1
+  cancel-in-progress: false
+jobs:
+  deliver:
+    if: github.run_attempt == 1 && github.event.before == '6885e114a1a6d74329084a5ebd7176b112c2a325'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send verified optics report
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python - <<'PY'
+          import os,json,urllib.request
+          token=os.environ.get("TELEGRAM_BOT_TOKEN")
+          chat=os.environ.get("TELEGRAM_CHAT_ID")
+          if not token or not chat:
+              raise SystemExit("Telegram credentials unavailable")
+          message="AI 光通訊｜光智科技與 Coherent 簽 6.01 億美元 6 吋 InP 長約，已收部分訂單及預付款\n\n1）重大變化：11/4 簽署、11/6 公告的供貨意向已變成正式協議。光智 12/31 公告，香港光智已收到由該正式協議產生的部分 2027 年採購訂單與預付款。新增證據是具名客戶、正式契約及部分訂單／款項，不是把 6.01 億美元當成新的已交貨收入。\n\n2）已確認：光智科技（300489.SZ）控股子公司香港光智與 Coherent（NYSE：COHR）簽約；原意向書由同集團廣東先銳簽署。正式簽署的具體日期未公布，公司於 2026/12/31 公告。標的是 6 吋（約 150 mm）InP 基板，2027–2029 年向 Coherent 歐洲廠供貨，正式協議總額 6.01 億美元，公司稱超過其最近一個已審計年度主營業務收入。三年約定預付款共 1.65 億美元，約為協議總額 27.5%；實收部分金額、年度訂單額、片數、單價及最低採購量數字未披露。原意向書列瑞士和瑞典，正式公告僅稱歐洲，不能確認兩廠的供貨分配。公告未確認首批已出貨、許可核發或何時放量。賣方需取得中國商務部出口許可，實際交易金額依採購訂單及核准數量；收入按實際交付及控制權轉移分批認列。未找到 Coherent 就此合約、付款或實際收貨另行披露；媒體引述同一公告不算獨立驗證。\n\n3）供應鏈：光智直接供應上游基板，Coherent 是光元件／雷射及模組業者。AXT（Nasdaq：AXTI）是可核實同客戶的競爭性供應來源；其 SEC 合約確認 2026/6/25 生效的另一份 6 吋 InP 開發／供應協議，並非新合約的獨立買方驗證，也未見 AXT 被取消或替換。6 吋基板可供 EML、CW 雷射或光偵測器製造；這不是特定 800G／1.6T 可插拔模組或 CPO 光引擎已出貨的證據。\n\n4）合理推論：首批訂單及部分預付款可提高 2027 年交付可見度。若許可核發、良率達標並按規格交付，光智有機會提高大尺寸產品銷量與產能利用率；收款和毛利仍取決於交貨、良率及成本。Coherent 可分散單一供應商風險，但不能因此消除出口政策風險。\n\n5）機會與風險：光智的催化劑是許可、跨季交貨與複購；Coherent 有機會提高歐洲雷射線的材料保障。AXT 可能面臨競爭，但旺盛需求也可能同時支撐多家供應，未見價格、分配占比或市佔已變動。許可延誤、訂單調整、跨廠認證、大尺寸良率與同業擴產後利用率均是風險。未查即時股價，不作估值判斷。\n\n6）待驗證與去重：追蹤出口許可核准片數／首批合格出貨、Coherent 收貨確認、分年訂單和營收、預付款餘額及良率。已核對既有通知與可查分支／執行；10/30 報的是未具名、截至 9/30 的整體訂單，不能回推為 Coherent；11 月意向不作新事件重發。未見此具名合約版本的投遞收據，其他渠道歷史未完整取得。\n\n官方原件：光智 2026/12/31 公告 2026-082（內附原始 PDF）\nhttps://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12797614&stockid=300489\n深交所 2026/11/6 意向書公告\nhttps://disc.static.szse.cn/download/disc/disk03/finalpage/2026-11-06/aa090e23-53d6-49f5-80e7-9df30da36138.PDF\nAXT 的 Coherent 6 吋 InP SEC 合約\nhttps://www.sec.gov/Archives/edgar/data/1051627/000143774926027677/ex_996841.htm"
+          payload=json.dumps({"chat_id":chat,"text":message,"link_preview_options":{"is_disabled":True}}).encode()
+          req=urllib.request.Request("https://api.telegram.org/bot"+token+"/sendMessage",data=payload,headers={"Content-Type":"application/json"})
+          try:
+              with urllib.request.urlopen(req,timeout=30) as response:
+                  result=json.load(response)
+          except Exception:
+              raise SystemExit("Telegram delivery failed or unknown; do not retry blindly")
+          mid=result.get("result",{}).get("message_id")
+          if result.get("ok") is not True or type(mid) is not int or mid<=0:
+              raise SystemExit("Telegram receipt invalid")
+          receipt={"accepted":True,"ok":True,"message_id":mid,"event":"guangzhi-coherent-6inch-inp-supply-20261106","version":1}
+          with open("telegram-receipt.json","w") as f: json.dump(receipt,f)
+          print(json.dumps(receipt))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: optics-telegram-receipt-guangzhi-coherent-6inch-inp-supply-20261106-v1
+          path: telegram-receipt.json
