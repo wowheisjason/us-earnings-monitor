@@ -3740,7 +3740,7 @@
       "status": "needs_human_review",
       "report_version": 1,
       "last_analyzed_document_count": 1,
-      "updated_at": "2027-01-01T13:53:26-05:00",
+      "updated_at": "2027-01-01T15:54:39-05:00",
       "collection_status": {
         "source_manifest": {
           "document_count": 2,
@@ -4105,7 +4105,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2027-01-01T13:53:26-05:00",
+      "updated_at": "2027-01-01T15:54:39-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -4403,7 +4403,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2027-01-01T13:53:26-05:00",
+      "updated_at": "2027-01-01T15:54:39-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -4714,7 +4714,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2027-01-01T13:53:26-05:00",
+      "updated_at": "2027-01-01T15:54:39-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -4948,7 +4948,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2027-01-01T13:53:26-05:00",
+      "updated_at": "2027-01-01T15:54:39-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -5099,7 +5099,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2027-01-01T13:53:26-05:00",
+      "updated_at": "2027-01-01T15:54:39-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -5548,7 +5548,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2027-01-01T13:53:26-05:00",
+      "updated_at": "2027-01-01T15:54:39-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -5705,7 +5705,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2027-01-01T13:53:26-05:00",
+      "updated_at": "2027-01-01T15:54:39-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -5779,7 +5779,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2027-01-01T13:53:26-05:00",
+      "updated_at": "2027-01-01T15:54:39-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -5855,7 +5855,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2027-01-01T13:53:26-05:00",
+      "updated_at": "2027-01-01T15:54:39-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -6005,7 +6005,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2027-01-01T13:53:26-05:00",
+      "updated_at": "2027-01-01T15:54:39-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -6156,7 +6156,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2027-01-01T13:53:26-05:00",
+      "updated_at": "2027-01-01T15:54:39-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -6230,7 +6230,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2027-01-01T13:53:26-05:00",
+      "updated_at": "2027-01-01T15:54:39-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -6394,7 +6394,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2027-01-01T13:53:26-05:00",
+      "updated_at": "2027-01-01T15:54:39-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -6858,7 +6858,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2027-01-01T13:53:26-05:00",
+      "updated_at": "2027-01-01T15:54:39-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -6936,7 +6936,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2027-01-01T13:53:26-05:00",
+      "updated_at": "2027-01-01T15:54:39-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -7009,7 +7009,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2027-01-01T13:53:26-05:00",
+      "updated_at": "2027-01-01T15:54:39-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -7081,7 +7081,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2027-01-01T13:53:26-05:00",
+      "updated_at": "2027-01-01T15:54:39-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -7157,7 +7157,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2027-01-01T13:53:26-05:00",
+      "updated_at": "2027-01-01T15:54:39-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -7452,7 +7452,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2027-01-01T13:53:26-05:00",
+      "updated_at": "2027-01-01T15:54:39-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -7530,7 +7530,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2027-01-01T13:53:26-05:00",
+      "updated_at": "2027-01-01T15:54:39-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -7691,7 +7691,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2027-01-01T13:53:26-05:00",
+      "updated_at": "2027-01-01T15:54:39-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -7840,7 +7840,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2027-01-01T13:53:26-05:00",
+      "updated_at": "2027-01-01T15:54:39-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -7916,7 +7916,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2027-01-01T13:53:26-05:00",
+      "updated_at": "2027-01-01T15:54:39-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -7991,7 +7991,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2027-01-01T13:53:26-05:00",
+      "updated_at": "2027-01-01T15:54:39-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -8067,7 +8067,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2027-01-01T13:53:26-05:00",
+      "updated_at": "2027-01-01T15:54:39-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -8144,7 +8144,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2027-01-01T13:53:26-05:00",
+      "updated_at": "2027-01-01T15:54:39-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -8219,7 +8219,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2027-01-01T13:53:26-05:00",
+      "updated_at": "2027-01-01T15:54:39-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -8296,7 +8296,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2027-01-01T13:53:26-05:00",
+      "updated_at": "2027-01-01T15:54:39-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -8449,7 +8449,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2027-01-01T13:53:26-05:00",
+      "updated_at": "2027-01-01T15:54:39-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -8794,7 +8794,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2027-01-01T13:53:26-05:00",
+      "updated_at": "2027-01-01T15:54:39-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -8873,7 +8873,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2027-01-01T13:53:26-05:00",
+      "updated_at": "2027-01-01T15:54:39-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -9016,7 +9016,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2027-01-01T13:53:26-05:00",
+      "updated_at": "2027-01-01T15:54:39-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -9173,7 +9173,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2027-01-01T13:53:26-05:00",
+      "updated_at": "2027-01-01T15:54:39-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -9249,7 +9249,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2027-01-01T13:53:26-05:00",
+      "updated_at": "2027-01-01T15:54:39-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -55575,7 +55575,7 @@
     },
     "CRWV_2026-09-30_Q3": {
       "pipeline_version": 6,
-      "evidence_fingerprint": "da13f767c9ee0a918ad2f9d40df04ed8847312feba6f11fc4e1deb488fa52071",
+      "evidence_fingerprint": "4a8ea8fb2e3014c10ea8b6f951a59dbab6f323ae0be9a15bef5b0e0fd9e23339",
       "stages": {
         "v5_extract_batch_1": {
           "payload": {
@@ -55617,37 +55617,37 @@
                 "fact_class": "objective_fact",
                 "statement": "Revenue from contract with customer excluding assessed tax was $3,661 million for the quarter.",
                 "materiality_candidate": 5,
-                "quote": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax, 3,661",
+                "quote": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
                 "metric": "Revenue",
                 "value": "3,661",
                 "unit": "USD",
-                "period": "Q3 2026"
+                "metric_type": "other"
               },
               {
                 "unit_id": "sec_edgar:0001769628-26-000465:crwv-20260930.htm#structured",
                 "card_type": "fact",
                 "topic": "margin_unit_economics",
                 "fact_class": "objective_fact",
-                "statement": "Operating income was $207 million for the quarter.",
-                "materiality_candidate": 5,
-                "quote": "us-gaap:OperatingIncomeLoss, 207",
+                "statement": "Operating income loss was $207 million for the period.",
+                "materiality_candidate": 4,
+                "quote": "us-gaap:OperatingIncomeLoss",
                 "metric": "Operating Income",
                 "value": "207",
                 "unit": "USD",
-                "period": "Q3 2026"
+                "metric_type": "other"
               },
               {
                 "unit_id": "sec_edgar:0001769628-26-000465:crwv-20260930.htm#structured",
                 "card_type": "fact",
-                "topic": "margin_unit_economics",
+                "topic": "cash_capex",
                 "fact_class": "objective_fact",
-                "statement": "Net income was $709 million for the quarter.",
-                "materiality_candidate": 5,
-                "quote": "us-gaap:NetIncomeLoss, 709",
-                "metric": "Net Income",
-                "value": "709",
+                "statement": "Cash and cash equivalents at carrying value was $4,122 million.",
+                "materiality_candidate": 4,
+                "quote": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+                "metric": "Cash and Cash Equivalents",
+                "value": "4,122",
                 "unit": "USD",
-                "period": "Q3 2026"
+                "metric_type": "other"
               }
             ]
           }
@@ -55660,13 +55660,13 @@
                 "card_type": "fact",
                 "topic": "demand_revenue",
                 "fact_class": "objective_fact",
-                "statement": "Revenue from contract with customer excluding assessed tax was $1,141 million for the three months ended September 30, 2026.",
+                "statement": "Revenue from contract with customer excluding assessed tax was $3,661 million for the quarter ended September 30, 2026.",
                 "materiality_candidate": 5,
-                "quote": "Revenue from contract with customer excluding assessed tax | $ 1,141",
+                "quote": "Revenue\n$\n3,661\n$\n1,137\n$\n8,879\n$\n2,207",
                 "metric": "Revenue",
-                "value": "1,141",
+                "value": "3,661",
                 "unit": "USD",
-                "period": "Q3 2026",
+                "metric_type": "other",
                 "card_id": "c1:sec_edgar:0001769628-26-000465:crwv-20260930.htm#structured",
                 "document_key": "sec_edgar:0001769628-26-000465:crwv-20260930.htm",
                 "source": "sec_edgar",
@@ -55674,7 +55674,7 @@
                 "position": 0,
                 "evidence": {
                   "document_key": "sec_edgar:0001769628-26-000465:crwv-20260930.htm",
-                  "quote": "Revenue from contract with customer excluding assessed tax | $ 1,141"
+                  "quote": "Revenue\n$\n3,661\n$\n1,137\n$\n8,879\n$\n2,207"
                 }
               },
               {
@@ -55682,13 +55682,13 @@
                 "card_type": "fact",
                 "topic": "margin_unit_economics",
                 "fact_class": "objective_fact",
-                "statement": "Operating income was $116 million for the three months ended September 30, 2026.",
-                "materiality_candidate": 5,
-                "quote": "Operating income | 116",
+                "statement": "Operating income loss was $207 million for the period ended September 30, 2025.",
+                "materiality_candidate": 4,
+                "quote": "Operating income (loss)\n1,472\n(207\n)\n3,465\n(1,080\n)",
                 "metric": "Operating Income",
-                "value": "116",
+                "value": "-207",
                 "unit": "USD",
-                "period": "Q3 2026",
+                "metric_type": "other",
                 "card_id": "c2:sec_edgar:0001769628-26-000465:crwv-20260930.htm#structured",
                 "document_key": "sec_edgar:0001769628-26-000465:crwv-20260930.htm",
                 "source": "sec_edgar",
@@ -55696,29 +55696,7 @@
                 "position": 0,
                 "evidence": {
                   "document_key": "sec_edgar:0001769628-26-000465:crwv-20260930.htm",
-                  "quote": "Operating income | 116"
-                }
-              },
-              {
-                "unit_id": "sec_edgar:0001769628-26-000465:crwv-20260930.htm#structured",
-                "card_type": "fact",
-                "topic": "margin_unit_economics",
-                "fact_class": "objective_fact",
-                "statement": "Net income was $24 million for the three months ended September 30, 2026.",
-                "materiality_candidate": 5,
-                "quote": "Net income | 24",
-                "metric": "Net Income",
-                "value": "24",
-                "unit": "USD",
-                "period": "Q3 2026",
-                "card_id": "c3:sec_edgar:0001769628-26-000465:crwv-20260930.htm#structured",
-                "document_key": "sec_edgar:0001769628-26-000465:crwv-20260930.htm",
-                "source": "sec_edgar",
-                "provenance": "primary_or_official",
-                "position": 0,
-                "evidence": {
-                  "document_key": "sec_edgar:0001769628-26-000465:crwv-20260930.htm",
-                  "quote": "Net income | 24"
+                  "quote": "Operating income (loss)\n1,472\n(207\n)\n3,465\n(1,080\n)"
                 }
               }
             ],
@@ -55740,30 +55718,16 @@
                 "card_type": "fact",
                 "topic": "demand_revenue",
                 "fact_class": "objective_fact",
-                "statement": "Q3 2026 revenue was $3,661 million compared to $1,365 million in Q3 2025.",
+                "statement": "Third quarter 2026 revenue was $3,661 million compared to $1,365 million in the third quarter of 2025.",
                 "materiality_candidate": 5,
                 "quote": "Revenue\n$\n3,661\n$\n1,365",
                 "metric": "Revenue",
-                "value": 3661,
-                "unit": "USD_M",
+                "value": "3661",
+                "unit": "USD_millions",
                 "period": "Q3 2026",
-                "comparison_value": 1365,
-                "comparison_period": "Q3 2025"
-              },
-              {
-                "unit_id": "official_ir:0c4c1d901b6b86b3e92f8a16#u1",
-                "card_type": "fact",
-                "topic": "margin_unit_economics",
-                "fact_class": "objective_fact",
-                "statement": "Q3 2026 operating income was $207 million with a 6% operating income margin.",
-                "materiality_candidate": 4,
-                "quote": "Operating income\n$\n207\n$\n52\nOperating income margin\n6\n%\n4\n%",
-                "metric": "Operating income",
-                "value": 207,
-                "unit": "USD_M",
-                "period": "Q3 2026",
-                "comparison_value": 52,
-                "comparison_period": "Q3 2025"
+                "comparison_value": "1365",
+                "comparison_period": "Q3 2025",
+                "reported_change": "168.2%"
               },
               {
                 "unit_id": "official_ir:0c4c1d901b6b86b3e92f8a16#u1",
@@ -55774,8 +55738,8 @@
                 "materiality_candidate": 5,
                 "quote": "Revenue backlog\n1\nwas approximately $132.5 billion as of September 30, 2026.",
                 "metric": "Revenue backlog",
-                "value": 132.5,
-                "unit": "USD_B",
+                "value": "132.5",
+                "unit": "USD_billions",
                 "period": "Q3 2026"
               },
               {
@@ -55789,9 +55753,9 @@
                 "metric": "Revenue",
                 "period": "FY 2026",
                 "guidance_type": "range",
-                "low": 13.0,
-                "high": 13.3,
-                "unit": "USD_B"
+                "low": "13.0",
+                "high": "13.3",
+                "unit": "USD_billions"
               },
               {
                 "unit_id": "official_ir:0c4c1d901b6b86b3e92f8a16#u2",
@@ -55800,30 +55764,31 @@
                 "fact_class": "company_guidance",
                 "statement": "Raising full year 2026 adjusted operating income guidance to a range of $1.275 billion to $1.375 billion.",
                 "materiality_candidate": 5,
-                "quote": "We are also raising our full year 2026 adjusted operating income\n2\nguidance to a range of $1.275 billion to $1.375 billion",
+                "quote": "We are also raising our full year 2026 adjusted operating income\n2\nguidance to a range of $1.275 billion to $1.375 billion, representing a 26% increase at the midpoint compared with our prior guidance.",
                 "metric": "Adjusted operating income",
                 "period": "FY 2026",
                 "guidance_type": "range",
-                "low": 1.275,
-                "high": 1.375,
-                "unit": "USD_B"
+                "low": "1.275",
+                "high": "1.375",
+                "unit": "USD_billions",
+                "reported_change": "26% increase at midpoint"
               },
               {
                 "unit_id": "official_ir:0c4c1d901b6b86b3e92f8a16#u2",
                 "card_type": "guidance",
                 "topic": "guidance",
                 "fact_class": "company_guidance",
-                "statement": "Expecting full year 2026 capital expenditures of $37 billion to $39 billion, raising the low end of the prior range.",
+                "statement": "Expecting full year 2026 capital expenditures of $37 billion to $39 billion.",
                 "materiality_candidate": 4,
                 "quote": "We now expect full year 2026 capital expenditures of $37 billion to $39 billion, raising the low end of our prior guidance range of $35 billion to $39 billion.",
                 "metric": "Capital expenditures",
                 "period": "FY 2026",
                 "guidance_type": "range",
-                "low": 37,
-                "high": 39,
-                "unit": "USD_B",
-                "previous_low": 35,
-                "previous_high": 39
+                "low": "37",
+                "high": "39",
+                "unit": "USD_billions",
+                "previous_low": "35",
+                "previous_high": "39"
               },
               {
                 "unit_id": "official_ir:0c4c1d901b6b86b3e92f8a16#u2",
@@ -55836,9 +55801,9 @@
                 "metric": "Annualized run-rate revenue",
                 "period": "Exit 2026",
                 "guidance_type": "range",
-                "low": 20,
-                "high": 21,
-                "unit": "USD_B"
+                "low": "20",
+                "high": "21",
+                "unit": "USD_billions"
               }
             ]
           }
@@ -55851,49 +55816,43 @@
             ],
             "cards": [
               {
+                "unit_id": "official_ir:0c4c1d901b6b86b3e92f8a16#u3",
+                "card_type": "fact",
+                "topic": "demand_revenue",
+                "fact_class": "objective_fact",
+                "statement": "Annualized run-rate revenue (ARR) is calculated by taking revenue from the last month of the quarter multiplied by 12.",
+                "materiality_candidate": 3,
+                "quote": "Annualized run-rate revenue (ARR) is calculated by taking revenue from the last month of the quarter multiplied by 12."
+              },
+              {
                 "unit_id": "official_ir:0c4c1d901b6b86b3e92f8a16#u4",
                 "card_type": "fact",
                 "topic": "demand_revenue",
                 "fact_class": "objective_fact",
-                "statement": "CoreWeave reported revenue of $3,661 million for the three months ended September 30, 2026, compared to $1,365 million for the same period in 2025.",
-                "materiality_candidate": 5,
-                "quote": "Revenue\n$\n3,661\n$\n1,365",
+                "statement": "Revenue for the three months ended September 30, 2026 was $3,661 million compared to $1,365 million in the prior year period, and for the nine months ended September 30, 2026 was $8,314 million compared to $3,559 million.",
                 "metric": "Revenue",
                 "value": "3661",
-                "unit": "USD_millions",
+                "unit": "USD Millions",
                 "period": "Q3 2026",
                 "comparison_value": "1365",
-                "comparison_period": "Q3 2025"
+                "comparison_period": "Q3 2025",
+                "materiality_candidate": 5,
+                "quote": "Revenue\n$\n3,661\n$\n1,365\n$\n8,314\n$\n3,559"
               },
               {
                 "unit_id": "official_ir:0c4c1d901b6b86b3e92f8a16#u4",
                 "card_type": "fact",
                 "topic": "margin_unit_economics",
                 "fact_class": "objective_fact",
-                "statement": "CoreWeave reported operating income of $207 million for the three months ended September 30, 2026, compared to $52 million for the same period in 2025.",
-                "materiality_candidate": 5,
-                "quote": "Operating income\n207\n52",
-                "metric": "Operating income",
-                "value": "207",
-                "unit": "USD_millions",
-                "period": "Q3 2026",
-                "comparison_value": "52",
-                "comparison_period": "Q3 2025"
-              },
-              {
-                "unit_id": "official_ir:0c4c1d901b6b86b3e92f8a16#u4",
-                "card_type": "fact",
-                "topic": "margin_unit_economics",
-                "fact_class": "objective_fact",
-                "statement": "CoreWeave reported a net loss of $709 million for the three months ended September 30, 2026, compared to a net loss of $110 million for the same period in 2025.",
-                "materiality_candidate": 5,
-                "quote": "Net loss\n$\n(709\n)\n$\n(110\n)",
+                "statement": "Net loss for the three months ended September 30, 2026 was $(709) million compared to $(110) million in the prior year period.",
                 "metric": "Net loss",
                 "value": "-709",
-                "unit": "USD_millions",
+                "unit": "USD Millions",
                 "period": "Q3 2026",
                 "comparison_value": "-110",
-                "comparison_period": "Q3 2025"
+                "comparison_period": "Q3 2025",
+                "materiality_candidate": 5,
+                "quote": "Net loss\n$\n(709\n)\n$\n(110\n)\n$\n(2,075\n)\n$\n(715\n)"
               }
             ]
           }
@@ -55910,30 +55869,13 @@
                 "card_type": "fact",
                 "topic": "cash_capex",
                 "fact_class": "objective_fact",
-                "statement": "Cash and cash equivalents was $4,122 million as of September 30, 2026, compared to $3,127 million as of December 31, 2025.",
-                "materiality_candidate": 3,
-                "quote": "Cash and cash equivalents\n$\n4,122\n$\n3,127",
-                "metric": "Cash and cash equivalents",
-                "value": "4122",
-                "unit": "USD Millions",
-                "period": "Q3 2026",
-                "comparison_value": "3127",
-                "comparison_period": "FY 2025"
-              },
-              {
-                "unit_id": "official_ir:0c4c1d901b6b86b3e92f8a16#u5",
-                "card_type": "fact",
-                "topic": "cash_capex",
-                "fact_class": "objective_fact",
-                "statement": "Net cash provided by operating activities was $1,975 million for the three months ended September 30, 2026, compared to $1,689 million for the three months ended September 30, 2025.",
+                "statement": "Net cash provided by operating activities was $1,975 million for the three months ended September 30, 2026.",
                 "materiality_candidate": 4,
-                "quote": "Net cash provided by operating activities\n$\n1,975\n$\n1,689",
-                "metric": "Net cash provided by operating activities",
+                "quote": "Net cash provided by operating activities\n$\n1,975\n$\n1,689\n$\n5,638\n$\n1,499",
+                "metric": "net_cash_provided_by_operating_activities",
                 "value": "1975",
-                "unit": "USD Millions",
-                "period": "Q3 2026",
-                "comparison_value": "1689",
-                "comparison_period": "Q3 2025",
+                "unit": "USD_millions",
+                "period": "Q3_2026",
                 "metric_type": "operating_cash_flow"
               },
               {
@@ -55941,15 +55883,13 @@
                 "card_type": "fact",
                 "topic": "cash_capex",
                 "fact_class": "objective_fact",
-                "statement": "Purchases of property and equipment, including capitalized internal-use software, were $9,441 million for the three months ended September 30, 2026, compared to $3,279 million for the three months ended September 30, 2025.",
+                "statement": "Purchases of property and equipment, including capitalized internal-use software were $9,441 million for the three months ended September 30, 2026.",
                 "materiality_candidate": 4,
-                "quote": "Purchases of property and equipment, including capitalized internal-use software\n(9,441\n)\n(3,279\n)",
-                "metric": "Purchases of property and equipment, including capitalized internal-use software",
+                "quote": "Purchases of property and equipment, including capitalized internal-use software\n(\n9,441\n)\n(\n3,279\n)\n(\n23,558\n)\n(\n6,249\n)",
+                "metric": "purchases_of_property_and_equipment",
                 "value": "-9441",
-                "unit": "USD Millions",
-                "period": "Q3 2026",
-                "comparison_value": "-3279",
-                "comparison_period": "Q3 2025",
+                "unit": "USD_millions",
+                "period": "Q3_2026",
                 "metric_type": "capex"
               },
               {
@@ -55957,60 +55897,26 @@
                 "card_type": "fact",
                 "topic": "margin_unit_economics",
                 "fact_class": "objective_fact",
-                "statement": "Adjusted EBITDA was $2,256 million for the three months ended September 30, 2026, compared to $838 million for the three months ended September 30, 2025.",
+                "statement": "Adjusted EBITDA was $2,256 million for the three months ended September 30, 2026.",
                 "materiality_candidate": 5,
-                "quote": "Adjusted EBITDA\n$\n2,256\n$\n838",
-                "metric": "Adjusted EBITDA",
+                "quote": "Adjusted EBITDA\n$\n2,256\n$\n838\n$\n4,923\n$\n2,197",
+                "metric": "adjusted_ebitda",
                 "value": "2256",
-                "unit": "USD Millions",
-                "period": "Q3 2026",
-                "comparison_value": "838",
-                "comparison_period": "Q3 2025"
+                "unit": "USD_millions",
+                "period": "Q3_2026"
               },
               {
                 "unit_id": "official_ir:0c4c1d901b6b86b3e92f8a16#u6",
                 "card_type": "fact",
                 "topic": "demand_revenue",
                 "fact_class": "objective_fact",
-                "statement": "Revenue was $3,661 million for the three months ended September 30, 2026, compared to $1,365 million for the three months ended September 30, 2025.",
+                "statement": "Revenue was $3,661 million for the three months ended September 30, 2026.",
                 "materiality_candidate": 5,
-                "quote": "Revenue\n$\n3,661\n$\n1,365",
-                "metric": "Revenue",
+                "quote": "Revenue\n$\n3,661\n$\n1,365\n$\n8,314\n$\n3,559",
+                "metric": "revenue",
                 "value": "3661",
-                "unit": "USD Millions",
-                "period": "Q3 2026",
-                "comparison_value": "1365",
-                "comparison_period": "Q3 2025"
-              },
-              {
-                "unit_id": "official_ir:0c4c1d901b6b86b3e92f8a16#u6",
-                "card_type": "fact",
-                "topic": "margin_unit_economics",
-                "fact_class": "objective_fact",
-                "statement": "Adjusted EBITDA margin was 62% for the three months ended September 30, 2026, compared to 61% for the three months ended September 30, 2025.",
-                "materiality_candidate": 4,
-                "quote": "Adjusted EBITDA margin\n62\n%\n61\n%",
-                "metric": "Adjusted EBITDA margin",
-                "value": "62",
-                "unit": "percent",
-                "period": "Q3 2026",
-                "comparison_value": "61",
-                "comparison_period": "Q3 2025"
-              },
-              {
-                "unit_id": "official_ir:0c4c1d901b6b86b3e92f8a16#u6",
-                "card_type": "fact",
-                "topic": "margin_unit_economics",
-                "fact_class": "objective_fact",
-                "statement": "Adjusted operating income was $379 million for the three months ended September 30, 2026, compared to $217 million for the three months ended September 30, 2025.",
-                "materiality_candidate": 4,
-                "quote": "Adjusted operating income\n$\n379\n$\n217",
-                "metric": "Adjusted operating income",
-                "value": "379",
-                "unit": "USD Millions",
-                "period": "Q3 2026",
-                "comparison_value": "217",
-                "comparison_period": "Q3 2025"
+                "unit": "USD_millions",
+                "period": "Q3_2026"
               }
             ]
           }
@@ -56026,12 +55932,12 @@
                 "card_type": "fact",
                 "topic": "demand_revenue",
                 "fact_class": "objective_fact",
-                "statement": "Net loss and revenue for Q3 2026 and comparative periods.",
+                "statement": "Revenue was $1,365 million for Q3 2026.",
                 "materiality_candidate": 3,
-                "quote": "Net loss\n$\n(709\n)\n$\n(110\n)\n$\n(2,075\n)\n$\n(715\n)\nStock-based compensation\n160\n144\n478\n473\nLoss on extinguishment of debt\n(1)\n—\n14\n—\n25\nAcquisition related costs\n(2)\n—\n11\n2\n47\nAmortization of acquired intangibles\n(3)\n12\n10\n34\n16\n(Gain) loss on fair value adjustments\n(4)\n—\n—\n—\n(27\n)\nOther adjustments\n(5)\n(11\n)\n(12\n)\n(120\n)\n(23\n)\nIncome tax, inclusive of the tax effect of the above adjustments\n(6)\n19\n(99\n)\n(4\n)\n(117\n)\nAdjusted net loss\n$\n(529\n)\n$\n(41\n)\n$\n(1,685\n)\n$\n(321\n)\nRevenue\n$\n3,661\n$\n1,365\n$\n8,314\n$\n3,559",
+                "quote": "Revenue\n$\n3,661\n$\n1,365",
                 "metric": "Revenue",
-                "value": "3,661",
-                "unit": "USD $M",
+                "value": "1365",
+                "unit": "USD",
                 "period": "Q3 2026"
               }
             ]
@@ -56125,20 +56031,20 @@
               },
               "topic_inventory": {
                 "cash_capex": 3,
-                "demand_revenue": 6,
+                "demand_revenue": 7,
                 "guidance": 4,
-                "margin_unit_economics": 8
+                "margin_unit_economics": 3
               },
               "selection": {
-                "raw_card_count": 21,
-                "deduped_card_count": 21,
-                "selected_card_count": 21,
+                "raw_card_count": 17,
+                "deduped_card_count": 17,
+                "selected_card_count": 17,
                 "omitted_low_materiality_card_count": 0,
                 "selected_topic_counts": {
-                  "cash_capex": 2,
+                  "cash_capex": 3,
                   "demand_revenue": 5,
                   "guidance": 4,
-                  "margin_unit_economics": 8
+                  "margin_unit_economics": 3
                 }
               },
               "cards": [
@@ -56146,13 +56052,14 @@
                   "card_id": "c1:official_ir:0c4c1d901b6b86b3e92f8a16#u1",
                   "card_type": "fact",
                   "topic": "demand_revenue",
-                  "statement": "Q3 2026 revenue was $3,661 million compared to $1,365 million in Q3 2025.",
+                  "statement": "Third quarter 2026 revenue was $3,661 million compared to $1,365 million in the third quarter of 2025.",
                   "metric": "Revenue",
-                  "value": 3661,
-                  "unit": "USD_M",
+                  "value": "3661",
+                  "unit": "USD_millions",
                   "period": "Q3 2026",
-                  "comparison_value": 1365,
+                  "comparison_value": "1365",
                   "comparison_period": "Q3 2025",
+                  "reported_change": "168.2%",
                   "materiality_candidate": 5,
                   "fact_class": "objective_fact",
                   "source": "official_ir",
@@ -56162,13 +56069,13 @@
                   "quote": "Revenue\n$\n3,661\n$\n1,365"
                 },
                 {
-                  "card_id": "c3:official_ir:0c4c1d901b6b86b3e92f8a16#u1",
+                  "card_id": "c2:official_ir:0c4c1d901b6b86b3e92f8a16#u1",
                   "card_type": "fact",
                   "topic": "demand_revenue",
                   "statement": "Revenue backlog was approximately $132.5 billion as of September 30, 2026.",
                   "metric": "Revenue backlog",
-                  "value": 132.5,
-                  "unit": "USD_B",
+                  "value": "132.5",
+                  "unit": "USD_billions",
                   "period": "Q3 2026",
                   "materiality_candidate": 5,
                   "fact_class": "objective_fact",
@@ -56179,29 +56086,10 @@
                   "quote": "Revenue backlog\n1\nwas approximately $132.5 billion as of September 30, 2026."
                 },
                 {
-                  "card_id": "c1:official_ir:0c4c1d901b6b86b3e92f8a16#u4",
+                  "card_id": "c2:official_ir:0c4c1d901b6b86b3e92f8a16#u4",
                   "card_type": "fact",
                   "topic": "demand_revenue",
-                  "statement": "CoreWeave reported revenue of $3,661 million for the three months ended September 30, 2026, compared to $1,365 million for the same period in 2025.",
-                  "metric": "Revenue",
-                  "value": "3661",
-                  "unit": "USD_millions",
-                  "period": "Q3 2026",
-                  "comparison_value": "1365",
-                  "comparison_period": "Q3 2025",
-                  "materiality_candidate": 5,
-                  "fact_class": "objective_fact",
-                  "source": "official_ir",
-                  "provenance": "primary_or_official",
-                  "unit_id": "official_ir:0c4c1d901b6b86b3e92f8a16#u4",
-                  "document_key": "official_ir:0c4c1d901b6b86b3e92f8a16",
-                  "quote": "Revenue\n$\n3,661\n$\n1,365"
-                },
-                {
-                  "card_id": "c5:official_ir:0c4c1d901b6b86b3e92f8a16#u6",
-                  "card_type": "fact",
-                  "topic": "demand_revenue",
-                  "statement": "Revenue was $3,661 million for the three months ended September 30, 2026, compared to $1,365 million for the three months ended September 30, 2025.",
+                  "statement": "Revenue for the three months ended September 30, 2026 was $3,661 million compared to $1,365 million in the prior year period, and for the nine months ended September 30, 2026 was $8,314 million compared to $3,559 million.",
                   "metric": "Revenue",
                   "value": "3661",
                   "unit": "USD Millions",
@@ -56212,35 +56100,65 @@
                   "fact_class": "objective_fact",
                   "source": "official_ir",
                   "provenance": "primary_or_official",
+                  "unit_id": "official_ir:0c4c1d901b6b86b3e92f8a16#u4",
+                  "document_key": "official_ir:0c4c1d901b6b86b3e92f8a16",
+                  "quote": "Revenue\n$\n3,661\n$\n1,365\n$\n8,314\n$\n3,559"
+                },
+                {
+                  "card_id": "c4:official_ir:0c4c1d901b6b86b3e92f8a16#u6",
+                  "card_type": "fact",
+                  "topic": "demand_revenue",
+                  "statement": "Revenue was $3,661 million for the three months ended September 30, 2026.",
+                  "metric": "revenue",
+                  "value": "3661",
+                  "unit": "USD_millions",
+                  "period": "Q3_2026",
+                  "materiality_candidate": 5,
+                  "fact_class": "objective_fact",
+                  "source": "official_ir",
+                  "provenance": "primary_or_official",
                   "unit_id": "official_ir:0c4c1d901b6b86b3e92f8a16#u6",
                   "document_key": "official_ir:0c4c1d901b6b86b3e92f8a16",
-                  "quote": "Revenue\n$\n3,661\n$\n1,365"
+                  "quote": "Revenue\n$\n3,661\n$\n1,365\n$\n8,314\n$\n3,559"
                 },
                 {
                   "card_id": "c1:sec_edgar:0001769628-26-000465:crwv-20260930.htm#structured",
                   "card_type": "fact",
                   "topic": "demand_revenue",
-                  "statement": "Revenue from contract with customer excluding assessed tax was $1,141 million for the three months ended September 30, 2026.",
+                  "statement": "Revenue from contract with customer excluding assessed tax was $3,661 million for the quarter ended September 30, 2026.",
                   "metric": "Revenue",
-                  "value": "1,141",
+                  "value": "3,661",
                   "unit": "USD",
-                  "period": "Q3 2026",
                   "materiality_candidate": 5,
                   "fact_class": "objective_fact",
                   "source": "sec_edgar",
                   "provenance": "primary_or_official",
                   "unit_id": "sec_edgar:0001769628-26-000465:crwv-20260930.htm#structured",
                   "document_key": "sec_edgar:0001769628-26-000465:crwv-20260930.htm",
-                  "quote": "Revenue from contract with customer excluding assessed tax | $ 1,141"
+                  "quote": "Revenue\n$\n3,661\n$\n1,137\n$\n8,879\n$\n2,207",
+                  "metric_type": "other"
+                },
+                {
+                  "card_id": "c1:official_ir:0c4c1d901b6b86b3e92f8a16#u3",
+                  "card_type": "fact",
+                  "topic": "demand_revenue",
+                  "statement": "Annualized run-rate revenue (ARR) is calculated by taking revenue from the last month of the quarter multiplied by 12.",
+                  "materiality_candidate": 3,
+                  "fact_class": "objective_fact",
+                  "source": "official_ir",
+                  "provenance": "primary_or_official",
+                  "unit_id": "official_ir:0c4c1d901b6b86b3e92f8a16#u3",
+                  "document_key": "official_ir:0c4c1d901b6b86b3e92f8a16",
+                  "quote": "Annualized run-rate revenue (ARR) is calculated by taking revenue from the last month of the quarter multiplied by 12."
                 },
                 {
                   "card_id": "c1:official_ir:0c4c1d901b6b86b3e92f8a16#u7",
                   "card_type": "fact",
                   "topic": "demand_revenue",
-                  "statement": "Net loss and revenue for Q3 2026 and comparative periods.",
+                  "statement": "Revenue was $1,365 million for Q3 2026.",
                   "metric": "Revenue",
-                  "value": "3,661",
-                  "unit": "USD $M",
+                  "value": "1365",
+                  "unit": "USD",
                   "period": "Q3 2026",
                   "materiality_candidate": 3,
                   "fact_class": "objective_fact",
@@ -56248,18 +56166,18 @@
                   "provenance": "primary_or_official",
                   "unit_id": "official_ir:0c4c1d901b6b86b3e92f8a16#u7",
                   "document_key": "official_ir:0c4c1d901b6b86b3e92f8a16",
-                  "quote": "Net loss\n$\n(709\n)\n$\n(110\n)\n$\n(2,075\n)\n$\n(715\n)\nStock-based compensation\n160\n144\n478\n473\nLoss on extinguishment of debt\n(1)\n—\n14\n—\n25\nAcquisition related costs\n(2)\n—\n11\n2\n47\nAmortization of acquired intangibles\n(3)\n12\n10\n34\n16\n(Gain) loss on"
+                  "quote": "Revenue\n$\n3,661\n$\n1,365"
                 },
                 {
-                  "card_id": "c4:official_ir:0c4c1d901b6b86b3e92f8a16#u2",
+                  "card_id": "c3:official_ir:0c4c1d901b6b86b3e92f8a16#u2",
                   "card_type": "guidance",
                   "topic": "guidance",
                   "statement": "Raising full year 2026 revenue guidance to a range of $13.0 billion to $13.3 billion.",
                   "metric": "Revenue",
-                  "unit": "USD_B",
+                  "unit": "USD_billions",
                   "period": "FY 2026",
-                  "low": 13.0,
-                  "high": 13.3,
+                  "low": "13.0",
+                  "high": "13.3",
                   "materiality_candidate": 5,
                   "fact_class": "company_guidance",
                   "source": "official_ir",
@@ -56270,34 +56188,35 @@
                   "guidance_type": "range"
                 },
                 {
-                  "card_id": "c5:official_ir:0c4c1d901b6b86b3e92f8a16#u2",
+                  "card_id": "c4:official_ir:0c4c1d901b6b86b3e92f8a16#u2",
                   "card_type": "guidance",
                   "topic": "guidance",
                   "statement": "Raising full year 2026 adjusted operating income guidance to a range of $1.275 billion to $1.375 billion.",
                   "metric": "Adjusted operating income",
-                  "unit": "USD_B",
+                  "unit": "USD_billions",
                   "period": "FY 2026",
-                  "low": 1.275,
-                  "high": 1.375,
+                  "reported_change": "26% increase at midpoint",
+                  "low": "1.275",
+                  "high": "1.375",
                   "materiality_candidate": 5,
                   "fact_class": "company_guidance",
                   "source": "official_ir",
                   "provenance": "primary_or_official",
                   "unit_id": "official_ir:0c4c1d901b6b86b3e92f8a16#u2",
                   "document_key": "official_ir:0c4c1d901b6b86b3e92f8a16",
-                  "quote": "We are also raising our full year 2026 adjusted operating income\n2\nguidance to a range of $1.275 billion to $1.375 billion",
+                  "quote": "We are also raising our full year 2026 adjusted operating income\n2\nguidance to a range of $1.275 billion to $1.375 billion, representing a 26% increase at the midpoint compared with our prior guidance.",
                   "guidance_type": "range"
                 },
                 {
-                  "card_id": "c7:official_ir:0c4c1d901b6b86b3e92f8a16#u2",
+                  "card_id": "c6:official_ir:0c4c1d901b6b86b3e92f8a16#u2",
                   "card_type": "guidance",
                   "topic": "guidance",
                   "statement": "Raising annualized run-rate revenue guidance to $20 billion to $21 billion to exit 2026.",
                   "metric": "Annualized run-rate revenue",
-                  "unit": "USD_B",
+                  "unit": "USD_billions",
                   "period": "Exit 2026",
-                  "low": 20,
-                  "high": 21,
+                  "low": "20",
+                  "high": "21",
                   "materiality_candidate": 5,
                   "fact_class": "company_guidance",
                   "source": "official_ir",
@@ -56308,17 +56227,17 @@
                   "guidance_type": "range"
                 },
                 {
-                  "card_id": "c6:official_ir:0c4c1d901b6b86b3e92f8a16#u2",
+                  "card_id": "c5:official_ir:0c4c1d901b6b86b3e92f8a16#u2",
                   "card_type": "guidance",
                   "topic": "guidance",
-                  "statement": "Expecting full year 2026 capital expenditures of $37 billion to $39 billion, raising the low end of the prior range.",
+                  "statement": "Expecting full year 2026 capital expenditures of $37 billion to $39 billion.",
                   "metric": "Capital expenditures",
-                  "unit": "USD_B",
+                  "unit": "USD_billions",
                   "period": "FY 2026",
-                  "low": 37,
-                  "high": 39,
-                  "previous_low": 35,
-                  "previous_high": 39,
+                  "low": "37",
+                  "high": "39",
+                  "previous_low": "35",
+                  "previous_high": "39",
                   "materiality_candidate": 4,
                   "fact_class": "company_guidance",
                   "source": "official_ir",
@@ -56329,32 +56248,13 @@
                   "guidance_type": "range"
                 },
                 {
-                  "card_id": "c2:official_ir:0c4c1d901b6b86b3e92f8a16#u4",
-                  "card_type": "fact",
-                  "topic": "margin_unit_economics",
-                  "statement": "CoreWeave reported operating income of $207 million for the three months ended September 30, 2026, compared to $52 million for the same period in 2025.",
-                  "metric": "Operating income",
-                  "value": "207",
-                  "unit": "USD_millions",
-                  "period": "Q3 2026",
-                  "comparison_value": "52",
-                  "comparison_period": "Q3 2025",
-                  "materiality_candidate": 5,
-                  "fact_class": "objective_fact",
-                  "source": "official_ir",
-                  "provenance": "primary_or_official",
-                  "unit_id": "official_ir:0c4c1d901b6b86b3e92f8a16#u4",
-                  "document_key": "official_ir:0c4c1d901b6b86b3e92f8a16",
-                  "quote": "Operating income\n207\n52"
-                },
-                {
                   "card_id": "c3:official_ir:0c4c1d901b6b86b3e92f8a16#u4",
                   "card_type": "fact",
                   "topic": "margin_unit_economics",
-                  "statement": "CoreWeave reported a net loss of $709 million for the three months ended September 30, 2026, compared to a net loss of $110 million for the same period in 2025.",
+                  "statement": "Net loss for the three months ended September 30, 2026 was $(709) million compared to $(110) million in the prior year period.",
                   "metric": "Net loss",
                   "value": "-709",
-                  "unit": "USD_millions",
+                  "unit": "USD Millions",
                   "period": "Q3 2026",
                   "comparison_value": "-110",
                   "comparison_period": "Q3 2025",
@@ -56364,176 +56264,94 @@
                   "provenance": "primary_or_official",
                   "unit_id": "official_ir:0c4c1d901b6b86b3e92f8a16#u4",
                   "document_key": "official_ir:0c4c1d901b6b86b3e92f8a16",
-                  "quote": "Net loss\n$\n(709\n)\n$\n(110\n)"
+                  "quote": "Net loss\n$\n(709\n)\n$\n(110\n)\n$\n(2,075\n)\n$\n(715\n)"
                 },
                 {
-                  "card_id": "c4:official_ir:0c4c1d901b6b86b3e92f8a16#u6",
+                  "card_id": "c3:official_ir:0c4c1d901b6b86b3e92f8a16#u6",
                   "card_type": "fact",
                   "topic": "margin_unit_economics",
-                  "statement": "Adjusted EBITDA was $2,256 million for the three months ended September 30, 2026, compared to $838 million for the three months ended September 30, 2025.",
-                  "metric": "Adjusted EBITDA",
+                  "statement": "Adjusted EBITDA was $2,256 million for the three months ended September 30, 2026.",
+                  "metric": "adjusted_ebitda",
                   "value": "2256",
-                  "unit": "USD Millions",
-                  "period": "Q3 2026",
-                  "comparison_value": "838",
-                  "comparison_period": "Q3 2025",
+                  "unit": "USD_millions",
+                  "period": "Q3_2026",
                   "materiality_candidate": 5,
                   "fact_class": "objective_fact",
                   "source": "official_ir",
                   "provenance": "primary_or_official",
                   "unit_id": "official_ir:0c4c1d901b6b86b3e92f8a16#u6",
                   "document_key": "official_ir:0c4c1d901b6b86b3e92f8a16",
-                  "quote": "Adjusted EBITDA\n$\n2,256\n$\n838"
+                  "quote": "Adjusted EBITDA\n$\n2,256\n$\n838\n$\n4,923\n$\n2,197"
                 },
                 {
                   "card_id": "c2:sec_edgar:0001769628-26-000465:crwv-20260930.htm#structured",
                   "card_type": "fact",
                   "topic": "margin_unit_economics",
-                  "statement": "Operating income was $116 million for the three months ended September 30, 2026.",
+                  "statement": "Operating income loss was $207 million for the period ended September 30, 2025.",
                   "metric": "Operating Income",
-                  "value": "116",
+                  "value": "-207",
                   "unit": "USD",
-                  "period": "Q3 2026",
-                  "materiality_candidate": 5,
+                  "materiality_candidate": 4,
                   "fact_class": "objective_fact",
                   "source": "sec_edgar",
                   "provenance": "primary_or_official",
                   "unit_id": "sec_edgar:0001769628-26-000465:crwv-20260930.htm#structured",
                   "document_key": "sec_edgar:0001769628-26-000465:crwv-20260930.htm",
-                  "quote": "Operating income | 116"
-                },
-                {
-                  "card_id": "c3:sec_edgar:0001769628-26-000465:crwv-20260930.htm#structured",
-                  "card_type": "fact",
-                  "topic": "margin_unit_economics",
-                  "statement": "Net income was $24 million for the three months ended September 30, 2026.",
-                  "metric": "Net Income",
-                  "value": "24",
-                  "unit": "USD",
-                  "period": "Q3 2026",
-                  "materiality_candidate": 5,
-                  "fact_class": "objective_fact",
-                  "source": "sec_edgar",
-                  "provenance": "primary_or_official",
-                  "unit_id": "sec_edgar:0001769628-26-000465:crwv-20260930.htm#structured",
-                  "document_key": "sec_edgar:0001769628-26-000465:crwv-20260930.htm",
-                  "quote": "Net income | 24"
-                },
-                {
-                  "card_id": "c2:official_ir:0c4c1d901b6b86b3e92f8a16#u1",
-                  "card_type": "fact",
-                  "topic": "margin_unit_economics",
-                  "statement": "Q3 2026 operating income was $207 million with a 6% operating income margin.",
-                  "metric": "Operating income",
-                  "value": 207,
-                  "unit": "USD_M",
-                  "period": "Q3 2026",
-                  "comparison_value": 52,
-                  "comparison_period": "Q3 2025",
-                  "materiality_candidate": 4,
-                  "fact_class": "objective_fact",
-                  "source": "official_ir",
-                  "provenance": "primary_or_official",
-                  "unit_id": "official_ir:0c4c1d901b6b86b3e92f8a16#u1",
-                  "document_key": "official_ir:0c4c1d901b6b86b3e92f8a16",
-                  "quote": "Operating income\n$\n207\n$\n52\nOperating income margin\n6\n%\n4\n%"
-                },
-                {
-                  "card_id": "c6:official_ir:0c4c1d901b6b86b3e92f8a16#u6",
-                  "card_type": "fact",
-                  "topic": "margin_unit_economics",
-                  "statement": "Adjusted EBITDA margin was 62% for the three months ended September 30, 2026, compared to 61% for the three months ended September 30, 2025.",
-                  "metric": "Adjusted EBITDA margin",
-                  "value": "62",
-                  "unit": "percent",
-                  "period": "Q3 2026",
-                  "comparison_value": "61",
-                  "comparison_period": "Q3 2025",
-                  "materiality_candidate": 4,
-                  "fact_class": "objective_fact",
-                  "source": "official_ir",
-                  "provenance": "primary_or_official",
-                  "unit_id": "official_ir:0c4c1d901b6b86b3e92f8a16#u6",
-                  "document_key": "official_ir:0c4c1d901b6b86b3e92f8a16",
-                  "quote": "Adjusted EBITDA margin\n62\n%\n61\n%"
-                },
-                {
-                  "card_id": "c7:official_ir:0c4c1d901b6b86b3e92f8a16#u6",
-                  "card_type": "fact",
-                  "topic": "margin_unit_economics",
-                  "statement": "Adjusted operating income was $379 million for the three months ended September 30, 2026, compared to $217 million for the three months ended September 30, 2025.",
-                  "metric": "Adjusted operating income",
-                  "value": "379",
-                  "unit": "USD Millions",
-                  "period": "Q3 2026",
-                  "comparison_value": "217",
-                  "comparison_period": "Q3 2025",
-                  "materiality_candidate": 4,
-                  "fact_class": "objective_fact",
-                  "source": "official_ir",
-                  "provenance": "primary_or_official",
-                  "unit_id": "official_ir:0c4c1d901b6b86b3e92f8a16#u6",
-                  "document_key": "official_ir:0c4c1d901b6b86b3e92f8a16",
-                  "quote": "Adjusted operating income\n$\n379\n$\n217"
-                },
-                {
-                  "card_id": "c2:official_ir:0c4c1d901b6b86b3e92f8a16#u5",
-                  "card_type": "fact",
-                  "topic": "cash_capex",
-                  "statement": "Net cash provided by operating activities was $1,975 million for the three months ended September 30, 2026, compared to $1,689 million for the three months ended September 30, 2025.",
-                  "metric": "Net cash provided by operating activities",
-                  "value": "1975",
-                  "unit": "USD Millions",
-                  "period": "Q3 2026",
-                  "comparison_value": "1689",
-                  "comparison_period": "Q3 2025",
-                  "materiality_candidate": 4,
-                  "fact_class": "objective_fact",
-                  "source": "official_ir",
-                  "provenance": "primary_or_official",
-                  "unit_id": "official_ir:0c4c1d901b6b86b3e92f8a16#u5",
-                  "document_key": "official_ir:0c4c1d901b6b86b3e92f8a16",
-                  "quote": "Net cash provided by operating activities\n$\n1,975\n$\n1,689",
-                  "metric_type": "operating_cash_flow"
-                },
-                {
-                  "card_id": "c3:official_ir:0c4c1d901b6b86b3e92f8a16#u5",
-                  "card_type": "fact",
-                  "topic": "cash_capex",
-                  "statement": "Purchases of property and equipment, including capitalized internal-use software, were $9,441 million for the three months ended September 30, 2026, compared to $3,279 million for the three months ended September 30, 2025.",
-                  "metric": "Purchases of property and equipment, including capitalized internal-use software",
-                  "value": "-9441",
-                  "unit": "USD Millions",
-                  "period": "Q3 2026",
-                  "comparison_value": "-3279",
-                  "comparison_period": "Q3 2025",
-                  "materiality_candidate": 4,
-                  "fact_class": "objective_fact",
-                  "source": "official_ir",
-                  "provenance": "primary_or_official",
-                  "unit_id": "official_ir:0c4c1d901b6b86b3e92f8a16#u5",
-                  "document_key": "official_ir:0c4c1d901b6b86b3e92f8a16",
-                  "quote": "Purchases of property and equipment, including capitalized internal-use software\n(9,441\n)\n(3,279\n)",
-                  "metric_type": "capex"
+                  "quote": "Operating income (loss)\n1,472\n(207\n)\n3,465\n(1,080\n)",
+                  "metric_type": "other"
                 },
                 {
                   "card_id": "c1:official_ir:0c4c1d901b6b86b3e92f8a16#u5",
                   "card_type": "fact",
                   "topic": "cash_capex",
-                  "statement": "Cash and cash equivalents was $4,122 million as of September 30, 2026, compared to $3,127 million as of December 31, 2025.",
-                  "metric": "Cash and cash equivalents",
-                  "value": "4122",
-                  "unit": "USD Millions",
-                  "period": "Q3 2026",
-                  "comparison_value": "3127",
-                  "comparison_period": "FY 2025",
-                  "materiality_candidate": 3,
+                  "statement": "Net cash provided by operating activities was $1,975 million for the three months ended September 30, 2026.",
+                  "metric": "net_cash_provided_by_operating_activities",
+                  "value": "1975",
+                  "unit": "USD_millions",
+                  "period": "Q3_2026",
+                  "materiality_candidate": 4,
                   "fact_class": "objective_fact",
                   "source": "official_ir",
                   "provenance": "primary_or_official",
                   "unit_id": "official_ir:0c4c1d901b6b86b3e92f8a16#u5",
                   "document_key": "official_ir:0c4c1d901b6b86b3e92f8a16",
-                  "quote": "Cash and cash equivalents\n$\n4,122\n$\n3,127"
+                  "quote": "Net cash provided by operating activities\n$\n1,975\n$\n1,689\n$\n5,638\n$\n1,499",
+                  "metric_type": "operating_cash_flow"
+                },
+                {
+                  "card_id": "c2:official_ir:0c4c1d901b6b86b3e92f8a16#u5",
+                  "card_type": "fact",
+                  "topic": "cash_capex",
+                  "statement": "Purchases of property and equipment, including capitalized internal-use software were $9,441 million for the three months ended September 30, 2026.",
+                  "metric": "purchases_of_property_and_equipment",
+                  "value": "-9441",
+                  "unit": "USD_millions",
+                  "period": "Q3_2026",
+                  "materiality_candidate": 4,
+                  "fact_class": "objective_fact",
+                  "source": "official_ir",
+                  "provenance": "primary_or_official",
+                  "unit_id": "official_ir:0c4c1d901b6b86b3e92f8a16#u5",
+                  "document_key": "official_ir:0c4c1d901b6b86b3e92f8a16",
+                  "quote": "Purchases of property and equipment, including capitalized internal-use software\n(\n9,441\n)\n(\n3,279\n)\n(\n23,558\n)\n(\n6,249\n)",
+                  "metric_type": "capex"
+                },
+                {
+                  "card_id": "c3:sec_edgar:0001769628-26-000465:crwv-20260930.htm#structured",
+                  "card_type": "fact",
+                  "topic": "cash_capex",
+                  "statement": "Cash and cash equivalents at carrying value was $4,122 million.",
+                  "metric": "Cash and Cash Equivalents",
+                  "value": "4,122",
+                  "unit": "USD",
+                  "materiality_candidate": 4,
+                  "fact_class": "objective_fact",
+                  "source": "sec_edgar",
+                  "provenance": "primary_or_official",
+                  "unit_id": "sec_edgar:0001769628-26-000465:crwv-20260930.htm#structured",
+                  "document_key": "sec_edgar:0001769628-26-000465:crwv-20260930.htm",
+                  "quote": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+                  "metric_type": "other"
                 }
               ]
             },
@@ -56541,59 +56359,15 @@
               {
                 "unit_id": "sec_edgar:0001769628-26-000465:crwv-20260930.htm#structured",
                 "card_type": "fact",
-                "topic": "demand_revenue",
+                "topic": "cash_capex",
                 "fact_class": "objective_fact",
-                "statement": "Revenue from contract with customer excluding assessed tax was $1,141 million for the three months ended September 30, 2026.",
-                "materiality_candidate": 5,
-                "quote": "Revenue from contract with customer excluding assessed tax | $ 1,141",
-                "metric": "Revenue",
-                "value": "1,141",
+                "statement": "Cash and cash equivalents at carrying value was $4,122 million.",
+                "materiality_candidate": 4,
+                "quote": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+                "metric": "Cash and Cash Equivalents",
+                "value": "4,122",
                 "unit": "USD",
-                "period": "Q3 2026",
-                "card_id": "c1:sec_edgar:0001769628-26-000465:crwv-20260930.htm#structured",
-                "document_key": "sec_edgar:0001769628-26-000465:crwv-20260930.htm",
-                "source": "sec_edgar",
-                "provenance": "primary_or_official",
-                "position": 0,
-                "evidence": {
-                  "document_key": "sec_edgar:0001769628-26-000465:crwv-20260930.htm",
-                  "quote": "Revenue from contract with customer excluding assessed tax | $ 1,141"
-                }
-              },
-              {
-                "unit_id": "sec_edgar:0001769628-26-000465:crwv-20260930.htm#structured",
-                "card_type": "fact",
-                "topic": "margin_unit_economics",
-                "fact_class": "objective_fact",
-                "statement": "Operating income was $116 million for the three months ended September 30, 2026.",
-                "materiality_candidate": 5,
-                "quote": "Operating income | 116",
-                "metric": "Operating Income",
-                "value": "116",
-                "unit": "USD",
-                "period": "Q3 2026",
-                "card_id": "c2:sec_edgar:0001769628-26-000465:crwv-20260930.htm#structured",
-                "document_key": "sec_edgar:0001769628-26-000465:crwv-20260930.htm",
-                "source": "sec_edgar",
-                "provenance": "primary_or_official",
-                "position": 0,
-                "evidence": {
-                  "document_key": "sec_edgar:0001769628-26-000465:crwv-20260930.htm",
-                  "quote": "Operating income | 116"
-                }
-              },
-              {
-                "unit_id": "sec_edgar:0001769628-26-000465:crwv-20260930.htm#structured",
-                "card_type": "fact",
-                "topic": "margin_unit_economics",
-                "fact_class": "objective_fact",
-                "statement": "Net income was $24 million for the three months ended September 30, 2026.",
-                "materiality_candidate": 5,
-                "quote": "Net income | 24",
-                "metric": "Net Income",
-                "value": "24",
-                "unit": "USD",
-                "period": "Q3 2026",
+                "metric_type": "other",
                 "card_id": "c3:sec_edgar:0001769628-26-000465:crwv-20260930.htm#structured",
                 "document_key": "sec_edgar:0001769628-26-000465:crwv-20260930.htm",
                 "source": "sec_edgar",
@@ -56601,7 +56375,51 @@
                 "position": 0,
                 "evidence": {
                   "document_key": "sec_edgar:0001769628-26-000465:crwv-20260930.htm",
-                  "quote": "Net income | 24"
+                  "quote": "us-gaap:CashAndCashEquivalentsAtCarryingValue"
+                }
+              },
+              {
+                "unit_id": "sec_edgar:0001769628-26-000465:crwv-20260930.htm#structured",
+                "card_type": "fact",
+                "topic": "demand_revenue",
+                "fact_class": "objective_fact",
+                "statement": "Revenue from contract with customer excluding assessed tax was $3,661 million for the quarter ended September 30, 2026.",
+                "materiality_candidate": 5,
+                "quote": "Revenue\n$\n3,661\n$\n1,137\n$\n8,879\n$\n2,207",
+                "metric": "Revenue",
+                "value": "3,661",
+                "unit": "USD",
+                "metric_type": "other",
+                "card_id": "c1:sec_edgar:0001769628-26-000465:crwv-20260930.htm#structured",
+                "document_key": "sec_edgar:0001769628-26-000465:crwv-20260930.htm",
+                "source": "sec_edgar",
+                "provenance": "primary_or_official",
+                "position": 0,
+                "evidence": {
+                  "document_key": "sec_edgar:0001769628-26-000465:crwv-20260930.htm",
+                  "quote": "Revenue\n$\n3,661\n$\n1,137\n$\n8,879\n$\n2,207"
+                }
+              },
+              {
+                "unit_id": "sec_edgar:0001769628-26-000465:crwv-20260930.htm#structured",
+                "card_type": "fact",
+                "topic": "margin_unit_economics",
+                "fact_class": "objective_fact",
+                "statement": "Operating income loss was $207 million for the period ended September 30, 2025.",
+                "materiality_candidate": 4,
+                "quote": "Operating income (loss)\n1,472\n(207\n)\n3,465\n(1,080\n)",
+                "metric": "Operating Income",
+                "value": "-207",
+                "unit": "USD",
+                "metric_type": "other",
+                "card_id": "c2:sec_edgar:0001769628-26-000465:crwv-20260930.htm#structured",
+                "document_key": "sec_edgar:0001769628-26-000465:crwv-20260930.htm",
+                "source": "sec_edgar",
+                "provenance": "primary_or_official",
+                "position": 0,
+                "evidence": {
+                  "document_key": "sec_edgar:0001769628-26-000465:crwv-20260930.htm",
+                  "quote": "Operating income (loss)\n1,472\n(207\n)\n3,465\n(1,080\n)"
                 }
               },
               {
@@ -56609,15 +56427,16 @@
                 "card_type": "fact",
                 "topic": "demand_revenue",
                 "fact_class": "objective_fact",
-                "statement": "Q3 2026 revenue was $3,661 million compared to $1,365 million in Q3 2025.",
+                "statement": "Third quarter 2026 revenue was $3,661 million compared to $1,365 million in the third quarter of 2025.",
                 "materiality_candidate": 5,
                 "quote": "Revenue\n$\n3,661\n$\n1,365",
                 "metric": "Revenue",
-                "value": 3661,
-                "unit": "USD_M",
+                "value": "3661",
+                "unit": "USD_millions",
                 "period": "Q3 2026",
-                "comparison_value": 1365,
+                "comparison_value": "1365",
                 "comparison_period": "Q3 2025",
+                "reported_change": "168.2%",
                 "card_id": "c1:official_ir:0c4c1d901b6b86b3e92f8a16#u1",
                 "document_key": "official_ir:0c4c1d901b6b86b3e92f8a16",
                 "source": "official_ir",
@@ -56631,40 +56450,16 @@
               {
                 "unit_id": "official_ir:0c4c1d901b6b86b3e92f8a16#u1",
                 "card_type": "fact",
-                "topic": "margin_unit_economics",
-                "fact_class": "objective_fact",
-                "statement": "Q3 2026 operating income was $207 million with a 6% operating income margin.",
-                "materiality_candidate": 4,
-                "quote": "Operating income\n$\n207\n$\n52\nOperating income margin\n6\n%\n4\n%",
-                "metric": "Operating income",
-                "value": 207,
-                "unit": "USD_M",
-                "period": "Q3 2026",
-                "comparison_value": 52,
-                "comparison_period": "Q3 2025",
-                "card_id": "c2:official_ir:0c4c1d901b6b86b3e92f8a16#u1",
-                "document_key": "official_ir:0c4c1d901b6b86b3e92f8a16",
-                "source": "official_ir",
-                "provenance": "primary_or_official",
-                "position": 1,
-                "evidence": {
-                  "document_key": "official_ir:0c4c1d901b6b86b3e92f8a16",
-                  "quote": "Operating income\n$\n207\n$\n52\nOperating income margin\n6\n%\n4\n%"
-                }
-              },
-              {
-                "unit_id": "official_ir:0c4c1d901b6b86b3e92f8a16#u1",
-                "card_type": "fact",
                 "topic": "demand_revenue",
                 "fact_class": "objective_fact",
                 "statement": "Revenue backlog was approximately $132.5 billion as of September 30, 2026.",
                 "materiality_candidate": 5,
                 "quote": "Revenue backlog\n1\nwas approximately $132.5 billion as of September 30, 2026.",
                 "metric": "Revenue backlog",
-                "value": 132.5,
-                "unit": "USD_B",
+                "value": "132.5",
+                "unit": "USD_billions",
                 "period": "Q3 2026",
-                "card_id": "c3:official_ir:0c4c1d901b6b86b3e92f8a16#u1",
+                "card_id": "c2:official_ir:0c4c1d901b6b86b3e92f8a16#u1",
                 "document_key": "official_ir:0c4c1d901b6b86b3e92f8a16",
                 "source": "official_ir",
                 "provenance": "primary_or_official",
@@ -56685,10 +56480,10 @@
                 "metric": "Revenue",
                 "period": "FY 2026",
                 "guidance_type": "range",
-                "low": 13.0,
-                "high": 13.3,
-                "unit": "USD_B",
-                "card_id": "c4:official_ir:0c4c1d901b6b86b3e92f8a16#u2",
+                "low": "13.0",
+                "high": "13.3",
+                "unit": "USD_billions",
+                "card_id": "c3:official_ir:0c4c1d901b6b86b3e92f8a16#u2",
                 "document_key": "official_ir:0c4c1d901b6b86b3e92f8a16",
                 "source": "official_ir",
                 "provenance": "primary_or_official",
@@ -56705,21 +56500,22 @@
                 "fact_class": "company_guidance",
                 "statement": "Raising full year 2026 adjusted operating income guidance to a range of $1.275 billion to $1.375 billion.",
                 "materiality_candidate": 5,
-                "quote": "We are also raising our full year 2026 adjusted operating income\n2\nguidance to a range of $1.275 billion to $1.375 billion",
+                "quote": "We are also raising our full year 2026 adjusted operating income\n2\nguidance to a range of $1.275 billion to $1.375 billion, representing a 26% increase at the midpoint compared with our prior guidance.",
                 "metric": "Adjusted operating income",
                 "period": "FY 2026",
                 "guidance_type": "range",
-                "low": 1.275,
-                "high": 1.375,
-                "unit": "USD_B",
-                "card_id": "c5:official_ir:0c4c1d901b6b86b3e92f8a16#u2",
+                "low": "1.275",
+                "high": "1.375",
+                "unit": "USD_billions",
+                "reported_change": "26% increase at midpoint",
+                "card_id": "c4:official_ir:0c4c1d901b6b86b3e92f8a16#u2",
                 "document_key": "official_ir:0c4c1d901b6b86b3e92f8a16",
                 "source": "official_ir",
                 "provenance": "primary_or_official",
                 "position": 2,
                 "evidence": {
                   "document_key": "official_ir:0c4c1d901b6b86b3e92f8a16",
-                  "quote": "We are also raising our full year 2026 adjusted operating income\n2\nguidance to a range of $1.275 billion to $1.375 billion"
+                  "quote": "We are also raising our full year 2026 adjusted operating income\n2\nguidance to a range of $1.275 billion to $1.375 billion, representing a 26% increase at the midpoint compared with our prior guidance."
                 }
               },
               {
@@ -56727,18 +56523,18 @@
                 "card_type": "guidance",
                 "topic": "guidance",
                 "fact_class": "company_guidance",
-                "statement": "Expecting full year 2026 capital expenditures of $37 billion to $39 billion, raising the low end of the prior range.",
+                "statement": "Expecting full year 2026 capital expenditures of $37 billion to $39 billion.",
                 "materiality_candidate": 4,
                 "quote": "We now expect full year 2026 capital expenditures of $37 billion to $39 billion, raising the low end of our prior guidance range of $35 billion to $39 billion.",
                 "metric": "Capital expenditures",
                 "period": "FY 2026",
                 "guidance_type": "range",
-                "low": 37,
-                "high": 39,
-                "unit": "USD_B",
-                "previous_low": 35,
-                "previous_high": 39,
-                "card_id": "c6:official_ir:0c4c1d901b6b86b3e92f8a16#u2",
+                "low": "37",
+                "high": "39",
+                "unit": "USD_billions",
+                "previous_low": "35",
+                "previous_high": "39",
+                "card_id": "c5:official_ir:0c4c1d901b6b86b3e92f8a16#u2",
                 "document_key": "official_ir:0c4c1d901b6b86b3e92f8a16",
                 "source": "official_ir",
                 "provenance": "primary_or_official",
@@ -56759,10 +56555,10 @@
                 "metric": "Annualized run-rate revenue",
                 "period": "Exit 2026",
                 "guidance_type": "range",
-                "low": 20,
-                "high": 21,
-                "unit": "USD_B",
-                "card_id": "c7:official_ir:0c4c1d901b6b86b3e92f8a16#u2",
+                "low": "20",
+                "high": "21",
+                "unit": "USD_billions",
+                "card_id": "c6:official_ir:0c4c1d901b6b86b3e92f8a16#u2",
                 "document_key": "official_ir:0c4c1d901b6b86b3e92f8a16",
                 "source": "official_ir",
                 "provenance": "primary_or_official",
@@ -56773,43 +56569,37 @@
                 }
               },
               {
-                "unit_id": "official_ir:0c4c1d901b6b86b3e92f8a16#u4",
+                "unit_id": "official_ir:0c4c1d901b6b86b3e92f8a16#u3",
                 "card_type": "fact",
                 "topic": "demand_revenue",
                 "fact_class": "objective_fact",
-                "statement": "CoreWeave reported revenue of $3,661 million for the three months ended September 30, 2026, compared to $1,365 million for the same period in 2025.",
-                "materiality_candidate": 5,
-                "quote": "Revenue\n$\n3,661\n$\n1,365",
-                "metric": "Revenue",
-                "value": "3661",
-                "unit": "USD_millions",
-                "period": "Q3 2026",
-                "comparison_value": "1365",
-                "comparison_period": "Q3 2025",
-                "card_id": "c1:official_ir:0c4c1d901b6b86b3e92f8a16#u4",
+                "statement": "Annualized run-rate revenue (ARR) is calculated by taking revenue from the last month of the quarter multiplied by 12.",
+                "materiality_candidate": 3,
+                "quote": "Annualized run-rate revenue (ARR) is calculated by taking revenue from the last month of the quarter multiplied by 12.",
+                "card_id": "c1:official_ir:0c4c1d901b6b86b3e92f8a16#u3",
                 "document_key": "official_ir:0c4c1d901b6b86b3e92f8a16",
                 "source": "official_ir",
                 "provenance": "primary_or_official",
-                "position": 4,
+                "position": 3,
                 "evidence": {
                   "document_key": "official_ir:0c4c1d901b6b86b3e92f8a16",
-                  "quote": "Revenue\n$\n3,661\n$\n1,365"
+                  "quote": "Annualized run-rate revenue (ARR) is calculated by taking revenue from the last month of the quarter multiplied by 12."
                 }
               },
               {
                 "unit_id": "official_ir:0c4c1d901b6b86b3e92f8a16#u4",
                 "card_type": "fact",
-                "topic": "margin_unit_economics",
+                "topic": "demand_revenue",
                 "fact_class": "objective_fact",
-                "statement": "CoreWeave reported operating income of $207 million for the three months ended September 30, 2026, compared to $52 million for the same period in 2025.",
-                "materiality_candidate": 5,
-                "quote": "Operating income\n207\n52",
-                "metric": "Operating income",
-                "value": "207",
-                "unit": "USD_millions",
+                "statement": "Revenue for the three months ended September 30, 2026 was $3,661 million compared to $1,365 million in the prior year period, and for the nine months ended September 30, 2026 was $8,314 million compared to $3,559 million.",
+                "metric": "Revenue",
+                "value": "3661",
+                "unit": "USD Millions",
                 "period": "Q3 2026",
-                "comparison_value": "52",
+                "comparison_value": "1365",
                 "comparison_period": "Q3 2025",
+                "materiality_candidate": 5,
+                "quote": "Revenue\n$\n3,661\n$\n1,365\n$\n8,314\n$\n3,559",
                 "card_id": "c2:official_ir:0c4c1d901b6b86b3e92f8a16#u4",
                 "document_key": "official_ir:0c4c1d901b6b86b3e92f8a16",
                 "source": "official_ir",
@@ -56817,7 +56607,7 @@
                 "position": 4,
                 "evidence": {
                   "document_key": "official_ir:0c4c1d901b6b86b3e92f8a16",
-                  "quote": "Operating income\n207\n52"
+                  "quote": "Revenue\n$\n3,661\n$\n1,365\n$\n8,314\n$\n3,559"
                 }
               },
               {
@@ -56825,15 +56615,15 @@
                 "card_type": "fact",
                 "topic": "margin_unit_economics",
                 "fact_class": "objective_fact",
-                "statement": "CoreWeave reported a net loss of $709 million for the three months ended September 30, 2026, compared to a net loss of $110 million for the same period in 2025.",
-                "materiality_candidate": 5,
-                "quote": "Net loss\n$\n(709\n)\n$\n(110\n)",
+                "statement": "Net loss for the three months ended September 30, 2026 was $(709) million compared to $(110) million in the prior year period.",
                 "metric": "Net loss",
                 "value": "-709",
-                "unit": "USD_millions",
+                "unit": "USD Millions",
                 "period": "Q3 2026",
                 "comparison_value": "-110",
                 "comparison_period": "Q3 2025",
+                "materiality_candidate": 5,
+                "quote": "Net loss\n$\n(709\n)\n$\n(110\n)\n$\n(2,075\n)\n$\n(715\n)",
                 "card_id": "c3:official_ir:0c4c1d901b6b86b3e92f8a16#u4",
                 "document_key": "official_ir:0c4c1d901b6b86b3e92f8a16",
                 "source": "official_ir",
@@ -56841,7 +56631,7 @@
                 "position": 4,
                 "evidence": {
                   "document_key": "official_ir:0c4c1d901b6b86b3e92f8a16",
-                  "quote": "Net loss\n$\n(709\n)\n$\n(110\n)"
+                  "quote": "Net loss\n$\n(709\n)\n$\n(110\n)\n$\n(2,075\n)\n$\n(715\n)"
                 }
               },
               {
@@ -56849,15 +56639,14 @@
                 "card_type": "fact",
                 "topic": "cash_capex",
                 "fact_class": "objective_fact",
-                "statement": "Cash and cash equivalents was $4,122 million as of September 30, 2026, compared to $3,127 million as of December 31, 2025.",
-                "materiality_candidate": 3,
-                "quote": "Cash and cash equivalents\n$\n4,122\n$\n3,127",
-                "metric": "Cash and cash equivalents",
-                "value": "4122",
-                "unit": "USD Millions",
-                "period": "Q3 2026",
-                "comparison_value": "3127",
-                "comparison_period": "FY 2025",
+                "statement": "Net cash provided by operating activities was $1,975 million for the three months ended September 30, 2026.",
+                "materiality_candidate": 4,
+                "quote": "Net cash provided by operating activities\n$\n1,975\n$\n1,689\n$\n5,638\n$\n1,499",
+                "metric": "net_cash_provided_by_operating_activities",
+                "value": "1975",
+                "unit": "USD_millions",
+                "period": "Q3_2026",
+                "metric_type": "operating_cash_flow",
                 "card_id": "c1:official_ir:0c4c1d901b6b86b3e92f8a16#u5",
                 "document_key": "official_ir:0c4c1d901b6b86b3e92f8a16",
                 "source": "official_ir",
@@ -56865,7 +56654,7 @@
                 "position": 5,
                 "evidence": {
                   "document_key": "official_ir:0c4c1d901b6b86b3e92f8a16",
-                  "quote": "Cash and cash equivalents\n$\n4,122\n$\n3,127"
+                  "quote": "Net cash provided by operating activities\n$\n1,975\n$\n1,689\n$\n5,638\n$\n1,499"
                 }
               },
               {
@@ -56873,16 +56662,14 @@
                 "card_type": "fact",
                 "topic": "cash_capex",
                 "fact_class": "objective_fact",
-                "statement": "Net cash provided by operating activities was $1,975 million for the three months ended September 30, 2026, compared to $1,689 million for the three months ended September 30, 2025.",
+                "statement": "Purchases of property and equipment, including capitalized internal-use software were $9,441 million for the three months ended September 30, 2026.",
                 "materiality_candidate": 4,
-                "quote": "Net cash provided by operating activities\n$\n1,975\n$\n1,689",
-                "metric": "Net cash provided by operating activities",
-                "value": "1975",
-                "unit": "USD Millions",
-                "period": "Q3 2026",
-                "comparison_value": "1689",
-                "comparison_period": "Q3 2025",
-                "metric_type": "operating_cash_flow",
+                "quote": "Purchases of property and equipment, including capitalized internal-use software\n(\n9,441\n)\n(\n3,279\n)\n(\n23,558\n)\n(\n6,249\n)",
+                "metric": "purchases_of_property_and_equipment",
+                "value": "-9441",
+                "unit": "USD_millions",
+                "period": "Q3_2026",
+                "metric_type": "capex",
                 "card_id": "c2:official_ir:0c4c1d901b6b86b3e92f8a16#u5",
                 "document_key": "official_ir:0c4c1d901b6b86b3e92f8a16",
                 "source": "official_ir",
@@ -56890,32 +56677,7 @@
                 "position": 5,
                 "evidence": {
                   "document_key": "official_ir:0c4c1d901b6b86b3e92f8a16",
-                  "quote": "Net cash provided by operating activities\n$\n1,975\n$\n1,689"
-                }
-              },
-              {
-                "unit_id": "official_ir:0c4c1d901b6b86b3e92f8a16#u5",
-                "card_type": "fact",
-                "topic": "cash_capex",
-                "fact_class": "objective_fact",
-                "statement": "Purchases of property and equipment, including capitalized internal-use software, were $9,441 million for the three months ended September 30, 2026, compared to $3,279 million for the three months ended September 30, 2025.",
-                "materiality_candidate": 4,
-                "quote": "Purchases of property and equipment, including capitalized internal-use software\n(9,441\n)\n(3,279\n)",
-                "metric": "Purchases of property and equipment, including capitalized internal-use software",
-                "value": "-9441",
-                "unit": "USD Millions",
-                "period": "Q3 2026",
-                "comparison_value": "-3279",
-                "comparison_period": "Q3 2025",
-                "metric_type": "capex",
-                "card_id": "c3:official_ir:0c4c1d901b6b86b3e92f8a16#u5",
-                "document_key": "official_ir:0c4c1d901b6b86b3e92f8a16",
-                "source": "official_ir",
-                "provenance": "primary_or_official",
-                "position": 5,
-                "evidence": {
-                  "document_key": "official_ir:0c4c1d901b6b86b3e92f8a16",
-                  "quote": "Purchases of property and equipment, including capitalized internal-use software\n(9,441\n)\n(3,279\n)"
+                  "quote": "Purchases of property and equipment, including capitalized internal-use software\n(\n9,441\n)\n(\n3,279\n)\n(\n23,558\n)\n(\n6,249\n)"
                 }
               },
               {
@@ -56923,15 +56685,35 @@
                 "card_type": "fact",
                 "topic": "margin_unit_economics",
                 "fact_class": "objective_fact",
-                "statement": "Adjusted EBITDA was $2,256 million for the three months ended September 30, 2026, compared to $838 million for the three months ended September 30, 2025.",
+                "statement": "Adjusted EBITDA was $2,256 million for the three months ended September 30, 2026.",
                 "materiality_candidate": 5,
-                "quote": "Adjusted EBITDA\n$\n2,256\n$\n838",
-                "metric": "Adjusted EBITDA",
+                "quote": "Adjusted EBITDA\n$\n2,256\n$\n838\n$\n4,923\n$\n2,197",
+                "metric": "adjusted_ebitda",
                 "value": "2256",
-                "unit": "USD Millions",
-                "period": "Q3 2026",
-                "comparison_value": "838",
-                "comparison_period": "Q3 2025",
+                "unit": "USD_millions",
+                "period": "Q3_2026",
+                "card_id": "c3:official_ir:0c4c1d901b6b86b3e92f8a16#u6",
+                "document_key": "official_ir:0c4c1d901b6b86b3e92f8a16",
+                "source": "official_ir",
+                "provenance": "primary_or_official",
+                "position": 6,
+                "evidence": {
+                  "document_key": "official_ir:0c4c1d901b6b86b3e92f8a16",
+                  "quote": "Adjusted EBITDA\n$\n2,256\n$\n838\n$\n4,923\n$\n2,197"
+                }
+              },
+              {
+                "unit_id": "official_ir:0c4c1d901b6b86b3e92f8a16#u6",
+                "card_type": "fact",
+                "topic": "demand_revenue",
+                "fact_class": "objective_fact",
+                "statement": "Revenue was $3,661 million for the three months ended September 30, 2026.",
+                "materiality_candidate": 5,
+                "quote": "Revenue\n$\n3,661\n$\n1,365\n$\n8,314\n$\n3,559",
+                "metric": "revenue",
+                "value": "3661",
+                "unit": "USD_millions",
+                "period": "Q3_2026",
                 "card_id": "c4:official_ir:0c4c1d901b6b86b3e92f8a16#u6",
                 "document_key": "official_ir:0c4c1d901b6b86b3e92f8a16",
                 "source": "official_ir",
@@ -56939,79 +56721,7 @@
                 "position": 6,
                 "evidence": {
                   "document_key": "official_ir:0c4c1d901b6b86b3e92f8a16",
-                  "quote": "Adjusted EBITDA\n$\n2,256\n$\n838"
-                }
-              },
-              {
-                "unit_id": "official_ir:0c4c1d901b6b86b3e92f8a16#u6",
-                "card_type": "fact",
-                "topic": "demand_revenue",
-                "fact_class": "objective_fact",
-                "statement": "Revenue was $3,661 million for the three months ended September 30, 2026, compared to $1,365 million for the three months ended September 30, 2025.",
-                "materiality_candidate": 5,
-                "quote": "Revenue\n$\n3,661\n$\n1,365",
-                "metric": "Revenue",
-                "value": "3661",
-                "unit": "USD Millions",
-                "period": "Q3 2026",
-                "comparison_value": "1365",
-                "comparison_period": "Q3 2025",
-                "card_id": "c5:official_ir:0c4c1d901b6b86b3e92f8a16#u6",
-                "document_key": "official_ir:0c4c1d901b6b86b3e92f8a16",
-                "source": "official_ir",
-                "provenance": "primary_or_official",
-                "position": 6,
-                "evidence": {
-                  "document_key": "official_ir:0c4c1d901b6b86b3e92f8a16",
-                  "quote": "Revenue\n$\n3,661\n$\n1,365"
-                }
-              },
-              {
-                "unit_id": "official_ir:0c4c1d901b6b86b3e92f8a16#u6",
-                "card_type": "fact",
-                "topic": "margin_unit_economics",
-                "fact_class": "objective_fact",
-                "statement": "Adjusted EBITDA margin was 62% for the three months ended September 30, 2026, compared to 61% for the three months ended September 30, 2025.",
-                "materiality_candidate": 4,
-                "quote": "Adjusted EBITDA margin\n62\n%\n61\n%",
-                "metric": "Adjusted EBITDA margin",
-                "value": "62",
-                "unit": "percent",
-                "period": "Q3 2026",
-                "comparison_value": "61",
-                "comparison_period": "Q3 2025",
-                "card_id": "c6:official_ir:0c4c1d901b6b86b3e92f8a16#u6",
-                "document_key": "official_ir:0c4c1d901b6b86b3e92f8a16",
-                "source": "official_ir",
-                "provenance": "primary_or_official",
-                "position": 6,
-                "evidence": {
-                  "document_key": "official_ir:0c4c1d901b6b86b3e92f8a16",
-                  "quote": "Adjusted EBITDA margin\n62\n%\n61\n%"
-                }
-              },
-              {
-                "unit_id": "official_ir:0c4c1d901b6b86b3e92f8a16#u6",
-                "card_type": "fact",
-                "topic": "margin_unit_economics",
-                "fact_class": "objective_fact",
-                "statement": "Adjusted operating income was $379 million for the three months ended September 30, 2026, compared to $217 million for the three months ended September 30, 2025.",
-                "materiality_candidate": 4,
-                "quote": "Adjusted operating income\n$\n379\n$\n217",
-                "metric": "Adjusted operating income",
-                "value": "379",
-                "unit": "USD Millions",
-                "period": "Q3 2026",
-                "comparison_value": "217",
-                "comparison_period": "Q3 2025",
-                "card_id": "c7:official_ir:0c4c1d901b6b86b3e92f8a16#u6",
-                "document_key": "official_ir:0c4c1d901b6b86b3e92f8a16",
-                "source": "official_ir",
-                "provenance": "primary_or_official",
-                "position": 6,
-                "evidence": {
-                  "document_key": "official_ir:0c4c1d901b6b86b3e92f8a16",
-                  "quote": "Adjusted operating income\n$\n379\n$\n217"
+                  "quote": "Revenue\n$\n3,661\n$\n1,365\n$\n8,314\n$\n3,559"
                 }
               },
               {
@@ -57019,12 +56729,12 @@
                 "card_type": "fact",
                 "topic": "demand_revenue",
                 "fact_class": "objective_fact",
-                "statement": "Net loss and revenue for Q3 2026 and comparative periods.",
+                "statement": "Revenue was $1,365 million for Q3 2026.",
                 "materiality_candidate": 3,
-                "quote": "Net loss\n$\n(709\n)\n$\n(110\n)\n$\n(2,075\n)\n$\n(715\n)\nStock-based compensation\n160\n144\n478\n473\nLoss on extinguishment of debt\n(1)\n—\n14\n—\n25\nAcquisition related costs\n(2)\n—\n11\n2\n47\nAmortization of acquired intangibles\n(3)\n12\n10\n34\n16\n(Gain) loss on fair value adjustments\n(4)\n—\n—\n—\n(27\n)\nOther adjustments\n(5)\n(11\n)\n(12\n)\n(120\n)\n(23\n)\nIncome tax, inclusive of the tax effect of the above adjustments\n(6)\n19\n(99\n)\n(4\n)\n(117\n)\nAdjusted net loss\n$\n(529\n)\n$\n(41\n)\n$\n(1,685\n)\n$\n(321\n)\nRevenue\n$\n3,661\n$\n1,365\n$\n8,314\n$\n3,559",
+                "quote": "Revenue\n$\n3,661\n$\n1,365",
                 "metric": "Revenue",
-                "value": "3,661",
-                "unit": "USD $M",
+                "value": "1365",
+                "unit": "USD",
                 "period": "Q3 2026",
                 "card_id": "c1:official_ir:0c4c1d901b6b86b3e92f8a16#u7",
                 "document_key": "official_ir:0c4c1d901b6b86b3e92f8a16",
@@ -57033,80 +56743,67 @@
                 "position": 7,
                 "evidence": {
                   "document_key": "official_ir:0c4c1d901b6b86b3e92f8a16",
-                  "quote": "Net loss\n$\n(709\n)\n$\n(110\n)\n$\n(2,075\n)\n$\n(715\n)\nStock-based compensation\n160\n144\n478\n473\nLoss on extinguishment of debt\n(1)\n—\n14\n—\n25\nAcquisition related costs\n(2)\n—\n11\n2\n47\nAmortization of acquired intangibles\n(3)\n12\n10\n34\n16\n(Gain) loss on fair value adjustments\n(4)\n—\n—\n—\n(27\n)\nOther adjustments\n(5)\n(11\n)\n(12\n)\n(120\n)\n(23\n)\nIncome tax, inclusive of the tax effect of the above adjustments\n(6)\n19\n(99\n)\n(4\n)\n(117\n)\nAdjusted net loss\n$\n(529\n)\n$\n(41\n)\n$\n(1,685\n)\n$\n(321\n)\nRevenue\n$\n3,661\n$\n1,365\n$\n8,314\n$\n3,559"
+                  "quote": "Revenue\n$\n3,661\n$\n1,365"
                 }
               }
             ],
             "facts": [
               {
-                "metric": "Revenue",
-                "value": "1,141",
+                "metric": "Cash and Cash Equivalents",
+                "value": "4,122",
                 "unit": "USD",
-                "period": "Q3 2026",
+                "period": null,
                 "comparison_value": null,
                 "comparison_period": null,
                 "reported_change": null,
                 "evidence": {
                   "document_key": "sec_edgar:0001769628-26-000465:crwv-20260930.htm",
-                  "quote": "Revenue from contract with customer excluding assessed tax | $ 1,141"
+                  "quote": "us-gaap:CashAndCashEquivalentsAtCarryingValue"
+                }
+              },
+              {
+                "metric": "Revenue",
+                "value": "3,661",
+                "unit": "USD",
+                "period": null,
+                "comparison_value": null,
+                "comparison_period": null,
+                "reported_change": null,
+                "evidence": {
+                  "document_key": "sec_edgar:0001769628-26-000465:crwv-20260930.htm",
+                  "quote": "Revenue\n$\n3,661\n$\n1,137\n$\n8,879\n$\n2,207"
                 }
               },
               {
                 "metric": "Operating Income",
-                "value": "116",
+                "value": "-207",
                 "unit": "USD",
-                "period": "Q3 2026",
+                "period": null,
                 "comparison_value": null,
                 "comparison_period": null,
                 "reported_change": null,
                 "evidence": {
                   "document_key": "sec_edgar:0001769628-26-000465:crwv-20260930.htm",
-                  "quote": "Operating income | 116"
-                }
-              },
-              {
-                "metric": "Net Income",
-                "value": "24",
-                "unit": "USD",
-                "period": "Q3 2026",
-                "comparison_value": null,
-                "comparison_period": null,
-                "reported_change": null,
-                "evidence": {
-                  "document_key": "sec_edgar:0001769628-26-000465:crwv-20260930.htm",
-                  "quote": "Net income | 24"
+                  "quote": "Operating income (loss)\n1,472\n(207\n)\n3,465\n(1,080\n)"
                 }
               },
               {
                 "metric": "Revenue",
-                "value": 3661,
-                "unit": "USD_M",
+                "value": "3661",
+                "unit": "USD_millions",
                 "period": "Q3 2026",
-                "comparison_value": 1365,
+                "comparison_value": "1365",
                 "comparison_period": "Q3 2025",
-                "reported_change": null,
+                "reported_change": "168.2%",
                 "evidence": {
                   "document_key": "official_ir:0c4c1d901b6b86b3e92f8a16",
                   "quote": "Revenue\n$\n3,661\n$\n1,365"
                 }
               },
               {
-                "metric": "Operating income",
-                "value": 207,
-                "unit": "USD_M",
-                "period": "Q3 2026",
-                "comparison_value": 52,
-                "comparison_period": "Q3 2025",
-                "reported_change": null,
-                "evidence": {
-                  "document_key": "official_ir:0c4c1d901b6b86b3e92f8a16",
-                  "quote": "Operating income\n$\n207\n$\n52\nOperating income margin\n6\n%\n4\n%"
-                }
-              },
-              {
                 "metric": "Revenue backlog",
-                "value": 132.5,
-                "unit": "USD_B",
+                "value": "132.5",
+                "unit": "USD_billions",
                 "period": "Q3 2026",
                 "comparison_value": null,
                 "comparison_period": null,
@@ -57119,144 +56816,92 @@
               {
                 "metric": "Revenue",
                 "value": "3661",
-                "unit": "USD_millions",
+                "unit": "USD Millions",
                 "period": "Q3 2026",
                 "comparison_value": "1365",
                 "comparison_period": "Q3 2025",
                 "reported_change": null,
                 "evidence": {
                   "document_key": "official_ir:0c4c1d901b6b86b3e92f8a16",
-                  "quote": "Revenue\n$\n3,661\n$\n1,365"
-                }
-              },
-              {
-                "metric": "Operating income",
-                "value": "207",
-                "unit": "USD_millions",
-                "period": "Q3 2026",
-                "comparison_value": "52",
-                "comparison_period": "Q3 2025",
-                "reported_change": null,
-                "evidence": {
-                  "document_key": "official_ir:0c4c1d901b6b86b3e92f8a16",
-                  "quote": "Operating income\n207\n52"
+                  "quote": "Revenue\n$\n3,661\n$\n1,365\n$\n8,314\n$\n3,559"
                 }
               },
               {
                 "metric": "Net loss",
                 "value": "-709",
-                "unit": "USD_millions",
+                "unit": "USD Millions",
                 "period": "Q3 2026",
                 "comparison_value": "-110",
                 "comparison_period": "Q3 2025",
                 "reported_change": null,
                 "evidence": {
                   "document_key": "official_ir:0c4c1d901b6b86b3e92f8a16",
-                  "quote": "Net loss\n$\n(709\n)\n$\n(110\n)"
+                  "quote": "Net loss\n$\n(709\n)\n$\n(110\n)\n$\n(2,075\n)\n$\n(715\n)"
                 }
               },
               {
-                "metric": "Cash and cash equivalents",
-                "value": "4122",
-                "unit": "USD Millions",
-                "period": "Q3 2026",
-                "comparison_value": "3127",
-                "comparison_period": "FY 2025",
-                "reported_change": null,
-                "evidence": {
-                  "document_key": "official_ir:0c4c1d901b6b86b3e92f8a16",
-                  "quote": "Cash and cash equivalents\n$\n4,122\n$\n3,127"
-                }
-              },
-              {
-                "metric": "Net cash provided by operating activities",
+                "metric": "net_cash_provided_by_operating_activities",
                 "value": "1975",
-                "unit": "USD Millions",
-                "period": "Q3 2026",
-                "comparison_value": "1689",
-                "comparison_period": "Q3 2025",
+                "unit": "USD_millions",
+                "period": "Q3_2026",
+                "comparison_value": null,
+                "comparison_period": null,
                 "reported_change": null,
                 "evidence": {
                   "document_key": "official_ir:0c4c1d901b6b86b3e92f8a16",
-                  "quote": "Net cash provided by operating activities\n$\n1,975\n$\n1,689"
+                  "quote": "Net cash provided by operating activities\n$\n1,975\n$\n1,689\n$\n5,638\n$\n1,499"
                 }
               },
               {
-                "metric": "Purchases of property and equipment, including capitalized internal-use software",
+                "metric": "purchases_of_property_and_equipment",
                 "value": "-9441",
-                "unit": "USD Millions",
-                "period": "Q3 2026",
-                "comparison_value": "-3279",
-                "comparison_period": "Q3 2025",
+                "unit": "USD_millions",
+                "period": "Q3_2026",
+                "comparison_value": null,
+                "comparison_period": null,
                 "reported_change": null,
                 "evidence": {
                   "document_key": "official_ir:0c4c1d901b6b86b3e92f8a16",
-                  "quote": "Purchases of property and equipment, including capitalized internal-use software\n(9,441\n)\n(3,279\n)"
+                  "quote": "Purchases of property and equipment, including capitalized internal-use software\n(\n9,441\n)\n(\n3,279\n)\n(\n23,558\n)\n(\n6,249\n)"
                 }
               },
               {
-                "metric": "Adjusted EBITDA",
+                "metric": "adjusted_ebitda",
                 "value": "2256",
-                "unit": "USD Millions",
-                "period": "Q3 2026",
-                "comparison_value": "838",
-                "comparison_period": "Q3 2025",
+                "unit": "USD_millions",
+                "period": "Q3_2026",
+                "comparison_value": null,
+                "comparison_period": null,
                 "reported_change": null,
                 "evidence": {
                   "document_key": "official_ir:0c4c1d901b6b86b3e92f8a16",
-                  "quote": "Adjusted EBITDA\n$\n2,256\n$\n838"
+                  "quote": "Adjusted EBITDA\n$\n2,256\n$\n838\n$\n4,923\n$\n2,197"
                 }
               },
               {
-                "metric": "Revenue",
+                "metric": "revenue",
                 "value": "3661",
-                "unit": "USD Millions",
-                "period": "Q3 2026",
-                "comparison_value": "1365",
-                "comparison_period": "Q3 2025",
+                "unit": "USD_millions",
+                "period": "Q3_2026",
+                "comparison_value": null,
+                "comparison_period": null,
                 "reported_change": null,
                 "evidence": {
                   "document_key": "official_ir:0c4c1d901b6b86b3e92f8a16",
-                  "quote": "Revenue\n$\n3,661\n$\n1,365"
-                }
-              },
-              {
-                "metric": "Adjusted EBITDA margin",
-                "value": "62",
-                "unit": "percent",
-                "period": "Q3 2026",
-                "comparison_value": "61",
-                "comparison_period": "Q3 2025",
-                "reported_change": null,
-                "evidence": {
-                  "document_key": "official_ir:0c4c1d901b6b86b3e92f8a16",
-                  "quote": "Adjusted EBITDA margin\n62\n%\n61\n%"
-                }
-              },
-              {
-                "metric": "Adjusted operating income",
-                "value": "379",
-                "unit": "USD Millions",
-                "period": "Q3 2026",
-                "comparison_value": "217",
-                "comparison_period": "Q3 2025",
-                "reported_change": null,
-                "evidence": {
-                  "document_key": "official_ir:0c4c1d901b6b86b3e92f8a16",
-                  "quote": "Adjusted operating income\n$\n379\n$\n217"
+                  "quote": "Revenue\n$\n3,661\n$\n1,365\n$\n8,314\n$\n3,559"
                 }
               },
               {
                 "metric": "Revenue",
-                "value": "3,661",
-                "unit": "USD $M",
+                "value": "1365",
+                "unit": "USD",
                 "period": "Q3 2026",
                 "comparison_value": null,
                 "comparison_period": null,
                 "reported_change": null,
                 "evidence": {
                   "document_key": "official_ir:0c4c1d901b6b86b3e92f8a16",
-                  "quote": "Net loss\n$\n(709\n)\n$\n(110\n)\n$\n(2,075\n)\n$\n(715\n)\nStock-based compensation\n160\n144\n478\n473\nLoss on extinguishment of debt\n(1)\n—\n14\n—\n25\nAcquisition related costs\n(2)\n—\n11\n2\n47\nAmortization of acquired intangibles\n(3)\n12\n10\n34\n16\n(Gain) loss on fair value adjustments\n(4)\n—\n—\n—\n(27\n)\nOther adjustments\n(5)\n(11\n)\n(12\n)\n(120\n)\n(23\n)\nIncome tax, inclusive of the tax effect of the above adjustments\n(6)\n19\n(99\n)\n(4\n)\n(117\n)\nAdjusted net loss\n$\n(529\n)\n$\n(41\n)\n$\n(1,685\n)\n$\n(321\n)\nRevenue\n$\n3,661\n$\n1,365\n$\n8,314\n$\n3,559"
+                  "quote": "Revenue\n$\n3,661\n$\n1,365"
                 }
               }
             ],
@@ -57266,10 +56911,10 @@
                 "period": "FY 2026",
                 "guidance_type": "range",
                 "value": null,
-                "low": 13.0,
+                "low": "13.0",
                 "midpoint": null,
-                "high": 13.3,
-                "unit": "USD_B",
+                "high": "13.3",
+                "unit": "USD_billions",
                 "previous_low": null,
                 "previous_midpoint": null,
                 "previous_high": null,
@@ -57284,17 +56929,17 @@
                 "period": "FY 2026",
                 "guidance_type": "range",
                 "value": null,
-                "low": 1.275,
+                "low": "1.275",
                 "midpoint": null,
-                "high": 1.375,
-                "unit": "USD_B",
+                "high": "1.375",
+                "unit": "USD_billions",
                 "previous_low": null,
                 "previous_midpoint": null,
                 "previous_high": null,
-                "change": null,
+                "change": "26% increase at midpoint",
                 "evidence": {
                   "document_key": "official_ir:0c4c1d901b6b86b3e92f8a16",
-                  "quote": "We are also raising our full year 2026 adjusted operating income\n2\nguidance to a range of $1.275 billion to $1.375 billion"
+                  "quote": "We are also raising our full year 2026 adjusted operating income\n2\nguidance to a range of $1.275 billion to $1.375 billion, representing a 26% increase at the midpoint compared with our prior guidance."
                 }
               },
               {
@@ -57302,13 +56947,13 @@
                 "period": "FY 2026",
                 "guidance_type": "range",
                 "value": null,
-                "low": 37,
+                "low": "37",
                 "midpoint": null,
-                "high": 39,
-                "unit": "USD_B",
-                "previous_low": 35,
+                "high": "39",
+                "unit": "USD_billions",
+                "previous_low": "35",
                 "previous_midpoint": null,
-                "previous_high": 39,
+                "previous_high": "39",
                 "change": null,
                 "evidence": {
                   "document_key": "official_ir:0c4c1d901b6b86b3e92f8a16",
@@ -57320,10 +56965,10 @@
                 "period": "Exit 2026",
                 "guidance_type": "range",
                 "value": null,
-                "low": 20,
+                "low": "20",
                 "midpoint": null,
-                "high": 21,
-                "unit": "USD_B",
+                "high": "21",
+                "unit": "USD_billions",
                 "previous_low": null,
                 "previous_midpoint": null,
                 "previous_high": null,
@@ -57336,46 +56981,46 @@
             ],
             "cash_flow_and_capex": [
               {
-                "metric": "Cash and cash equivalents",
-                "value": "4122",
-                "unit": "USD Millions",
-                "period": "Q3 2026",
-                "comparison_value": "3127",
-                "comparison_period": "FY 2025",
+                "metric": "Cash and Cash Equivalents",
+                "value": "4,122",
+                "unit": "USD",
+                "period": null,
+                "comparison_value": null,
+                "comparison_period": null,
                 "reported_change": null,
                 "evidence": {
-                  "document_key": "official_ir:0c4c1d901b6b86b3e92f8a16",
-                  "quote": "Cash and cash equivalents\n$\n4,122\n$\n3,127"
+                  "document_key": "sec_edgar:0001769628-26-000465:crwv-20260930.htm",
+                  "quote": "us-gaap:CashAndCashEquivalentsAtCarryingValue"
                 },
                 "metric_type": "other",
                 "reconciliation": []
               },
               {
-                "metric": "Net cash provided by operating activities",
+                "metric": "net_cash_provided_by_operating_activities",
                 "value": "1975",
-                "unit": "USD Millions",
-                "period": "Q3 2026",
-                "comparison_value": "1689",
-                "comparison_period": "Q3 2025",
+                "unit": "USD_millions",
+                "period": "Q3_2026",
+                "comparison_value": null,
+                "comparison_period": null,
                 "reported_change": null,
                 "evidence": {
                   "document_key": "official_ir:0c4c1d901b6b86b3e92f8a16",
-                  "quote": "Net cash provided by operating activities\n$\n1,975\n$\n1,689"
+                  "quote": "Net cash provided by operating activities\n$\n1,975\n$\n1,689\n$\n5,638\n$\n1,499"
                 },
                 "metric_type": "operating_cash_flow",
                 "reconciliation": []
               },
               {
-                "metric": "Purchases of property and equipment, including capitalized internal-use software",
+                "metric": "purchases_of_property_and_equipment",
                 "value": "-9441",
-                "unit": "USD Millions",
-                "period": "Q3 2026",
-                "comparison_value": "-3279",
-                "comparison_period": "Q3 2025",
+                "unit": "USD_millions",
+                "period": "Q3_2026",
+                "comparison_value": null,
+                "comparison_period": null,
                 "reported_change": null,
                 "evidence": {
                   "document_key": "official_ir:0c4c1d901b6b86b3e92f8a16",
-                  "quote": "Purchases of property and equipment, including capitalized internal-use software\n(9,441\n)\n(3,279\n)"
+                  "quote": "Purchases of property and equipment, including capitalized internal-use software\n(\n9,441\n)\n(\n3,279\n)\n(\n23,558\n)\n(\n6,249\n)"
                 },
                 "metric_type": "capex",
                 "reconciliation": []
@@ -57384,8 +57029,8 @@
             "qa": [],
             "market_consensus": [],
             "quote_validation_issues": [
-              "facts.cards[0]:quote_not_found_in_sec_edgar:0001769628-26-000465:crwv-20260930.htm",
-              "facts.cards[1]:quote_not_found_in_sec_edgar:0001769628-26-000465:crwv-20260930.htm"
+              "facts.cards[1]:quote_not_found_in_sec_edgar:0001769628-26-000465:crwv-20260930.htm",
+              "facts.cards[2]:quote_not_found_in_sec_edgar:0001769628-26-000465:crwv-20260930.htm"
             ],
             "extraction_batch_count": 8,
             "collection_status": {
@@ -57455,65 +57100,163 @@
           "payload": {
             "investment_thesis": [
               {
-                "signal": "核心營收與營運現金流高速擴張，但 Capex 大幅增加導致營運槓桿與資金消耗成為核心矛盾",
-                "why_it_matters": "公司營收達 $3,661M（同比增長 168%），全年初步及年化 run-rate 指引大幅上調；然而 Q3 Capex 達到 $9,441M，全年 Capex 上調至 $37B-$39B，顯示營運資本強度極高，獲利轉化仍受折舊與融資成本壓制。",
+                "signal": "營收與 ARR 雙雙強勁大幅下調/調升指引，但 Capex 大幅擴增與淨虧損擴大反映資本密集度極高",
+                "why_it_matters": "CRWV 在算力基礎設施的需求展現極強的頂線成長動能，但擴產資本支出持續暴增，自由現金流負擔沉重，市場將評估其長期的 Unit Economics 與折舊對獲利能力的壓抑程度。",
                 "fact_basis": [
-                  "Q3 2026 revenue was $3,661 million compared to $1,365 million in Q3 2025.",
-                  "Revenue backlog was approximately $132.5 billion as of September 30, 2026.",
-                  "Purchases of property and equipment, including capitalized internal-use software, were $9,441 million for Q3 2026.",
-                  "Full year 2026 capital expenditures guidance raised to $37 billion to $39 billion."
+                  "Q3 2026 營收達 $3,661M（同比增長 168.2%）",
+                  "在手訂單 (Revenue backlog) 達 $132.5B",
+                  "上調 2026 全年營收指引至 $13.0B-$13.3B，ARR 退出指引上調至 $20B-$21B",
+                  "Q3 資本支出 (Purchases of property and equipment) 達 $9,441M，營運現金流僅 $1,975M"
                 ],
-                "inference": "龐大的 Backlog（$132.5B）提供短期營收可見度，但資本支出擴張速度遠超經營現金流（Q3 經營現金流 $1,975M），未來 1–3 年的自由現金流（FCF）與終端 Earnings Power 將高度取決於產能利用率與單位經濟效益是否維持。",
+                "inference": "管理層透過加速資本支出（全年 Capex 指引下限調升至 $37B-$39B）以搶佔算力市占並轉化為 Backlog，但本季淨虧損擴大至 $(709)M，顯示折舊與融資成本大幅上升，Earnings Power 的實現高度仰賴未來產能上線後的營運槓桿與長期客戶續約率。",
                 "confidence": "high"
               }
             ],
             "earnings_power_bridge": {
               "revenue_demand": [
-                "Q3 營收達 $3,661M（去年同期 $1,365M）。",
-                "截至 2026 年 9 月 30 日，合約 Backlog 達 $132.5B。",
-                "全年營收指引上調至 $13.0B 至 $13.3B；年化 exit run-rate 指引上調至 $20B 至 $21B。"
+                "Q3 2026 營收為 $3,661M，相比去年同期的 $1,365M 同比增長 168.2%。",
+                "截至 2026 年 9 月 30 日，在手合約 backlog 達到 $132.5B，提供極高的中長期營收可見度。"
               ],
               "margin_unit_economics": [
-                "Q3 GAAP 營業利潤為 $207M（營業利潤率 6%），GAAP 淨虧損為 $709M。",
-                "Q3 Adjusted EBITDA 為 $2,256M（Margin 62%）；Adjusted Operating Income 為 $379M。",
-                "全年 Adjusted Operating Income 指引上調至 $1.275B 至 $1.375B。"
+                "Q3 Adjusted EBITDA 達 $2,256M，調整後營運利潤 (Adjusted operating income) 全年指引上調 26%（以中點計）至 $1.275B-$1.375B。",
+                "然而 Q3 淨虧損由去年同期的 $(110)M 擴大至 $(709)M，主要受規模擴張帶來的折舊、利息費用及營運成本增加影響。"
               ],
               "cash_capital_intensity": [
-                "Q3 營運活動現金流為 $1,975M（去年同期 $1,689M）。",
-                "Q3 Purchases of property and equipment 達 $9,441M（去年同期 $3,279M）。",
-                "截至 Q3 底現金與現金等價物為 $4,122M（2025 年底為 $3,127M）。"
+                "Q3 營運活動現金流為 $1,975M（高於去年同期的 $1,689M），但當季 Capex 達到 $9,441M，自由現金流持續大幅為負。",
+                "截至 Q3 賬上現金及現金等價物為 $4,122M。全年 Capex 指引下限調升，區間調整為 $37B 至 $39B（原為 $35B 至 $39B），顯示短期資本密集度居高不下。"
               ]
             },
             "guidance_assessment": [
-              "FY 2026 全年營收指引：上調至 $13.0B 至 $13.3B。",
-              "FY 2026 全年 Adjusted Operating Income 指引：上調至 $1.275B 至 $1.375B。",
-              "FY 2026 Exit 年化 Run-rate 營收指引：上調至 $20B 至 $21B。",
-              "FY 2026 全年 Capex 指引：由原先的 $35B 至 $39B，上調下限至 $37B 至 $39B。",
+              "調升 FY2026 全年營收指引至 $13.0B 至 $13.3B。",
+              "調升 FY2026 全年 Adjusted Operating Income 指引至 $1.275B 至 $1.375B（中點較前次指引增長 26%）。",
+              "調升 2026 年底出場之 Annualized Run-rate Revenue (ARR) 指引至 $20B 至 $21B。",
+              "調升 FY2026 全年 Capex 指引下限，新區間為 $37B 至 $39B（前次指引為 $35B 至 $39B）。",
               "外部市場共識未納入，本報告不判定 Beat/Miss。"
             ],
             "demand_quality": [
-              "截至 2026 年 9 月 30 日合約 Backlog 為 $132.5B，顯示長期訂單可見度維持。",
-              "數據庫中未提供客戶總數、大客戶群體（large-customer cohorts）、NRR 或具體客戶集中度數據，無法單獨判定廣度（breadth）與擴展質量（expansion quality）。"
+              "在手訂單 Backlog 達到 $132.5B，顯示整體算力需求持續強勁。",
+              "由於目前數據集未包含客戶總數、大客戶留存率、NRR 或前幾大客戶集中度之數據，無法直接判定客戶擴展係由新客戶驅動或既有客戶加購，亦無法評估客戶集中度風險。"
             ],
             "qa_readthrough": [],
             "competitive_value_chain": [
-              "數據庫中缺乏針對產品定價權、客戶轉換成本、市場市佔率消長或價值鏈分配的直接結構化證據，無法判定護城河（moat）或競爭控制點。"
+              "強勁的營收成長與高額 Backlog 證實公司在算力託管/雲端基礎設施擴張階段具備極高的拿單能力，但現有證據不足以直接驗證其具備轉化成本或定價權等長期護城河 (Moat)。"
             ],
             "risks_and_disconfirming_evidence": [
-              "資本支出過度擴張風險：Q3 Capex 達 $9,441M，全年 Capex 達 $37B-$39B，若營收轉化放緩將面臨龐大折舊與利息負擔。",
-              "GAAP 獲利能力壓制：儘管 Adjusted EBITDA Margin 達 62%，Q3 GAAP 淨虧損仍擴大至 $709M（去年同期虧損 $110M），反映股權獎勵與折舊負擔仍高。",
-              "反證指標：未來數季合約 Backlog 若出現停滯或下滑，或 Capex 指引增長超過年化營收 run-rate 的增長速度。"
+              "自由現金流嚴重消耗：Q3 單季 Capex 高達 $9,441M，遠超營運現金流 $1,975M，需密切關注未來融資管道與資本結構壓力。",
+              "淨虧損擴大：Q3 淨虧損達到 $(709)M，若未來算力租用價格下行或設備處置/折舊加速，可能進一步延後扭虧為盈的時間點。",
+              "可驗證反證指標：若未來季度 Backlog 出現取消或 ARR 指引無法按時達到 $20B-$21B 出場目標，將證明客戶需求遞延或供給交付受阻。"
             ],
             "watch_items": [
-              "下季度 Capex 執行率與營運現金流對比（FCF 缺口變化）。",
-              "2026 退出年化 Run-rate 營收是否順利達到 $20B-$21B 目標。",
-              "GAAP 淨損益是否因規模效應顯現而改善。"
+              "FY2026 Q4 出場時 ARR 是否順利達到 $20B-$21B 的指引目標。",
+              "資本支出 (Capex) 節奏與營運現金流能否逐步收斂自由現金流缺口。",
+              "未來季度揭露之大客戶集中度與客戶合約續約條款。"
             ],
             "confidence": 85,
-            "telegram_draft": "CRWV FY2026 Q3\n\n💡 投資結論與邏輯:\n• 本季核心營收與 Backlog 呈現強勁增長，帶動管理層全面上調全年營收與年化 run-rate 指引，驗證算力需求強勁。\n• 營運強度伴隨龐大資本支出，Q3 Capex 達到 $9,441M 且全年 Capex 下限上調，極高的現金消耗使未來 1–3 年的自由現金流與實際獲利能力承受折舊壓制。\n\n📊 關鍵數據與財測:\n• 營收與訂單：本季營收達 $3,661M（去年同期 $1,365M），反映算力租賃與相關服務供給擴張；截至期末合約 Backlog 為 $132.5B，顯示中長期需求能見度，但單憑 Backlog 仍無法確立客戶集中度與續約率表現。\n• 獲利與邊際效益：本季 GAAP 營業利潤為 $207M（營業利潤率 6%），GAAP 淨虧損為 $709M（去年同期淨虧損 $110M）；Non-GAAP Adjusted EBITDA 達 $2,256M（Margin 62%），反映非 GAAP 營運獲利維持一定水準，但 GAAP 盈利能力仍受資本折舊與相關費用壓制。\n• 現金流與 Capex：本季營運活動現金流為 $1,975M，而物業與設備購置（Capex）達 $9,441M，顯示業務極度依賴外部融資與資產投入；期末現金及現金等價物為 $4,122M。\n• 全年指引變動：管理層將全年營收指引上調至 $13.0B 至 $13.3B，全年 Adjusted Operating Income 指引上調至 $1.275B 至 $1.375B， exit 2026 年化 run-rate 營收指引上調至 $20B 至 $21B；全年 Capex 指引由原先的 $35B 至 $39B 上調下限至 $37B 至 $39B。\n• 外部市場共識未納入，本報告不判定 Beat/Miss。\n\n🧭 營運動能與法說攻防:\n• 本季營運驅動主要來自算力產能投產與合約兌現，年化 exit 營收指引提高至 $20B-$21B 顯示供給端持續推進。\n• 數據庫中未包含本季法說會 Q&A 逐字稿與具體問答細節，本報告不對法說攻防進行推論與判定。\n\n⚠️ 風險、反證與待驗證:\n• 資本強度與自由現金流缺口：全年 Capex 上限高達 $39B，遠高於經營現金流生成速度，若後續資產利用率下滑將面臨龐大折舊沉沒成本。\n• GAAP 與 Non-GAAP 獲利落差：Q3 淨虧損擴大至 $709M，需持續觀察股權報酬與利息費用是否持續侵蝕長期 earnings power。\n• 觀察指標：後續幾季 Capex 增速是否與營收增速收斂，以及合約 Backlog 能否持續穩定增長。"
+            "telegram_draft": "CRWV FY2026 Q3\n\n💡 投資結論與邏輯:\n• 本季顯示算力基礎設施強勁的頂線成長與接單能力，但極高強度的資本支出持續擴大自由現金流缺口與短期 GAAP 虧損。\n• 長期投資 Thesis 能否成立，取決於高額 Backlog 能否按時轉化為高利潤率的營運現金流，以覆蓋龐大的設備折舊與資金成本。\n\n📊 關鍵數據與財測:\n• 營收與訂單動能：Q3 營收 $3,661M（同比增長 168.2%），截至季末在手合約 Backlog 達 $132.5B，顯示強勁的需求鎖定能力；但缺乏客戶集中度數據，無法判定客戶深度與擴展質量。\n• 獲利與損益結構：Q3 Adjusted EBITDA 達 $2,256M，惟 GAAP 淨虧損自去年同期的 $(110)M 擴大至 $(709)M，反映營運規模擴張帶來的折舊與費用負擔。\n• 現金流與資本支出：Q3 營運現金流為 $1,975M，但單季資本支出達 $9,441M；季末現金及現金等價物為 $4,122M，顯示強烈的外源融資依賴性。\n• 前瞻指引調升：管理層調升全年營收指引至 $13.0B-$13.3B，調升全年 Adjusted Operating Income 指引至 $1.275B-$1.375B（中點增長 26%），並調升 2026 出場 ARR 指引至 $20B-$21B；全年 Capex 指引下限調升至 $37B-$39B（原 $35B-$39B）。\n• 外部市場共識未納入，本報告不判定 Beat/Miss。\n\n🧭 營運動能與法說攻防:\n• 營運驅動判讀：營收與 ARR 指引大幅上調主要由算力交付加速帶動；管理層宣稱產能佈署順暢，但未提供 Q&A 詳細逐字稿，無法評估管理層對供應鏈瓶頸或客戶續約率的最新回應與攻防表現。\n\n⚠️ 風險、反證與待驗證:\n• 自由現金流赤字風險：當季資本支出遠超過營運現金流，若後續融資成本上升或資本市場收緊，將對資產負債表構成壓力。\n• 折舊與獲利侵蝕：GAAP 虧損擴大顯示規模效應尚未完全覆蓋前期投資成本，若未來算力租賃價格承壓，可能進一步延後損益兩平點。\n• 關鍵待驗證指標：重點觀察 2026 年底 ARR 是否如期達到 $20B-$21B 指引，以及 Capex 投資回報率 (ROIC) 的變化趨勢。"
           }
         },
         "audit": {
+          "payload": {
+            "overall_score": 75,
+            "unsupported_claims": [
+              "facts.cards[1]:quote_not_found_in_sec_edgar:0001769628-26-000465:crwv-20260930.htm",
+              "facts.cards[2]:quote_not_found_in_sec_edgar:0001769628-26-000465:crwv-20260930.htm"
+            ],
+            "numerical_errors": [],
+            "missing_material_points": [],
+            "causal_reasoning_errors": [],
+            "qa_interpretation_errors": [],
+            "accounting_guidance_errors": [],
+            "critical_issues": [
+              "Quote validation 失敗：facts.cards[1] 與 facts.cards[2] 於 SEC EDGAR 檔案中找不到原始引言引用。",
+              "deterministic_v5_gate:unsupported_claims",
+              "deterministic_v5_gate:unverified_source_quotes",
+              "deterministic_v4_gate:structure",
+              "deterministic_v4_gate:bullet_format",
+              "deterministic_v4_gate:interpretation",
+              "deterministic_v4_gate:density"
+            ],
+            "pass": false,
+            "corrected_telegram_draft": "CRWV Q3\n\n💡 投資結論與邏輯:\n• 本季顯示算力基礎設施強勁的頂線成長與接單能力，但高強度資本支出持續擴大自由現金流缺口與短期 GAAP 虧損。\n• 長期 Thesis 能否成立，取決於高額 Backlog 能否按時轉化為高利潤率的營運現金流，以覆蓋龐大的設備折舊與融資成本。\n\n📊 關鍵數據與財測:\n• 營收與訂單動能：Q3 營收達 $3,661M（同比增長 168.2%），在手合約 Backlog 達 $132.5B，反映需求可見度高；但因缺乏客戶擴展與集中度細節，仍無法確定客戶結構品質。\n• 獲利與損益結構：Q3 Adjusted EBITDA 達 $2,256M，惟 GAAP 淨虧損自去年同期的 $(110)M 擴大至 $(709)M，反映規模擴張帶來的折舊與費用負擔。\n• 現金流與資本支出：Q3 營運現金流為 $1,975M，但單季 Capex 達 $9,441M，資本密集度居高不下，自由現金流缺口持續擴大。\n• 指引調升：全年營收指引上調至 $13.0B-$13.3B，Adjusted Operating Income 上調至 $1.275B-$1.375B（中點增長 26%）， exit 2026 ARR 上調至 $20B-$21B；全年 Capex 指引下限調升至 $37B-$39B（原 $35B-$39B）。\n• 外部市場共識未納入，本報告不判定 Beat/Miss。\n\n🧭 營운동能與法說攻防:\n• 營運驅動判讀：營收與 ARR 指引上調主因算力交付加速帶動；管理層宣稱佈署順暢，但未提供 Q&A 詳細逐字稿，無法評估管理層對供應鏈瓶頸或客戶續約率的最新回應與攻防細節。\n\n⚠️ 風險、反證與待驗證:\n• 自由現金流赤字風險：當季 Capex 遠超營運現金流，若後續融資成本上升或資本市場收緊，將對資產負債表構成壓力。\n• 折舊與獲利侵蝕：GAAP 虧損擴大顯示規模效應尚未覆蓋前期投資成本，若未來算力租賃價格承壓，可能進一步延後損益兩平點。\n• 關鍵待驗證指標：重點觀察 exit 2026 ARR 是否如期達到 $20B-$21B 指引，以及 Capex 投資回報率 (ROIC) 的變化趨勢。",
+            "structure_errors": [
+              "missing_v4_sections:🧭 營運動能與法說攻防"
+            ],
+            "bullet_format_errors": [
+              "non_bullet_content:🧭 營운동能與法說攻防:"
+            ],
+            "redundancy_errors": [],
+            "period_label_errors": [],
+            "interpretation_errors": [
+              "kpi_without_readthrough:指引調升：全年營收指引上調至 $13.0B-$13.3B，Adjusted Operating Income 上調至 $1.275B-$1.375B（中點增長 26%）， exit"
+            ],
+            "customer_readthrough_errors": [],
+            "density_errors": [
+              "hard_data_too_many_clusters:6"
+            ],
+            "numeric_provenance_errors": [],
+            "strong_claim_errors": []
+          }
+        },
+        "revision_analysis": {
+          "payload": {
+            "investment_thesis": [
+              {
+                "signal": "營收與 ARR 雙雙強勁大幅下調/調升指引，但 Capex 大幅擴增與淨虧損擴大反映資本密集度極高",
+                "why_it_matters": "CRWV 在算力基礎設施 Demand 展現極強的頂線成長動能，但擴產資本支出持續暴增，自由現金流負擔沉重，市場將評估其長期的 Unit Economics 與折舊對獲利能力的壓抑程度。",
+                "fact_basis": [
+                  "Q3 2026 營收達 $3,661M（同比增長 168.2%）",
+                  "在手訂單 (Revenue backlog) 達 $132.5B",
+                  "上調 2026 全年營收指引至 $13.0B-$13.3B，ARR 退出指引上調至 $20B-$21B",
+                  "Q3 資本支出 (Purchases of property and equipment) 達 $9,441M，營運現金流僅 $1,975M"
+                ],
+                "inference": "管理層透過加速資本支出（全年 Capex 指引下限調升至 $37B-$39B）以搶佔算力市占並轉化為 Backlog，但本季淨虧損擴大至 $(709)M，顯示折舊與融資成本大幅上升，Earnings Power 的實現高度仰賴未來產能上線後的營運槓桿與長期客戶續約率。",
+                "confidence": "high"
+              }
+            ],
+            "earnings_power_bridge": {
+              "revenue_demand": [
+                "Q3 2026 營收為 $3,661M，相比去年同期的 $1,365M 同比增長 168.2%。",
+                "截至 2026 年 9 月 30 日，在手合約 backlog 達到 $132.5B，提供極高的中長期營收可見度。"
+              ],
+              "margin_unit_economics": [
+                "Q3 Adjusted EBITDA 達 $2,256M，調整後營運利潤 (Adjusted operating income) 全年指引上調 26%（以中點計）至 $1.275B-$1.375B。",
+                "然而 Q3 淨虧損由去年同期的 $(110)M 擴大至 $(709)M，主要受規模擴張帶來的折舊、利息費用及營運成本增加影響。"
+              ],
+              "cash_capital_intensity": [
+                "Q3 營運活動現金流為 $1,975M（高於去年同期的 $1,689M），但當季 Capex 達到 $9,441M，自由現金流持續大幅為負。",
+                "截至 Q3 賬上現金及現金等價物為 $4,122M。全年 Capex 指引下限調升，區間調整為 $37B 至 $39B（原為 $35B 至 $39B），顯示短期資本密集度居高不下。"
+              ]
+            },
+            "guidance_assessment": [
+              "調升 FY2026 全年營收指引至 $13.0B 至 $13.3B。",
+              "調升 FY2026 全年 Adjusted Operating Income 指引至 $1.275B 至 $1.375B（中點較前次指引增長 26%）。",
+              "調升 2026 年底出場之 Annualized Run-rate Revenue (ARR) 指引至 $20B 至 $21B。",
+              "調升 FY2026 全年 Capex 指引下限，新區間為 $37B 至 $39B（前次指引為 $35B 至 $39B）。",
+              "外部市場共識未納入，本報告不判定 Beat/Miss。"
+            ],
+            "demand_quality": [
+              "在手訂單 Backlog 達到 $132.5B，顯示整體算力需求持續強勁。",
+              "由於目前數據集未包含客戶總數、大客戶留存率、NRR 或前幾大客戶集中度之數據，無法直接判定客戶擴展係由新客戶驅動或既有客戶加購，亦無法評估客戶集中度風險。"
+            ],
+            "qa_readthrough": [],
+            "competitive_value_chain": [
+              "強勁的營收成長與高額 Backlog 證實公司在算力託管/雲端基礎設施擴張階段具備極高的拿單能力，但現有證據不足以直接驗證其具備轉化成本或定價權等長期護城河 (Moat)。"
+            ],
+            "risks_and_disconfirming_evidence": [
+              "自由現金流嚴重消耗：Q3 單季 Capex 高達 $9,441M，遠超營運現金流 $1,975M，需密切關注未來融資管道與資本結構壓力。",
+              "淨虧損擴大：Q3 淨虧損達到 $(709)M，若未來算力租用價格下行或設備處置/折舊加速，可能進一步延後扭虧為盈的時間點。",
+              "可驗證反證指標：若未來季度 Backlog 出現取消或 ARR 指引無法按時達到 $20B-$21B 出場目標，將證明客戶需求遞延或供給交付受阻。"
+            ],
+            "watch_items": [
+              "FY2026 Q4 出場時 ARR 是否順利達到 $20B-$21B 的指引目標。",
+              "資本支出 (Capex) 節奏與營運現金流能否逐步收斂自由現金流缺口。",
+              "未來季度揭露之大客戶集中度與客戶合約續約條款。"
+            ],
+            "confidence": 85,
+            "telegram_draft": "CRWV Q3\n\n💡 投資結論與邏輯:\n• 本季顯示算力基礎設施強勁的頂線成長與接單能力，但極高強度的資本支出持續擴大自由現金流缺口與短期虧損。\n• 長期 Thesis 能否成立，取決於高額在手訂單能否按時轉化為高利潤率的營運現金流，以覆蓋龐大的設備折舊與融資成本。\n\n📊 關鍵數據與財測:\n• 營收與訂單動能：Q3 營收達 $3,661M（同比增長 168.2%），在手合約 Backlog 達 $132.5B，顯示營收可見度高；但因缺乏客戶擴展與集中度細節，仍無法確定客戶結構品質。\n• 獲利與損益結構：Q3 Adjusted EBITDA 達 $2,256M，反映營運槓桿提升；但 GAAP 淨虧損自去年同期的 $(110)M 擴大至 $(709)M，顯示規模擴張帶來的折舊與費用負擔顯著上升。\n• 現金流與資本支出：Q3 營運現金流為 $1,975M，但單季 Capex 達 $9,441M，反映資本密集度居高不下，仍不能證實自由現金流改善。\n• 指引調升：全年營收指引上調至 $13.0B-$13.3B，Adjusted Operating Income 上調至 $1.275B-$1.375B（中點增長 26%）， exit 2026 ARR 上調至 $20B-$21B；全年 Capex 指引下限調升至 $37B-$39B（原 $35B-$39B），顯示管理層預期產能擴建持續加速，但仍不能證實獲利點已達。\n• 外部市場共識未納入，本報告不判定 Beat/Miss。\n\n🧭 營運動能與法說攻防:\n• 營運驅動判讀：營收與 ARR 指引上調主要由算力交付加速帶動，反映產能開出順暢；管理層對營運樂觀，但未提供 Q&A 詳細逐字稿，無法評估管理層對供應鏈瓶頸或客戶續約率的最新回應與攻防細節。\n\n⚠️ 風險、反證與待驗證:\n• 自由現金流赤字風險：觀察資本支出與營運現金流缺口，反映資本需求龐大，若後續融資成本上升或資本市場收緊，資產負債表將面臨承受壓力。\n• 折舊與獲利侵蝕：觀察淨虧損變化，反映規模效應尚未覆蓋前期投資成本，若未來算力租賃價格承壓，損益兩平點可能延後。\n• 關鍵待驗證指標：重點觀察 exit 2026 ARR 是否如期達到 $20B-$21B 指引，以及 Capex 投資回報率 (ROIC) 的變化趨勢。"
+          }
+        },
+        "revision_audit": {
           "payload": {
             "overall_score": 80,
             "unsupported_claims": [],
@@ -57523,102 +57266,10 @@
             "qa_interpretation_errors": [],
             "accounting_guidance_errors": [],
             "critical_issues": [
-              "deterministic_v5_gate:unverified_source_quotes",
-              "deterministic_v4_gate:interpretation"
+              "deterministic_v5_gate:unverified_source_quotes"
             ],
             "pass": false,
-            "corrected_telegram_draft": "CRWV Q3 2026\n\n💡 投資結論與邏輯:\n• 核心營收與營運現金流高速擴張，帶動管理層全面上調全年與 exit run-rate 營收指引，驗證算力供給擴張與中短期訂單可見度。\n• 營運強度伴隨龐大資本支出，Q3 Capex 達 $9,441M 且全年 Capex 下限上調，資本強度壓制自由現金流，未來獲利轉化仍受龐大折舊與利息負擔壓制。\n\n📊 關鍵數據與財測:\n• 需求與訂單規模：本季營收達 $3,661M（去年同期 $1,365M）；截至期末合約 Backlog 達 $132.5B，反映算力租賃與服務供給推進，但單憑 Backlog 仍無法確立客戶集中度與擴展質量。\n• 獲利與邊際效益：本季 GAAP 營業利潤為 $207M（營業利潤率 6%），GAAP 淨虧損為 $709M（去年同期淨虧損 $110M）；Non-GAAP Adjusted EBITDA 達 $2,256M（Margin 62%），反映非 GAAP 營運獲利維持一定水準，但 GAAP 盈利能力仍受資本折舊壓制。\n• 現金流與資本強度：本季營運活動現金流為 $1,975M，而物業與設備購置（Capex）達 $9,441M，顯示業務高度依賴資產投入與外部融資；期末現金及現金等價物為 $4,122M。\n• 指引調整：全年營收指引上調至 $13.0B 至 $13.3B；全年 Adjusted Operating Income 指引上調至 $1.275B 至 $1.375B；exit 2026 年化 run-rate 營收指引上調至 $20B 至 $21B；全年 Capex 指引由原先 $35B 至 $39B 上調下限至 $37B 至 $39B。\n• 外部市場共識未納入，本報告不判定 Beat/Miss。\n\n🧭 營運動能與法說攻防:\n• 本季營運驅動主要來自算力產能投產與合約兌現，年化 exit 營收指引提高至 $20B-$21B 顯示供給端持續推進。\n• 原始資料未包含本季法說會 Q&A 逐字稿，本報告不對法說攻防進行推論與判定。\n\n⚠️ 風險、反證與待驗證:\n• 資本強度與現金流缺口：全年 Capex 上限高達 $39B，遠高於經營現金流生成速度，若資產利用率下滑將面臨龐大折舊沉沒成本。\n• GAAP 與 Non-GAAP 獲利落差：Q3 GAAP 淨虧損擴大至 $709M，需持續觀察股權報酬與利息費用是否持續侵蝕長期 earnings power。\n• 觀察指標：後續幾季 Capex 增速是否與營收增速收斂，以及合約 Backlog 能否持續穩定增長。",
-            "structure_errors": [],
-            "bullet_format_errors": [],
-            "redundancy_errors": [],
-            "period_label_errors": [],
-            "interpretation_errors": [
-              "kpi_without_readthrough:指引調整：全年營收指引上調至 $13.0B 至 $13.3B；全年 Adjusted Operating Income 指引上調至 $1.275B 至 $1.375B；exit 2"
-            ],
-            "customer_readthrough_errors": [],
-            "density_errors": [],
-            "numeric_provenance_errors": [],
-            "strong_claim_errors": []
-          }
-        },
-        "revision_analysis": {
-          "payload": {
-            "investment_thesis": [
-              {
-                "signal": "核心營收與營運現金流擴張，但 Capex 大幅增加導致營運槓桿與資金消耗成為核心矛盾",
-                "why_it_matters": "公司營收達 $3,661M（同比增長 168%），全年初步及年化 run-rate 指引上調；然而 Q3 Capex 達到 $9,441M，全年 Capex 上調至 $37B-$39B，顯示營運資本強度極高，獲利轉化仍受折舊與融資成本壓制。",
-                "fact_basis": [
-                  "Q3 2026 revenue was $3,661 million compared to $1,365 million in Q3 2025.",
-                  "Revenue backlog was approximately $132.5 billion as of September 30, 2026.",
-                  "Purchases of property and equipment, including capitalized internal-use software, were $9,441 million for Q3 2026.",
-                  "Full year 2026 capital expenditures guidance raised to $37 billion to $39 billion."
-                ],
-                "inference": "龐大的 Backlog（$132.5B）提供短期營收可見度，但資本支出擴張速度遠超經營現金流（Q3 經營現金流 $1,975M），未來 1–3 年的自由現金流（FCF）與終端 Earnings Power 將高度取決於產能利用率與單位經濟效益是否維持。",
-                "confidence": "high"
-              }
-            ],
-            "earnings_power_bridge": {
-              "revenue_demand": [
-                "Q3 營收達 $3,661M（去年同期 $1,365M）。",
-                "截至 2026 年 9 月 30 日，合約 Backlog 達 $132.5B。",
-                "全年營收指引上調至 $13.0B 至 $13.3B；年化 exit run-rate 指引上調至 $20B 至 $21B。"
-              ],
-              "margin_unit_economics": [
-                "Q3 GAAP 營業利潤為 $207M（營業利潤率 6%），GAAP 淨虧損為 $709M。",
-                "Q3 Adjusted EBITDA 為 $2,256M（Margin 62%）；Adjusted Operating Income 為 $379M。",
-                "全年 Adjusted Operating Income 指引上調至 $1.275B 至 $1.375B。"
-              ],
-              "cash_capital_intensity": [
-                "Q3 營運活動現金流為 $1,975M（去年同期 $1,689M）。",
-                "Q3 Purchases of property and equipment 達 $9,441M（去年同期 $3,279M）。",
-                "截至 Q3 底現金與現金等價物為 $4,122M（2025 年底為 $3,127M）。"
-              ]
-            },
-            "guidance_assessment": [
-              "FY 2026 全年營收指引：上調至 $13.0B 至 $13.3B。",
-              "FY 2026 全年 Adjusted Operating Income 指引：上調至 $1.275B 至 $1.375B。",
-              "FY 2026 Exit 年化 Run-rate 營收指引：上調至 $20B 至 $21B。",
-              "FY 2026 全年 Capex 指引：由原先的 $35B 至 $39B，上調下限至 $37B 至 $39B。",
-              "外部市場共識未納入，本報告不判定 Beat/Miss。"
-            ],
-            "demand_quality": [
-              "截至 2026 年 9 月 30 日合約 Backlog 為 $132.5B，顯示長期訂單可見度維持。",
-              "數據庫中未提供客戶總數、大客戶群體（large-customer cohorts）、NRR 或具體客戶集中度數據，無法單獨判定廣度（breadth）與擴展質量（expansion quality）。"
-            ],
-            "qa_readthrough": [],
-            "competitive_value_chain": [
-              "數據庫中缺乏針對產品定價權、客戶轉換成本、市場市佔率消長或價值鏈分配的直接結構化證據，無法判定護城河（moat）或競爭控制點。"
-            ],
-            "risks_and_disconfirming_evidence": [
-              "資本支出過度擴張風險：Q3 Capex 達 $9,441M，全年 Capex 達 $37B-$39B，若營收轉化放緩將面臨龐大折舊與利息負擔。",
-              "GAAP 獲利能力壓制：儘管 Adjusted EBITDA Margin 達 62%，Q3 GAAP 淨虧損仍擴大至 $709M（去年同期虧損 $110M），反映股權獎勵與折舊負擔仍高。",
-              "反證指標：未來數季合約 Backlog 若出現停滯或下滑，或 Capex 指引增長超過年化營收 run-rate 的增長速度。"
-            ],
-            "watch_items": [
-              "下季度 Capex 執行率與營運現金流對比（FCF 缺口變化）。",
-              "2026 退出年化 Run-rate 營收是否順利達到 $20B-$21B 目標。",
-              "GAAP 淨損益是否因規模效應顯現而改善。"
-            ],
-            "confidence": 85,
-            "telegram_draft": "CRWV Q3 2026\n\n💡 投資結論與邏輯:\n• 核心營收與營運現金流擴張，帶動管理層上調全年與 exit run-rate 營收指引，顯示算力租賃需求與訂單可見度提升。\n• 資本支出大幅增加且全年 Capex 指引下限上調，極高的資金消耗壓制自由現金流，未來獲利能力仍承受龐大折舊與利息負擔。\n\n📊 關鍵數據與財測:\n• 需求與訂單規模：本季營收達 $3,661M（去年同期 $1,365M），截至期末合約 Backlog 達 $132.5B，反映算力租賃服務供給推進與中短期訂單可見度，但單憑 Backlog 仍不能確立客戶集中度與擴展質量。\n• 獲利與邊際效益：本季 GAAP 營業利潤為 $207M（營業利潤率 6%），GAAP 淨虧損為 $709M（去年同期虧損 $110M），Non-GAAP Adjusted EBITDA 達 $2,256M（Margin 62%），顯示非 GAAP 營運獲利維持一定水準，但 GAAP 盈利能力仍受資本折舊與相關費用壓制。\n• 現金流與資本強度：本季營運活動現金流為 $1,975M，而物業與設備購置（Capex）達 $9,441M，期末現金及現金等價物為 $4,122M，反映業務極度依賴資產投入與外部融資，但仍不能證明未來的資金調度安全性與自由現金流轉正時程。\n• 指引調整：全年營收指引上調至 $13.0B 至 $13.3B，全年 Adjusted Operating Income 指引上調至 $1.275B 至 $1.375B，exit 年化 run-rate 營收指引上調至 $20B 至 $21B，且全年 Capex 指引由原先 $35B 至 $39B 上調下限至 $37B 至 $39B，反映管理層對供給開出與營收兌現的預期，但指引屬於管理層展望，仍不能視為已實現的獲利轉化或資產回報率提升。\n• 外部市場共識未納入，本報告不判定 Beat/Miss。\n\n🧭 營運動能與法說攻防:\n• 本季營運驅動主要來自算力產能投產與合約兌現，年化 exit 營收指引提升顯示供給端持續推進。\n• 原始資料未包含本季法說會 Q&A 逐字稿，本報告不對法說攻防進行推論與判定。\n\n⚠️ 風險、反證與待驗證:\n• 資本強度與現金流缺口：資本支出遠高於經營現金流生成速度，若資產利用率下滑將面臨龐大折舊沉沒成本與資金壓力。\n• GAAP 與 Non-GAAP 獲利落差：GAAP 淨虧損持續擴大，需持續觀察股權報酬與利息費用是否持續侵蝕長期 earnings power。\n• 觀察指標：後續幾季 Capex 增速是否與營收增速收斂，以及合約 Backlog 能否持續穩定增長。"
-          }
-        },
-        "revision_audit": {
-          "payload": {
-            "overall_score": 0,
-            "unsupported_claims": [],
-            "numerical_errors": [],
-            "missing_material_points": [],
-            "causal_reasoning_errors": [],
-            "qa_interpretation_errors": [],
-            "accounting_guidance_errors": [],
-            "critical_issues": [
-              "Quote validation 失敗：facts.cards[0] 與 facts.cards[1] 的引言在 SEC EDGAR 檔案中無法被驗證 (quote_not_found_in_sec_edgar)，違反資料真實性與 primary evidence 審核標準。",
-              "deterministic_v5_gate:unverified_source_quotes",
-              "deterministic_v4_gate:numeric_provenance"
-            ],
-            "pass": false,
-            "corrected_telegram_draft": "CRWV Q3 2026\n\n💡 投資結論與邏輯:\n• 核心營收與營運現金流顯著擴張，帶動管理層上調全年與 exit run-rate 營收指引，但資金消耗速度極快成為核心矛盾。\n• 資本支出大幅增加且全年 Capex 指引下限上調，強烈壓制自由現金流生成，未來獲利轉化仍受折舊與融資成本壓制。\n\n📊 關鍵數據與財測:\n• 需求與訂單規模：Q3 營收達 $3,661M（同比增長 168%），期末合約 Backlog 達 $132.5B，反映算力租賃需求與訂單可見度，但 Backlog 規模仍無法判定客戶集中度與擴展質量。\n• 獲利與邊際效益：Q3 GAAP 營業利潤為 $207M（Margin 6%），GAAP 淨虧損擴大至 $709M；Non-GAAP Adjusted EBITDA 達 $2,256M（Margin 62%），顯示 Non-GAAP 獲利能力穩定，但 GAAP 盈利仍受龐大資本折舊壓制。\n• 現金流與資本強度：Q3 營運現金流為 $1,975M，而 Capex 達 $9,441M，期末現金與現金等價物為 $4,122M，反映業務高度依賴外部融資與資產投入，但仍不能證明未來的資金調度安全性。\n• 指引調整：全年營收指引上調至 $13.0B 至 $13.3B，Adjusted Operating Income 上調至 $1.275B 至 $1.375B，exit 年化 run-rate 營收上調至 $20B 至 $21B，全年 Capex 上調下限至 $37B 至 $39B，反映管理層對產能開出預期，但仍屬管理層展望而非已實現獲利。\n• 外部市場共識未納入，本報告不判定 Beat/Miss。\n\n🧭 營運動能與法說攻防:\n• 本季營運驅動主要來自算力產能投產與合約兌現，exit 年化營收指引提升顯示供給端持續推進。\n• 原始資料未包含本季法說會 Q&A 逐字稿，本報告不對法說攻防進行推論與判定。\n\n⚠️ 風險、反證與待驗證:\n• 資本強度與現金流缺口：Capex 遠高於營運現金流生成速度，若資產利用率下滑將面臨龐大折舊與利息負擔。\n• GAAP 與 Non-GAAP 獲利落差：GAAP 淨虧損持續擴大，需持續觀察股權報酬與折舊費用是否持續侵蝕長期 earnings power。\n• 觀察指標：後續幾季 Capex 增速是否與營收增速收斂，以及合約 Backlog 能否持續穩定增長。",
+            "corrected_telegram_draft": "CRWV Q3\n\n💡 投資結論與邏輯:\n• 本季算力基礎設施展現強勁頂線成長，但資本支出暴增致自由現金流缺口與短期虧損擴大。\n• 投資核心在於龐大在手訂單能否順利轉化為高獲利現金流，以吸收折舊與融資成本壓力。\n\n📊 關鍵數據與財測:\n• 營收與訂單成長：Q3 營收 $3,661M（同比增長 168.2%），在手訂單 Backlog 達 $132.5B；判讀營收可見度高，但缺乏客戶集中度細節，仍無法確定客戶結構品質。\n• 損益結構與獲利：Q3 Adjusted EBITDA 達 $2,256M，反映營運槓桿；但 GAAP 淨虧損自去年同期的 $(110)M 擴大至 $(709)M，顯示折舊與費用負擔顯著上升。\n• 現金流與資本支出：Q3 營運現金流 $1,975M，當季 Capex 達 $9,441M；反映資本密集度極高，仍不能證實自由現金流改善。\n• 指引調升：全年營收指引上調至 $13.0B-$13.3B，Adjusted Operating Income 指引上調至 $1.275B-$1.375B（中點增長 26%），exit 2026 ARR 上調至 $20B-$21B；全年 Capex 指引下限調升至 $37B-$39B（原 $35B-$39B），顯示建置加速但仍不能證實獲利點已達。\n• 外部市場共識未納入，本報告不判定 Beat/Miss。\n\n🧭 營運動能與法說攻防:\n• 營運驅動判讀：營收與 ARR 指引上調反映算力產能交付順暢；管理層對營運持正面態度，但因未有法說會逐字稿數據，無法評估管理層對供應鏈瓶頸或客戶續約率之具體回應。\n\n⚠️ 風險、反證與待驗證:\n• 自由現金流赤字風險：單季 Capex 遠超營運現金流，若後續融資成本上升將加重資產負債表壓力。\n• 折舊與虧損侵蝕：規模效應尚未覆蓋前期投資成本，若未來算力租賃價格承壓，損益兩平點可能延後。\n• 關鍵待驗證指標：重點觀察 exit 2026 ARR 是否順利達到 $20B-$21B 指引目標，以及 Capex 投資回報率表現。",
             "structure_errors": [],
             "bullet_format_errors": [],
             "redundancy_errors": [],
@@ -57626,9 +57277,7 @@
             "interpretation_errors": [],
             "customer_readthrough_errors": [],
             "density_errors": [],
-            "numeric_provenance_errors": [
-              "unbacked_derived_rate:168%"
-            ],
+            "numeric_provenance_errors": [],
             "strong_claim_errors": []
           }
         }
