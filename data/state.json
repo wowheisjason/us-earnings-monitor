@@ -3740,7 +3740,7 @@
       "status": "needs_human_review",
       "report_version": 1,
       "last_analyzed_document_count": 1,
-      "updated_at": "2027-01-01T16:20:39-05:00",
+      "updated_at": "2027-01-01T17:45:57-05:00",
       "collection_status": {
         "source_manifest": {
           "document_count": 2,
@@ -4105,7 +4105,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2027-01-01T16:20:39-05:00",
+      "updated_at": "2027-01-01T17:45:57-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -4403,7 +4403,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2027-01-01T16:20:39-05:00",
+      "updated_at": "2027-01-01T17:45:57-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -4714,7 +4714,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2027-01-01T16:20:39-05:00",
+      "updated_at": "2027-01-01T17:45:57-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -4948,7 +4948,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2027-01-01T16:20:39-05:00",
+      "updated_at": "2027-01-01T17:45:57-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -5099,7 +5099,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2027-01-01T16:20:39-05:00",
+      "updated_at": "2027-01-01T17:45:57-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -5548,7 +5548,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2027-01-01T16:20:39-05:00",
+      "updated_at": "2027-01-01T17:45:57-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -5705,7 +5705,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2027-01-01T16:20:39-05:00",
+      "updated_at": "2027-01-01T17:45:57-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -5779,7 +5779,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2027-01-01T16:20:39-05:00",
+      "updated_at": "2027-01-01T17:45:57-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -5855,7 +5855,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2027-01-01T16:20:39-05:00",
+      "updated_at": "2027-01-01T17:45:57-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -6005,7 +6005,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2027-01-01T16:20:39-05:00",
+      "updated_at": "2027-01-01T17:45:57-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -6156,7 +6156,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2027-01-01T16:20:39-05:00",
+      "updated_at": "2027-01-01T17:45:57-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -6230,7 +6230,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2027-01-01T16:20:39-05:00",
+      "updated_at": "2027-01-01T17:45:57-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -6394,7 +6394,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2027-01-01T16:20:39-05:00",
+      "updated_at": "2027-01-01T17:45:57-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -6858,7 +6858,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2027-01-01T16:20:39-05:00",
+      "updated_at": "2027-01-01T17:45:57-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -6936,7 +6936,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2027-01-01T16:20:39-05:00",
+      "updated_at": "2027-01-01T17:45:57-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -7009,7 +7009,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2027-01-01T16:20:39-05:00",
+      "updated_at": "2027-01-01T17:45:57-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -7081,7 +7081,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2027-01-01T16:20:39-05:00",
+      "updated_at": "2027-01-01T17:45:57-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -7157,7 +7157,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2027-01-01T16:20:39-05:00",
+      "updated_at": "2027-01-01T17:45:57-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -7452,7 +7452,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2027-01-01T16:20:39-05:00",
+      "updated_at": "2027-01-01T17:45:57-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -7530,7 +7530,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2027-01-01T16:20:39-05:00",
+      "updated_at": "2027-01-01T17:45:57-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -7691,7 +7691,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2027-01-01T16:20:39-05:00",
+      "updated_at": "2027-01-01T17:45:57-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -7840,7 +7840,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2027-01-01T16:20:39-05:00",
+      "updated_at": "2027-01-01T17:45:57-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -7916,7 +7916,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2027-01-01T16:20:39-05:00",
+      "updated_at": "2027-01-01T17:45:57-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -7991,7 +7991,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2027-01-01T16:20:39-05:00",
+      "updated_at": "2027-01-01T17:45:57-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -8067,7 +8067,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2027-01-01T16:20:39-05:00",
+      "updated_at": "2027-01-01T17:45:57-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -8144,7 +8144,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2027-01-01T16:20:39-05:00",
+      "updated_at": "2027-01-01T17:45:57-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -8219,7 +8219,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2027-01-01T16:20:39-05:00",
+      "updated_at": "2027-01-01T17:45:57-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -8296,7 +8296,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2027-01-01T16:20:39-05:00",
+      "updated_at": "2027-01-01T17:45:57-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -8449,7 +8449,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2027-01-01T16:20:39-05:00",
+      "updated_at": "2027-01-01T17:45:57-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -8794,7 +8794,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2027-01-01T16:20:39-05:00",
+      "updated_at": "2027-01-01T17:45:57-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -8873,7 +8873,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2027-01-01T16:20:39-05:00",
+      "updated_at": "2027-01-01T17:45:57-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -9016,7 +9016,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2027-01-01T16:20:39-05:00",
+      "updated_at": "2027-01-01T17:45:57-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -9173,7 +9173,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2027-01-01T16:20:39-05:00",
+      "updated_at": "2027-01-01T17:45:57-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -9249,7 +9249,7 @@
       "status": "needs_human_review",
       "report_version": 0,
       "last_analyzed_document_count": 0,
-      "updated_at": "2027-01-01T16:20:39-05:00",
+      "updated_at": "2027-01-01T17:45:57-05:00",
       "collection_status": {
         "ir_retrieval_provider": "direct_ir",
         "ir_retrieval_attempts": [
@@ -43823,7 +43823,7 @@
     },
     "LITE_2026-09-26_Q1": {
       "pipeline_version": 6,
-      "evidence_fingerprint": "181c218d33a0417b178ebf073d65d3063ea756606c625341d13f02c308f811ec",
+      "evidence_fingerprint": "bb946c3b3747ba81c1523169e9c8e33c93f35bcf0e4b84c84bb5ad6dd68b4fcf",
       "stages": {
         "v5_extract_batch_1": {
           "payload": {
@@ -43863,10 +43863,10 @@
                 "card_type": "fact",
                 "topic": "demand_revenue",
                 "fact_class": "objective_fact",
-                "statement": "Revenue from contract with customer including assessed tax was $1,262.6 million.",
+                "statement": "Revenue from contract with customer including assessed tax is 1,262.6 million USD.",
                 "materiality_candidate": 4,
-                "quote": "RevenueFromContractWithCustomerIncludingAssessedTax: 1,262.6",
-                "metric": "RevenueFromContractWithCustomerIncludingAssessedTax",
+                "quote": "us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax, value: 1,262.6",
+                "metric": "us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax",
                 "value": "1,262.6",
                 "unit": "usd"
               },
@@ -43875,10 +43875,10 @@
                 "card_type": "fact",
                 "topic": "margin_unit_economics",
                 "fact_class": "objective_fact",
-                "statement": "Gross profit was $644.0 million.",
+                "statement": "Gross profit is 644.0 million USD.",
                 "materiality_candidate": 4,
-                "quote": "GrossProfit: 644.0",
-                "metric": "GrossProfit",
+                "quote": "us-gaap:GrossProfit, value: 644.0",
+                "metric": "us-gaap:GrossProfit",
                 "value": "644.0",
                 "unit": "usd"
               },
@@ -43887,35 +43887,23 @@
                 "card_type": "fact",
                 "topic": "margin_unit_economics",
                 "fact_class": "objective_fact",
-                "statement": "Operating income loss was $359.8 million.",
+                "statement": "Operating income loss is 359.8 million USD.",
                 "materiality_candidate": 4,
-                "quote": "OperatingIncomeLoss: 359.8",
-                "metric": "OperatingIncomeLoss",
+                "quote": "us-gaap:OperatingIncomeLoss, value: 359.8",
+                "metric": "us-gaap:OperatingIncomeLoss",
                 "value": "359.8",
                 "unit": "usd"
               },
               {
                 "unit_id": "sec_edgar:0001628280-26-069615:lite-20260926.htm#structured",
                 "card_type": "fact",
-                "topic": "cash_capex",
+                "topic": "demand_revenue",
                 "fact_class": "objective_fact",
-                "statement": "Net income loss was $360.3 million.",
+                "statement": "Net income loss is 360.3 million USD.",
                 "materiality_candidate": 4,
-                "quote": "NetIncomeLoss: 360.3",
-                "metric": "NetIncomeLoss",
+                "quote": "us-gaap:NetIncomeLoss, value: 360.3",
+                "metric": "us-gaap:NetIncomeLoss",
                 "value": "360.3",
-                "unit": "usd"
-              },
-              {
-                "unit_id": "sec_edgar:0001628280-26-069615:lite-20260926.htm#structured",
-                "card_type": "fact",
-                "topic": "cash_capex",
-                "fact_class": "objective_fact",
-                "statement": "Cash and cash equivalents at carrying value was $1,272.2 million.",
-                "materiality_candidate": 4,
-                "quote": "CashAndCashEquivalentsAtCarryingValue: 1,272.2",
-                "metric": "CashAndCashEquivalentsAtCarryingValue",
-                "value": "1,272.2",
                 "unit": "usd"
               }
             ]
@@ -43929,12 +43917,12 @@
                 "card_type": "fact",
                 "topic": "demand_revenue",
                 "fact_class": "objective_fact",
-                "statement": "Revenue from contract with customer including assessed tax for the three months ended September 26, 2026 was $536.5 million.",
+                "statement": "Revenue from contract with customer including assessed tax is 1,262.6 million USD.",
                 "materiality_candidate": 4,
-                "quote": "Three Months Ended\nSeptember 26, 2026\nSeptember 27, 2025\n(in millions, except per share data)\nNet revenue\n$ 536.5",
-                "metric": "RevenueFromContractWithCustomerIncludingAssessedTax",
-                "value": "536.5",
-                "unit": "usd",
+                "quote": "us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax, value: 1,262.6",
+                "metric": "us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax",
+                "value": "1262.6",
+                "unit": "USD",
                 "card_id": "c1:sec_edgar:0001628280-26-069615:lite-20260926.htm#structured",
                 "document_key": "sec_edgar:0001628280-26-069615:lite-20260926.htm",
                 "source": "sec_edgar",
@@ -43942,7 +43930,7 @@
                 "position": 0,
                 "evidence": {
                   "document_key": "sec_edgar:0001628280-26-069615:lite-20260926.htm",
-                  "quote": "Three Months Ended\nSeptember 26, 2026\nSeptember 27, 2025\n(in millions, except per share data)\nNet revenue\n$ 536.5"
+                  "quote": "us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax, value: 1,262.6"
                 }
               },
               {
@@ -43950,12 +43938,12 @@
                 "card_type": "fact",
                 "topic": "margin_unit_economics",
                 "fact_class": "objective_fact",
-                "statement": "Gross profit for the three months ended September 26, 2026 was $174.5 million.",
+                "statement": "Gross profit is 644.0 million USD.",
                 "materiality_candidate": 4,
-                "quote": "Three Months Ended\nSeptember 26, 2026\nSeptember 27, 2025\n(in millions, except per share data)\nGross profit\n174.5",
-                "metric": "GrossProfit",
-                "value": "174.5",
-                "unit": "usd",
+                "quote": "us-gaap:GrossProfit, value: 644.0",
+                "metric": "us-gaap:GrossProfit",
+                "value": "644.0",
+                "unit": "USD",
                 "card_id": "c2:sec_edgar:0001628280-26-069615:lite-20260926.htm#structured",
                 "document_key": "sec_edgar:0001628280-26-069615:lite-20260926.htm",
                 "source": "sec_edgar",
@@ -43963,7 +43951,7 @@
                 "position": 0,
                 "evidence": {
                   "document_key": "sec_edgar:0001628280-26-069615:lite-20260926.htm",
-                  "quote": "Three Months Ended\nSeptember 26, 2026\nSeptember 27, 2025\n(in millions, except per share data)\nGross profit\n174.5"
+                  "quote": "us-gaap:GrossProfit, value: 644.0"
                 }
               },
               {
@@ -43971,12 +43959,12 @@
                 "card_type": "fact",
                 "topic": "margin_unit_economics",
                 "fact_class": "objective_fact",
-                "statement": "Operating loss for the three months ended September 26, 2026 was $(15.9) million.",
+                "statement": "Operating income loss is 359.8 million USD.",
                 "materiality_candidate": 4,
-                "quote": "Three Months Ended\nSeptember 26, 2026\nSeptember 27, 2025\n(in millions, except per share data)\nLoss from operations\n(15.9 )",
-                "metric": "OperatingIncomeLoss",
-                "value": "-15.9",
-                "unit": "usd",
+                "quote": "us-gaap:OperatingIncomeLoss, value: 359.8",
+                "metric": "us-gaap:OperatingIncomeLoss",
+                "value": "359.8",
+                "unit": "USD",
                 "card_id": "c3:sec_edgar:0001628280-26-069615:lite-20260926.htm#structured",
                 "document_key": "sec_edgar:0001628280-26-069615:lite-20260926.htm",
                 "source": "sec_edgar",
@@ -43984,20 +43972,20 @@
                 "position": 0,
                 "evidence": {
                   "document_key": "sec_edgar:0001628280-26-069615:lite-20260926.htm",
-                  "quote": "Three Months Ended\nSeptember 26, 2026\nSeptember 27, 2025\n(in millions, except per share data)\nLoss from operations\n(15.9 )"
+                  "quote": "us-gaap:OperatingIncomeLoss, value: 359.8"
                 }
               },
               {
                 "unit_id": "sec_edgar:0001628280-26-069615:lite-20260926.htm#structured",
                 "card_type": "fact",
-                "topic": "cash_capex",
+                "topic": "demand_revenue",
                 "fact_class": "objective_fact",
-                "statement": "Net loss for the three months ended September 26, 2026 was $(17.2) million.",
+                "statement": "Net income loss is 360.3 million USD.",
                 "materiality_candidate": 4,
-                "quote": "Three Months Ended\nSeptember 26, 2026\nSeptember 27, 2025\n(in millions, except per share data)\nNet loss\n$ (17.2 )",
-                "metric": "NetIncomeLoss",
-                "value": "-17.2",
-                "unit": "usd",
+                "quote": "us-gaap:NetIncomeLoss, value: 360.3",
+                "metric": "us-gaap:NetIncomeLoss",
+                "value": "360.3",
+                "unit": "USD",
                 "card_id": "c4:sec_edgar:0001628280-26-069615:lite-20260926.htm#structured",
                 "document_key": "sec_edgar:0001628280-26-069615:lite-20260926.htm",
                 "source": "sec_edgar",
@@ -44005,28 +43993,7 @@
                 "position": 0,
                 "evidence": {
                   "document_key": "sec_edgar:0001628280-26-069615:lite-20260926.htm",
-                  "quote": "Three Months Ended\nSeptember 26, 2026\nSeptember 27, 2025\n(in millions, except per share data)\nNet loss\n$ (17.2 )"
-                }
-              },
-              {
-                "unit_id": "sec_edgar:0001628280-26-069615:lite-20260926.htm#structured",
-                "card_type": "fact",
-                "topic": "cash_capex",
-                "fact_class": "objective_fact",
-                "statement": "Cash and cash equivalents as of September 26, 2026 was $648.7 million.",
-                "materiality_candidate": 4,
-                "quote": "September 26, 2026\nJune 27, 2026\n(in millions, except share and per share data)\nCash and cash equivalents\n$ 648.7",
-                "metric": "CashAndCashEquivalentsAtCarryingValue",
-                "value": "648.7",
-                "unit": "usd",
-                "card_id": "c5:sec_edgar:0001628280-26-069615:lite-20260926.htm#structured",
-                "document_key": "sec_edgar:0001628280-26-069615:lite-20260926.htm",
-                "source": "sec_edgar",
-                "provenance": "primary_or_official",
-                "position": 0,
-                "evidence": {
-                  "document_key": "sec_edgar:0001628280-26-069615:lite-20260926.htm",
-                  "quote": "September 26, 2026\nJune 27, 2026\n(in millions, except share and per share data)\nCash and cash equivalents\n$ 648.7"
+                  "quote": "us-gaap:NetIncomeLoss, value: 360.3"
                 }
               }
             ],
@@ -44050,58 +44017,68 @@
                 "fact_class": "objective_fact",
                 "statement": "Net revenue for the first quarter of fiscal year 2027 was $1,262.6 million.",
                 "materiality_candidate": 5,
-                "quote": "Net revenue\n$\n1,262.6",
+                "quote": "Net revenue $\n1,262.6",
                 "metric": "Net revenue",
-                "value": "1262.6",
+                "value": 1262.6,
                 "unit": "USD_millions",
-                "period": "Q1_FY2027",
-                "comparison_value": "533.8",
-                "comparison_period": "Q1_FY2026",
-                "reported_change": "136.5%"
+                "period": "Q1 FY2027"
               },
               {
                 "unit_id": "official_ir:b5e23586ebea91999aecf447#u1",
+                "card_type": "fact",
+                "topic": "margin_unit_economics",
+                "fact_class": "objective_fact",
+                "statement": "GAAP gross margin was 51.0% and Non-GAAP gross margin was 53.2% for Q1 FY2027.",
+                "materiality_candidate": 4,
+                "quote": "GAAP gross margin of 51.0%; Non-GAAP gross margin of 53.2%",
+                "metric": "GAAP gross margin",
+                "value": 51.0,
+                "unit": "percent",
+                "period": "Q1 FY2027"
+              },
+              {
+                "unit_id": "official_ir:b5e23586ebea91999aecf447#u2",
                 "card_type": "guidance",
                 "topic": "guidance",
                 "fact_class": "company_guidance",
-                "statement": "Forecasting second quarter of fiscal year 2027 revenue of $1.575 billion to $1.625 billion.",
+                "statement": "Lumentum expects second quarter of fiscal year 2027 net revenue in the range of $1.575 billion to $1.625 billion.",
                 "materiality_candidate": 5,
-                "quote": "Forecasting second quarter of fiscal year 2027 revenue of $1.575 billion to $1.625 billion",
-                "metric": "Net revenue",
-                "period": "Q2_FY2027",
+                "quote": "Net revenue in the range of $1.575 billion to $1.625 billion",
+                "metric": "net revenue",
+                "period": "Q2 FY2027",
                 "guidance_type": "range",
-                "low": "1575.0",
-                "high": "1625.0",
+                "low": 1575.0,
+                "high": 1625.0,
                 "unit": "USD_millions"
               },
               {
-                "unit_id": "official_ir:b5e23586ebea91999aecf447#u1",
+                "unit_id": "official_ir:b5e23586ebea91999aecf447#u2",
                 "card_type": "guidance",
                 "topic": "guidance",
                 "fact_class": "company_guidance",
-                "statement": "Forecasting second quarter of fiscal year 2027 non-GAAP operating margin of 45.0% to 46.0%.",
-                "materiality_candidate": 4,
-                "quote": "non-GAAP operating margin of 45.0% to 46.0%",
-                "metric": "Non-GAAP operating margin",
-                "period": "Q2_FY2027",
+                "statement": "Lumentum expects second quarter of fiscal year 2027 non-GAAP operating margin of 45.0% to 46.0%.",
+                "materiality_candidate": 5,
+                "quote": "Non-GAAP operating margin of 45.0% to 46.0%",
+                "metric": "non-GAAP operating margin",
+                "period": "Q2 FY2027",
                 "guidance_type": "range",
-                "low": "45.0",
-                "high": "46.0",
+                "low": 45.0,
+                "high": 46.0,
                 "unit": "percent"
               },
               {
-                "unit_id": "official_ir:b5e23586ebea91999aecf447#u1",
+                "unit_id": "official_ir:b5e23586ebea91999aecf447#u2",
                 "card_type": "guidance",
                 "topic": "guidance",
                 "fact_class": "company_guidance",
-                "statement": "Forecasting second quarter of fiscal year 2027 non-GAAP diluted net income per share of $5.90 to $6.20.",
-                "materiality_candidate": 4,
-                "quote": "non-GAAP diluted net income per share of $5.90 to $6.20.",
-                "metric": "Non-GAAP diluted net income per share",
-                "period": "Q2_FY2027",
+                "statement": "Lumentum expects second quarter of fiscal year 2027 non-GAAP diluted earnings per share of $5.90 to $6.20.",
+                "materiality_candidate": 5,
+                "quote": "Non-GAAP diluted earnings per share of $5.90 to $6.20",
+                "metric": "non-GAAP diluted earnings per share",
+                "period": "Q2 FY2027",
                 "guidance_type": "range",
-                "low": "5.90",
-                "high": "6.20",
+                "low": 5.9,
+                "high": 6.2,
                 "unit": "USD"
               }
             ]
@@ -44124,7 +44101,7 @@
                 "quote": "Net revenue\n$\n1,262.6\n$\n533.8",
                 "metric": "Net revenue",
                 "value": "1262.6",
-                "unit": "USD_millions",
+                "unit": "USD_MILLIONS",
                 "period": "Q1 2027",
                 "comparison_value": "533.8",
                 "comparison_period": "Q1 2026"
@@ -44139,24 +44116,9 @@
                 "quote": "Gross profit\n644.0\n181.5",
                 "metric": "Gross profit",
                 "value": "644.0",
-                "unit": "USD_millions",
+                "unit": "USD_MILLIONS",
                 "period": "Q1 2027",
                 "comparison_value": "181.5",
-                "comparison_period": "Q1 2026"
-              },
-              {
-                "unit_id": "official_ir:b5e23586ebea91999aecf447#u3",
-                "card_type": "fact",
-                "topic": "demand_revenue",
-                "fact_class": "objective_fact",
-                "statement": "Income from operations for the three months ended September 26, 2026 was $359.8 million compared to $6.7 million for the three months ended September 27, 2025.",
-                "materiality_candidate": 5,
-                "quote": "Income from operations\n359.8\n6.7",
-                "metric": "Income from operations",
-                "value": "359.8",
-                "unit": "USD_millions",
-                "period": "Q1 2027",
-                "comparison_value": "6.7",
                 "comparison_period": "Q1 2026"
               },
               {
@@ -44164,13 +44126,15 @@
                 "card_type": "fact",
                 "topic": "margin_unit_economics",
                 "fact_class": "objective_fact",
-                "statement": "GAAP gross profit for the three months ended September 26, 2026 was $644.0 million.",
-                "materiality_candidate": 3,
+                "statement": "Gross profit on GAAP basis was $644.0 million for the three months ended September 26, 2026, $477.3 million for June 27, 2026, and $181.5 million for September 27, 2025.",
+                "materiality_candidate": 4,
                 "quote": "Gross profit on GAAP basis\n$\n644.0\n$\n477.3\n$\n181.5",
                 "metric": "Gross profit on GAAP basis",
                 "value": "644.0",
-                "unit": "USD_millions",
-                "period": "Q1 2027"
+                "unit": "USD_MILLIONS",
+                "period": "Q1 2027",
+                "comparison_value": "181.5",
+                "comparison_period": "Q1 2026"
               }
             ]
           }
@@ -44188,8 +44152,8 @@
                 "topic": "margin_unit_economics",
                 "fact_class": "objective_fact",
                 "statement": "Gross profit on non-GAAP basis was $671.2 million for the three months ended September 26, 2026.",
-                "materiality_candidate": 4,
-                "quote": "Gross profit on non-GAAP basis\n$\n671.2",
+                "materiality_candidate": 3,
+                "quote": "Gross profit on non-GAAP basis\n$\n671.2\n$\n506.9\n$\n210.3",
                 "metric": "Gross profit on non-GAAP basis",
                 "value": "671.2",
                 "unit": "USD_MILLIONS",
@@ -44202,7 +44166,7 @@
                 "fact_class": "objective_fact",
                 "statement": "Adjusted EBITDA was $578.0 million for the three months ended September 26, 2026.",
                 "materiality_candidate": 4,
-                "quote": "Adjusted EBITDA\n$\n578.0",
+                "quote": "Adjusted EBITDA\n$\n578.0\n$\n406.4\n$\n127.6",
                 "metric": "Adjusted EBITDA",
                 "value": "578.0",
                 "unit": "USD_MILLIONS",
@@ -44217,11 +44181,11 @@
               {
                 "unit_id": "official_ir:b5e23586ebea91999aecf447#u6",
                 "card_type": "fact",
-                "topic": "cash_capex",
+                "topic": "adjusted_ebitda",
                 "fact_class": "objective_fact",
-                "statement": "Adjusted EBITDA was $578.0 million for the three months ended September 26, 2026.",
+                "statement": "Adjusted EBITDA for the three months ended September 26, 2026 was $578.0 million.",
                 "materiality_candidate": 4,
-                "quote": "Three Months Ended\nSeptember 26, 2026\nJune 27, 2026\nSeptember 27, 2025\nGAAP net income (loss)\n$\n360.3\n$\n(7,161.7\n)\n$\n4.2\nLoss on debt extinguishment\n—\n7,756.6\n—\nInterest expense\n2.4\n3.6\n5.7\nInterest and other income, net\n(12.9\n)\n(22.6\n)\n(4.2\n)\nIncome tax provision (benefit)\n10.0\n(296.6\n)\n1.0\nDepreciation expense\n43.6\n37.6\n27.8\nAmortization of acquired intangibles\n32.8\n33.5\n34.4\nEBITDA\n436.2\n350.4\n68.9\nRestructuring and related charges\n—\n2.4\n8.3\nStock-based compensation and related payroll taxes\n146.7\n50.1\n46.5\nAcquisition related costs, net\n—\n—\n1.3\nIntegration related costs (income), net\n0.3\n0.5\n(0.8\n)\nIntangible asset write-off\n—\n2.5\n—\nGain on sale of business, net\n(6.9\n)\n—\n—\nOther charges, net\n1.7\n0.5\n3.4\nAdjusted EBITDA\n$\n578.0",
+                "quote": "Adjusted EBITDA\n$\n578.0\n$\n406.4\n$\n127.6",
                 "metric": "Adjusted EBITDA",
                 "value": "578.0",
                 "unit": "USD_MILLIONS",
@@ -44233,7 +44197,7 @@
                 "position": 6,
                 "evidence": {
                   "document_key": "official_ir:b5e23586ebea91999aecf447",
-                  "quote": "Three Months Ended\nSeptember 26, 2026\nJune 27, 2026\nSeptember 27, 2025\nGAAP net income (loss)\n$\n360.3\n$\n(7,161.7\n)\n$\n4.2\nLoss on debt extinguishment\n—\n7,756.6\n—\nInterest expense\n2.4\n3.6\n5.7\nInterest and other income, net\n(12.9\n)\n(22.6\n)\n(4.2\n)\nIncome tax provision (benefit)\n10.0\n(296.6\n)\n1.0\nDepreciation expense\n43.6\n37.6\n27.8\nAmortization of acquired intangibles\n32.8\n33.5\n34.4\nEBITDA\n436.2\n350.4\n68.9\nRestructuring and related charges\n—\n2.4\n8.3\nStock-based compensation and related payroll taxes\n146.7\n50.1\n46.5\nAcquisition related costs, net\n—\n—\n1.3\nIntegration related costs (income), net\n0.3\n0.5\n(0.8\n)\nIntangible asset write-off\n—\n2.5\n—\nGain on sale of business, net\n(6.9\n)\n—\n—\nOther charges, net\n1.7\n0.5\n3.4\nAdjusted EBITDA\n$\n578.0"
+                  "quote": "Adjusted EBITDA\n$\n578.0\n$\n406.4\n$\n127.6"
                 }
               }
             ],
@@ -44354,21 +44318,21 @@
                 "source_truncated_documents": []
               },
               "topic_inventory": {
-                "cash_capex": 3,
+                "adjusted_ebitda": 1,
                 "demand_revenue": 4,
                 "guidance": 3,
-                "margin_unit_economics": 5
+                "margin_unit_economics": 6
               },
               "selection": {
-                "raw_card_count": 15,
-                "deduped_card_count": 15,
-                "selected_card_count": 15,
+                "raw_card_count": 14,
+                "deduped_card_count": 14,
+                "selected_card_count": 14,
                 "omitted_low_materiality_card_count": 0,
                 "selected_topic_counts": {
-                  "cash_capex": 3,
+                  "adjusted_ebitda": 1,
                   "demand_revenue": 4,
                   "guidance": 3,
-                  "margin_unit_economics": 4
+                  "margin_unit_economics": 5
                 }
               },
               "cards": [
@@ -44378,19 +44342,16 @@
                   "topic": "demand_revenue",
                   "statement": "Net revenue for the first quarter of fiscal year 2027 was $1,262.6 million.",
                   "metric": "Net revenue",
-                  "value": "1262.6",
+                  "value": 1262.6,
                   "unit": "USD_millions",
-                  "period": "Q1_FY2027",
-                  "comparison_value": "533.8",
-                  "comparison_period": "Q1_FY2026",
-                  "reported_change": "136.5%",
+                  "period": "Q1 FY2027",
                   "materiality_candidate": 5,
                   "fact_class": "objective_fact",
                   "source": "official_ir",
                   "provenance": "primary_or_official",
                   "unit_id": "official_ir:b5e23586ebea91999aecf447#u1",
                   "document_key": "official_ir:b5e23586ebea91999aecf447",
-                  "quote": "Net revenue\n$\n1,262.6"
+                  "quote": "Net revenue $\n1,262.6"
                 },
                 {
                   "card_id": "c1:official_ir:b5e23586ebea91999aecf447#u3",
@@ -44399,7 +44360,7 @@
                   "statement": "Net revenue for the three months ended September 26, 2026 was $1,262.6 million compared to $533.8 million for the three months ended September 27, 2025.",
                   "metric": "Net revenue",
                   "value": "1262.6",
-                  "unit": "USD_millions",
+                  "unit": "USD_MILLIONS",
                   "period": "Q1 2027",
                   "comparison_value": "533.8",
                   "comparison_period": "Q1 2026",
@@ -44412,96 +44373,110 @@
                   "quote": "Net revenue\n$\n1,262.6\n$\n533.8"
                 },
                 {
-                  "card_id": "c3:official_ir:b5e23586ebea91999aecf447#u3",
-                  "card_type": "fact",
-                  "topic": "demand_revenue",
-                  "statement": "Income from operations for the three months ended September 26, 2026 was $359.8 million compared to $6.7 million for the three months ended September 27, 2025.",
-                  "metric": "Income from operations",
-                  "value": "359.8",
-                  "unit": "USD_millions",
-                  "period": "Q1 2027",
-                  "comparison_value": "6.7",
-                  "comparison_period": "Q1 2026",
-                  "materiality_candidate": 5,
-                  "fact_class": "objective_fact",
-                  "source": "official_ir",
-                  "provenance": "primary_or_official",
-                  "unit_id": "official_ir:b5e23586ebea91999aecf447#u3",
-                  "document_key": "official_ir:b5e23586ebea91999aecf447",
-                  "quote": "Income from operations\n359.8\n6.7"
-                },
-                {
                   "card_id": "c1:sec_edgar:0001628280-26-069615:lite-20260926.htm#structured",
                   "card_type": "fact",
                   "topic": "demand_revenue",
-                  "statement": "Revenue from contract with customer including assessed tax for the three months ended September 26, 2026 was $536.5 million.",
-                  "metric": "RevenueFromContractWithCustomerIncludingAssessedTax",
-                  "value": "536.5",
-                  "unit": "usd",
+                  "statement": "Revenue from contract with customer including assessed tax is 1,262.6 million USD.",
+                  "metric": "us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax",
+                  "value": "1262.6",
+                  "unit": "USD",
                   "materiality_candidate": 4,
                   "fact_class": "objective_fact",
                   "source": "sec_edgar",
                   "provenance": "primary_or_official",
                   "unit_id": "sec_edgar:0001628280-26-069615:lite-20260926.htm#structured",
                   "document_key": "sec_edgar:0001628280-26-069615:lite-20260926.htm",
-                  "quote": "Three Months Ended\nSeptember 26, 2026\nSeptember 27, 2025\n(in millions, except per share data)\nNet revenue\n$ 536.5"
+                  "quote": "us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax, value: 1,262.6"
                 },
                 {
-                  "card_id": "c2:official_ir:b5e23586ebea91999aecf447#u1",
+                  "card_id": "c4:sec_edgar:0001628280-26-069615:lite-20260926.htm#structured",
+                  "card_type": "fact",
+                  "topic": "demand_revenue",
+                  "statement": "Net income loss is 360.3 million USD.",
+                  "metric": "us-gaap:NetIncomeLoss",
+                  "value": "360.3",
+                  "unit": "USD",
+                  "materiality_candidate": 4,
+                  "fact_class": "objective_fact",
+                  "source": "sec_edgar",
+                  "provenance": "primary_or_official",
+                  "unit_id": "sec_edgar:0001628280-26-069615:lite-20260926.htm#structured",
+                  "document_key": "sec_edgar:0001628280-26-069615:lite-20260926.htm",
+                  "quote": "us-gaap:NetIncomeLoss, value: 360.3"
+                },
+                {
+                  "card_id": "c3:official_ir:b5e23586ebea91999aecf447#u2",
                   "card_type": "guidance",
                   "topic": "guidance",
-                  "statement": "Forecasting second quarter of fiscal year 2027 revenue of $1.575 billion to $1.625 billion.",
-                  "metric": "Net revenue",
+                  "statement": "Lumentum expects second quarter of fiscal year 2027 net revenue in the range of $1.575 billion to $1.625 billion.",
+                  "metric": "net revenue",
                   "unit": "USD_millions",
-                  "period": "Q2_FY2027",
-                  "low": "1575.0",
-                  "high": "1625.0",
+                  "period": "Q2 FY2027",
+                  "low": 1575.0,
+                  "high": 1625.0,
                   "materiality_candidate": 5,
                   "fact_class": "company_guidance",
                   "source": "official_ir",
                   "provenance": "primary_or_official",
-                  "unit_id": "official_ir:b5e23586ebea91999aecf447#u1",
+                  "unit_id": "official_ir:b5e23586ebea91999aecf447#u2",
                   "document_key": "official_ir:b5e23586ebea91999aecf447",
-                  "quote": "Forecasting second quarter of fiscal year 2027 revenue of $1.575 billion to $1.625 billion",
+                  "quote": "Net revenue in the range of $1.575 billion to $1.625 billion",
                   "guidance_type": "range"
                 },
                 {
-                  "card_id": "c3:official_ir:b5e23586ebea91999aecf447#u1",
+                  "card_id": "c4:official_ir:b5e23586ebea91999aecf447#u2",
                   "card_type": "guidance",
                   "topic": "guidance",
-                  "statement": "Forecasting second quarter of fiscal year 2027 non-GAAP operating margin of 45.0% to 46.0%.",
-                  "metric": "Non-GAAP operating margin",
+                  "statement": "Lumentum expects second quarter of fiscal year 2027 non-GAAP operating margin of 45.0% to 46.0%.",
+                  "metric": "non-GAAP operating margin",
                   "unit": "percent",
-                  "period": "Q2_FY2027",
-                  "low": "45.0",
-                  "high": "46.0",
-                  "materiality_candidate": 4,
+                  "period": "Q2 FY2027",
+                  "low": 45.0,
+                  "high": 46.0,
+                  "materiality_candidate": 5,
                   "fact_class": "company_guidance",
                   "source": "official_ir",
                   "provenance": "primary_or_official",
-                  "unit_id": "official_ir:b5e23586ebea91999aecf447#u1",
+                  "unit_id": "official_ir:b5e23586ebea91999aecf447#u2",
                   "document_key": "official_ir:b5e23586ebea91999aecf447",
-                  "quote": "non-GAAP operating margin of 45.0% to 46.0%",
+                  "quote": "Non-GAAP operating margin of 45.0% to 46.0%",
                   "guidance_type": "range"
                 },
                 {
-                  "card_id": "c4:official_ir:b5e23586ebea91999aecf447#u1",
+                  "card_id": "c5:official_ir:b5e23586ebea91999aecf447#u2",
                   "card_type": "guidance",
                   "topic": "guidance",
-                  "statement": "Forecasting second quarter of fiscal year 2027 non-GAAP diluted net income per share of $5.90 to $6.20.",
-                  "metric": "Non-GAAP diluted net income per share",
+                  "statement": "Lumentum expects second quarter of fiscal year 2027 non-GAAP diluted earnings per share of $5.90 to $6.20.",
+                  "metric": "non-GAAP diluted earnings per share",
                   "unit": "USD",
-                  "period": "Q2_FY2027",
-                  "low": "5.90",
-                  "high": "6.20",
-                  "materiality_candidate": 4,
+                  "period": "Q2 FY2027",
+                  "low": 5.9,
+                  "high": 6.2,
+                  "materiality_candidate": 5,
                   "fact_class": "company_guidance",
+                  "source": "official_ir",
+                  "provenance": "primary_or_official",
+                  "unit_id": "official_ir:b5e23586ebea91999aecf447#u2",
+                  "document_key": "official_ir:b5e23586ebea91999aecf447",
+                  "quote": "Non-GAAP diluted earnings per share of $5.90 to $6.20",
+                  "guidance_type": "range"
+                },
+                {
+                  "card_id": "c2:official_ir:b5e23586ebea91999aecf447#u1",
+                  "card_type": "fact",
+                  "topic": "margin_unit_economics",
+                  "statement": "GAAP gross margin was 51.0% and Non-GAAP gross margin was 53.2% for Q1 FY2027.",
+                  "metric": "GAAP gross margin",
+                  "value": 51.0,
+                  "unit": "percent",
+                  "period": "Q1 FY2027",
+                  "materiality_candidate": 4,
+                  "fact_class": "objective_fact",
                   "source": "official_ir",
                   "provenance": "primary_or_official",
                   "unit_id": "official_ir:b5e23586ebea91999aecf447#u1",
                   "document_key": "official_ir:b5e23586ebea91999aecf447",
-                  "quote": "non-GAAP diluted net income per share of $5.90 to $6.20.",
-                  "guidance_type": "range"
+                  "quote": "GAAP gross margin of 51.0%; Non-GAAP gross margin of 53.2%"
                 },
                 {
                   "card_id": "c2:official_ir:b5e23586ebea91999aecf447#u3",
@@ -44510,7 +44485,7 @@
                   "statement": "Gross profit for the three months ended September 26, 2026 was $644.0 million compared to $181.5 million for the three months ended September 27, 2025.",
                   "metric": "Gross profit",
                   "value": "644.0",
-                  "unit": "USD_millions",
+                  "unit": "USD_MILLIONS",
                   "period": "Q1 2027",
                   "comparison_value": "181.5",
                   "comparison_period": "Q1 2026",
@@ -44523,64 +44498,17 @@
                   "quote": "Gross profit\n644.0\n181.5"
                 },
                 {
-                  "card_id": "c1:official_ir:b5e23586ebea91999aecf447#u5",
+                  "card_id": "c3:official_ir:b5e23586ebea91999aecf447#u4",
                   "card_type": "fact",
                   "topic": "margin_unit_economics",
-                  "statement": "Gross profit on non-GAAP basis was $671.2 million for the three months ended September 26, 2026.",
-                  "metric": "Gross profit on non-GAAP basis",
-                  "value": "671.2",
-                  "unit": "USD_MILLIONS",
-                  "period": "Q1 2027",
-                  "materiality_candidate": 4,
-                  "fact_class": "objective_fact",
-                  "source": "official_ir",
-                  "provenance": "primary_or_official",
-                  "unit_id": "official_ir:b5e23586ebea91999aecf447#u5",
-                  "document_key": "official_ir:b5e23586ebea91999aecf447",
-                  "quote": "Gross profit on non-GAAP basis\n$\n671.2"
-                },
-                {
-                  "card_id": "c2:sec_edgar:0001628280-26-069615:lite-20260926.htm#structured",
-                  "card_type": "fact",
-                  "topic": "margin_unit_economics",
-                  "statement": "Gross profit for the three months ended September 26, 2026 was $174.5 million.",
-                  "metric": "GrossProfit",
-                  "value": "174.5",
-                  "unit": "usd",
-                  "materiality_candidate": 4,
-                  "fact_class": "objective_fact",
-                  "source": "sec_edgar",
-                  "provenance": "primary_or_official",
-                  "unit_id": "sec_edgar:0001628280-26-069615:lite-20260926.htm#structured",
-                  "document_key": "sec_edgar:0001628280-26-069615:lite-20260926.htm",
-                  "quote": "Three Months Ended\nSeptember 26, 2026\nSeptember 27, 2025\n(in millions, except per share data)\nGross profit\n174.5"
-                },
-                {
-                  "card_id": "c3:sec_edgar:0001628280-26-069615:lite-20260926.htm#structured",
-                  "card_type": "fact",
-                  "topic": "margin_unit_economics",
-                  "statement": "Operating loss for the three months ended September 26, 2026 was $(15.9) million.",
-                  "metric": "OperatingIncomeLoss",
-                  "value": "-15.9",
-                  "unit": "usd",
-                  "materiality_candidate": 4,
-                  "fact_class": "objective_fact",
-                  "source": "sec_edgar",
-                  "provenance": "primary_or_official",
-                  "unit_id": "sec_edgar:0001628280-26-069615:lite-20260926.htm#structured",
-                  "document_key": "sec_edgar:0001628280-26-069615:lite-20260926.htm",
-                  "quote": "Three Months Ended\nSeptember 26, 2026\nSeptember 27, 2025\n(in millions, except per share data)\nLoss from operations\n(15.9 )"
-                },
-                {
-                  "card_id": "c4:official_ir:b5e23586ebea91999aecf447#u4",
-                  "card_type": "fact",
-                  "topic": "margin_unit_economics",
-                  "statement": "GAAP gross profit for the three months ended September 26, 2026 was $644.0 million.",
+                  "statement": "Gross profit on GAAP basis was $644.0 million for the three months ended September 26, 2026, $477.3 million for June 27, 2026, and $181.5 million for September 27, 2025.",
                   "metric": "Gross profit on GAAP basis",
                   "value": "644.0",
-                  "unit": "USD_millions",
+                  "unit": "USD_MILLIONS",
                   "period": "Q1 2027",
-                  "materiality_candidate": 3,
+                  "comparison_value": "181.5",
+                  "comparison_period": "Q1 2026",
+                  "materiality_candidate": 4,
                   "fact_class": "objective_fact",
                   "source": "official_ir",
                   "provenance": "primary_or_official",
@@ -44589,10 +44517,59 @@
                   "quote": "Gross profit on GAAP basis\n$\n644.0\n$\n477.3\n$\n181.5"
                 },
                 {
+                  "card_id": "c2:sec_edgar:0001628280-26-069615:lite-20260926.htm#structured",
+                  "card_type": "fact",
+                  "topic": "margin_unit_economics",
+                  "statement": "Gross profit is 644.0 million USD.",
+                  "metric": "us-gaap:GrossProfit",
+                  "value": "644.0",
+                  "unit": "USD",
+                  "materiality_candidate": 4,
+                  "fact_class": "objective_fact",
+                  "source": "sec_edgar",
+                  "provenance": "primary_or_official",
+                  "unit_id": "sec_edgar:0001628280-26-069615:lite-20260926.htm#structured",
+                  "document_key": "sec_edgar:0001628280-26-069615:lite-20260926.htm",
+                  "quote": "us-gaap:GrossProfit, value: 644.0"
+                },
+                {
+                  "card_id": "c3:sec_edgar:0001628280-26-069615:lite-20260926.htm#structured",
+                  "card_type": "fact",
+                  "topic": "margin_unit_economics",
+                  "statement": "Operating income loss is 359.8 million USD.",
+                  "metric": "us-gaap:OperatingIncomeLoss",
+                  "value": "359.8",
+                  "unit": "USD",
+                  "materiality_candidate": 4,
+                  "fact_class": "objective_fact",
+                  "source": "sec_edgar",
+                  "provenance": "primary_or_official",
+                  "unit_id": "sec_edgar:0001628280-26-069615:lite-20260926.htm#structured",
+                  "document_key": "sec_edgar:0001628280-26-069615:lite-20260926.htm",
+                  "quote": "us-gaap:OperatingIncomeLoss, value: 359.8"
+                },
+                {
+                  "card_id": "c1:official_ir:b5e23586ebea91999aecf447#u5",
+                  "card_type": "fact",
+                  "topic": "margin_unit_economics",
+                  "statement": "Gross profit on non-GAAP basis was $671.2 million for the three months ended September 26, 2026.",
+                  "metric": "Gross profit on non-GAAP basis",
+                  "value": "671.2",
+                  "unit": "USD_MILLIONS",
+                  "period": "Q1 2027",
+                  "materiality_candidate": 3,
+                  "fact_class": "objective_fact",
+                  "source": "official_ir",
+                  "provenance": "primary_or_official",
+                  "unit_id": "official_ir:b5e23586ebea91999aecf447#u5",
+                  "document_key": "official_ir:b5e23586ebea91999aecf447",
+                  "quote": "Gross profit on non-GAAP basis\n$\n671.2\n$\n506.9\n$\n210.3"
+                },
+                {
                   "card_id": "c1:official_ir:b5e23586ebea91999aecf447#u6",
                   "card_type": "fact",
-                  "topic": "cash_capex",
-                  "statement": "Adjusted EBITDA was $578.0 million for the three months ended September 26, 2026.",
+                  "topic": "adjusted_ebitda",
+                  "statement": "Adjusted EBITDA for the three months ended September 26, 2026 was $578.0 million.",
                   "metric": "Adjusted EBITDA",
                   "value": "578.0",
                   "unit": "USD_MILLIONS",
@@ -44603,39 +44580,7 @@
                   "provenance": "primary_or_official",
                   "unit_id": "official_ir:b5e23586ebea91999aecf447#u6",
                   "document_key": "official_ir:b5e23586ebea91999aecf447",
-                  "quote": "Three Months Ended\nSeptember 26, 2026\nJune 27, 2026\nSeptember 27, 2025\nGAAP net income (loss)\n$\n360.3\n$\n(7,161.7\n)\n$\n4.2\nLoss on debt extinguishment\n—\n7,756.6\n—\nInterest expense\n2.4\n3.6\n5.7\nInterest and other income, net\n(12.9\n)\n(22.6\n)\n(4."
-                },
-                {
-                  "card_id": "c4:sec_edgar:0001628280-26-069615:lite-20260926.htm#structured",
-                  "card_type": "fact",
-                  "topic": "cash_capex",
-                  "statement": "Net loss for the three months ended September 26, 2026 was $(17.2) million.",
-                  "metric": "NetIncomeLoss",
-                  "value": "-17.2",
-                  "unit": "usd",
-                  "materiality_candidate": 4,
-                  "fact_class": "objective_fact",
-                  "source": "sec_edgar",
-                  "provenance": "primary_or_official",
-                  "unit_id": "sec_edgar:0001628280-26-069615:lite-20260926.htm#structured",
-                  "document_key": "sec_edgar:0001628280-26-069615:lite-20260926.htm",
-                  "quote": "Three Months Ended\nSeptember 26, 2026\nSeptember 27, 2025\n(in millions, except per share data)\nNet loss\n$ (17.2 )"
-                },
-                {
-                  "card_id": "c5:sec_edgar:0001628280-26-069615:lite-20260926.htm#structured",
-                  "card_type": "fact",
-                  "topic": "cash_capex",
-                  "statement": "Cash and cash equivalents as of September 26, 2026 was $648.7 million.",
-                  "metric": "CashAndCashEquivalentsAtCarryingValue",
-                  "value": "648.7",
-                  "unit": "usd",
-                  "materiality_candidate": 4,
-                  "fact_class": "objective_fact",
-                  "source": "sec_edgar",
-                  "provenance": "primary_or_official",
-                  "unit_id": "sec_edgar:0001628280-26-069615:lite-20260926.htm#structured",
-                  "document_key": "sec_edgar:0001628280-26-069615:lite-20260926.htm",
-                  "quote": "September 26, 2026\nJune 27, 2026\n(in millions, except share and per share data)\nCash and cash equivalents\n$ 648.7"
+                  "quote": "Adjusted EBITDA\n$\n578.0\n$\n406.4\n$\n127.6"
                 }
               ]
             },
@@ -44645,12 +44590,12 @@
                 "card_type": "fact",
                 "topic": "demand_revenue",
                 "fact_class": "objective_fact",
-                "statement": "Revenue from contract with customer including assessed tax for the three months ended September 26, 2026 was $536.5 million.",
+                "statement": "Revenue from contract with customer including assessed tax is 1,262.6 million USD.",
                 "materiality_candidate": 4,
-                "quote": "Three Months Ended\nSeptember 26, 2026\nSeptember 27, 2025\n(in millions, except per share data)\nNet revenue\n$ 536.5",
-                "metric": "RevenueFromContractWithCustomerIncludingAssessedTax",
-                "value": "536.5",
-                "unit": "usd",
+                "quote": "us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax, value: 1,262.6",
+                "metric": "us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax",
+                "value": "1262.6",
+                "unit": "USD",
                 "card_id": "c1:sec_edgar:0001628280-26-069615:lite-20260926.htm#structured",
                 "document_key": "sec_edgar:0001628280-26-069615:lite-20260926.htm",
                 "source": "sec_edgar",
@@ -44658,7 +44603,7 @@
                 "position": 0,
                 "evidence": {
                   "document_key": "sec_edgar:0001628280-26-069615:lite-20260926.htm",
-                  "quote": "Three Months Ended\nSeptember 26, 2026\nSeptember 27, 2025\n(in millions, except per share data)\nNet revenue\n$ 536.5"
+                  "quote": "us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax, value: 1,262.6"
                 }
               },
               {
@@ -44666,12 +44611,12 @@
                 "card_type": "fact",
                 "topic": "margin_unit_economics",
                 "fact_class": "objective_fact",
-                "statement": "Gross profit for the three months ended September 26, 2026 was $174.5 million.",
+                "statement": "Gross profit is 644.0 million USD.",
                 "materiality_candidate": 4,
-                "quote": "Three Months Ended\nSeptember 26, 2026\nSeptember 27, 2025\n(in millions, except per share data)\nGross profit\n174.5",
-                "metric": "GrossProfit",
-                "value": "174.5",
-                "unit": "usd",
+                "quote": "us-gaap:GrossProfit, value: 644.0",
+                "metric": "us-gaap:GrossProfit",
+                "value": "644.0",
+                "unit": "USD",
                 "card_id": "c2:sec_edgar:0001628280-26-069615:lite-20260926.htm#structured",
                 "document_key": "sec_edgar:0001628280-26-069615:lite-20260926.htm",
                 "source": "sec_edgar",
@@ -44679,7 +44624,7 @@
                 "position": 0,
                 "evidence": {
                   "document_key": "sec_edgar:0001628280-26-069615:lite-20260926.htm",
-                  "quote": "Three Months Ended\nSeptember 26, 2026\nSeptember 27, 2025\n(in millions, except per share data)\nGross profit\n174.5"
+                  "quote": "us-gaap:GrossProfit, value: 644.0"
                 }
               },
               {
@@ -44687,12 +44632,12 @@
                 "card_type": "fact",
                 "topic": "margin_unit_economics",
                 "fact_class": "objective_fact",
-                "statement": "Operating loss for the three months ended September 26, 2026 was $(15.9) million.",
+                "statement": "Operating income loss is 359.8 million USD.",
                 "materiality_candidate": 4,
-                "quote": "Three Months Ended\nSeptember 26, 2026\nSeptember 27, 2025\n(in millions, except per share data)\nLoss from operations\n(15.9 )",
-                "metric": "OperatingIncomeLoss",
-                "value": "-15.9",
-                "unit": "usd",
+                "quote": "us-gaap:OperatingIncomeLoss, value: 359.8",
+                "metric": "us-gaap:OperatingIncomeLoss",
+                "value": "359.8",
+                "unit": "USD",
                 "card_id": "c3:sec_edgar:0001628280-26-069615:lite-20260926.htm#structured",
                 "document_key": "sec_edgar:0001628280-26-069615:lite-20260926.htm",
                 "source": "sec_edgar",
@@ -44700,20 +44645,20 @@
                 "position": 0,
                 "evidence": {
                   "document_key": "sec_edgar:0001628280-26-069615:lite-20260926.htm",
-                  "quote": "Three Months Ended\nSeptember 26, 2026\nSeptember 27, 2025\n(in millions, except per share data)\nLoss from operations\n(15.9 )"
+                  "quote": "us-gaap:OperatingIncomeLoss, value: 359.8"
                 }
               },
               {
                 "unit_id": "sec_edgar:0001628280-26-069615:lite-20260926.htm#structured",
                 "card_type": "fact",
-                "topic": "cash_capex",
+                "topic": "demand_revenue",
                 "fact_class": "objective_fact",
-                "statement": "Net loss for the three months ended September 26, 2026 was $(17.2) million.",
+                "statement": "Net income loss is 360.3 million USD.",
                 "materiality_candidate": 4,
-                "quote": "Three Months Ended\nSeptember 26, 2026\nSeptember 27, 2025\n(in millions, except per share data)\nNet loss\n$ (17.2 )",
-                "metric": "NetIncomeLoss",
-                "value": "-17.2",
-                "unit": "usd",
+                "quote": "us-gaap:NetIncomeLoss, value: 360.3",
+                "metric": "us-gaap:NetIncomeLoss",
+                "value": "360.3",
+                "unit": "USD",
                 "card_id": "c4:sec_edgar:0001628280-26-069615:lite-20260926.htm#structured",
                 "document_key": "sec_edgar:0001628280-26-069615:lite-20260926.htm",
                 "source": "sec_edgar",
@@ -44721,28 +44666,7 @@
                 "position": 0,
                 "evidence": {
                   "document_key": "sec_edgar:0001628280-26-069615:lite-20260926.htm",
-                  "quote": "Three Months Ended\nSeptember 26, 2026\nSeptember 27, 2025\n(in millions, except per share data)\nNet loss\n$ (17.2 )"
-                }
-              },
-              {
-                "unit_id": "sec_edgar:0001628280-26-069615:lite-20260926.htm#structured",
-                "card_type": "fact",
-                "topic": "cash_capex",
-                "fact_class": "objective_fact",
-                "statement": "Cash and cash equivalents as of September 26, 2026 was $648.7 million.",
-                "materiality_candidate": 4,
-                "quote": "September 26, 2026\nJune 27, 2026\n(in millions, except share and per share data)\nCash and cash equivalents\n$ 648.7",
-                "metric": "CashAndCashEquivalentsAtCarryingValue",
-                "value": "648.7",
-                "unit": "usd",
-                "card_id": "c5:sec_edgar:0001628280-26-069615:lite-20260926.htm#structured",
-                "document_key": "sec_edgar:0001628280-26-069615:lite-20260926.htm",
-                "source": "sec_edgar",
-                "provenance": "primary_or_official",
-                "position": 0,
-                "evidence": {
-                  "document_key": "sec_edgar:0001628280-26-069615:lite-20260926.htm",
-                  "quote": "September 26, 2026\nJune 27, 2026\n(in millions, except share and per share data)\nCash and cash equivalents\n$ 648.7"
+                  "quote": "us-gaap:NetIncomeLoss, value: 360.3"
                 }
               },
               {
@@ -44752,14 +44676,11 @@
                 "fact_class": "objective_fact",
                 "statement": "Net revenue for the first quarter of fiscal year 2027 was $1,262.6 million.",
                 "materiality_candidate": 5,
-                "quote": "Net revenue\n$\n1,262.6",
+                "quote": "Net revenue $\n1,262.6",
                 "metric": "Net revenue",
-                "value": "1262.6",
+                "value": 1262.6,
                 "unit": "USD_millions",
-                "period": "Q1_FY2027",
-                "comparison_value": "533.8",
-                "comparison_period": "Q1_FY2026",
-                "reported_change": "136.5%",
+                "period": "Q1 FY2027",
                 "card_id": "c1:official_ir:b5e23586ebea91999aecf447#u1",
                 "document_key": "official_ir:b5e23586ebea91999aecf447",
                 "source": "official_ir",
@@ -44767,23 +44688,21 @@
                 "position": 1,
                 "evidence": {
                   "document_key": "official_ir:b5e23586ebea91999aecf447",
-                  "quote": "Net revenue\n$\n1,262.6"
+                  "quote": "Net revenue $\n1,262.6"
                 }
               },
               {
                 "unit_id": "official_ir:b5e23586ebea91999aecf447#u1",
-                "card_type": "guidance",
-                "topic": "guidance",
-                "fact_class": "company_guidance",
-                "statement": "Forecasting second quarter of fiscal year 2027 revenue of $1.575 billion to $1.625 billion.",
-                "materiality_candidate": 5,
-                "quote": "Forecasting second quarter of fiscal year 2027 revenue of $1.575 billion to $1.625 billion",
-                "metric": "Net revenue",
-                "period": "Q2_FY2027",
-                "guidance_type": "range",
-                "low": "1575.0",
-                "high": "1625.0",
-                "unit": "USD_millions",
+                "card_type": "fact",
+                "topic": "margin_unit_economics",
+                "fact_class": "objective_fact",
+                "statement": "GAAP gross margin was 51.0% and Non-GAAP gross margin was 53.2% for Q1 FY2027.",
+                "materiality_candidate": 4,
+                "quote": "GAAP gross margin of 51.0%; Non-GAAP gross margin of 53.2%",
+                "metric": "GAAP gross margin",
+                "value": 51.0,
+                "unit": "percent",
+                "period": "Q1 FY2027",
                 "card_id": "c2:official_ir:b5e23586ebea91999aecf447#u1",
                 "document_key": "official_ir:b5e23586ebea91999aecf447",
                 "source": "official_ir",
@@ -44791,55 +44710,79 @@
                 "position": 1,
                 "evidence": {
                   "document_key": "official_ir:b5e23586ebea91999aecf447",
-                  "quote": "Forecasting second quarter of fiscal year 2027 revenue of $1.575 billion to $1.625 billion"
+                  "quote": "GAAP gross margin of 51.0%; Non-GAAP gross margin of 53.2%"
                 }
               },
               {
-                "unit_id": "official_ir:b5e23586ebea91999aecf447#u1",
+                "unit_id": "official_ir:b5e23586ebea91999aecf447#u2",
                 "card_type": "guidance",
                 "topic": "guidance",
                 "fact_class": "company_guidance",
-                "statement": "Forecasting second quarter of fiscal year 2027 non-GAAP operating margin of 45.0% to 46.0%.",
-                "materiality_candidate": 4,
-                "quote": "non-GAAP operating margin of 45.0% to 46.0%",
-                "metric": "Non-GAAP operating margin",
-                "period": "Q2_FY2027",
+                "statement": "Lumentum expects second quarter of fiscal year 2027 net revenue in the range of $1.575 billion to $1.625 billion.",
+                "materiality_candidate": 5,
+                "quote": "Net revenue in the range of $1.575 billion to $1.625 billion",
+                "metric": "net revenue",
+                "period": "Q2 FY2027",
                 "guidance_type": "range",
-                "low": "45.0",
-                "high": "46.0",
+                "low": 1575.0,
+                "high": 1625.0,
+                "unit": "USD_millions",
+                "card_id": "c3:official_ir:b5e23586ebea91999aecf447#u2",
+                "document_key": "official_ir:b5e23586ebea91999aecf447",
+                "source": "official_ir",
+                "provenance": "primary_or_official",
+                "position": 2,
+                "evidence": {
+                  "document_key": "official_ir:b5e23586ebea91999aecf447",
+                  "quote": "Net revenue in the range of $1.575 billion to $1.625 billion"
+                }
+              },
+              {
+                "unit_id": "official_ir:b5e23586ebea91999aecf447#u2",
+                "card_type": "guidance",
+                "topic": "guidance",
+                "fact_class": "company_guidance",
+                "statement": "Lumentum expects second quarter of fiscal year 2027 non-GAAP operating margin of 45.0% to 46.0%.",
+                "materiality_candidate": 5,
+                "quote": "Non-GAAP operating margin of 45.0% to 46.0%",
+                "metric": "non-GAAP operating margin",
+                "period": "Q2 FY2027",
+                "guidance_type": "range",
+                "low": 45.0,
+                "high": 46.0,
                 "unit": "percent",
-                "card_id": "c3:official_ir:b5e23586ebea91999aecf447#u1",
+                "card_id": "c4:official_ir:b5e23586ebea91999aecf447#u2",
                 "document_key": "official_ir:b5e23586ebea91999aecf447",
                 "source": "official_ir",
                 "provenance": "primary_or_official",
-                "position": 1,
+                "position": 2,
                 "evidence": {
                   "document_key": "official_ir:b5e23586ebea91999aecf447",
-                  "quote": "non-GAAP operating margin of 45.0% to 46.0%"
+                  "quote": "Non-GAAP operating margin of 45.0% to 46.0%"
                 }
               },
               {
-                "unit_id": "official_ir:b5e23586ebea91999aecf447#u1",
+                "unit_id": "official_ir:b5e23586ebea91999aecf447#u2",
                 "card_type": "guidance",
                 "topic": "guidance",
                 "fact_class": "company_guidance",
-                "statement": "Forecasting second quarter of fiscal year 2027 non-GAAP diluted net income per share of $5.90 to $6.20.",
-                "materiality_candidate": 4,
-                "quote": "non-GAAP diluted net income per share of $5.90 to $6.20.",
-                "metric": "Non-GAAP diluted net income per share",
-                "period": "Q2_FY2027",
+                "statement": "Lumentum expects second quarter of fiscal year 2027 non-GAAP diluted earnings per share of $5.90 to $6.20.",
+                "materiality_candidate": 5,
+                "quote": "Non-GAAP diluted earnings per share of $5.90 to $6.20",
+                "metric": "non-GAAP diluted earnings per share",
+                "period": "Q2 FY2027",
                 "guidance_type": "range",
-                "low": "5.90",
-                "high": "6.20",
+                "low": 5.9,
+                "high": 6.2,
                 "unit": "USD",
-                "card_id": "c4:official_ir:b5e23586ebea91999aecf447#u1",
+                "card_id": "c5:official_ir:b5e23586ebea91999aecf447#u2",
                 "document_key": "official_ir:b5e23586ebea91999aecf447",
                 "source": "official_ir",
                 "provenance": "primary_or_official",
-                "position": 1,
+                "position": 2,
                 "evidence": {
                   "document_key": "official_ir:b5e23586ebea91999aecf447",
-                  "quote": "non-GAAP diluted net income per share of $5.90 to $6.20."
+                  "quote": "Non-GAAP diluted earnings per share of $5.90 to $6.20"
                 }
               },
               {
@@ -44852,7 +44795,7 @@
                 "quote": "Net revenue\n$\n1,262.6\n$\n533.8",
                 "metric": "Net revenue",
                 "value": "1262.6",
-                "unit": "USD_millions",
+                "unit": "USD_MILLIONS",
                 "period": "Q1 2027",
                 "comparison_value": "533.8",
                 "comparison_period": "Q1 2026",
@@ -44876,7 +44819,7 @@
                 "quote": "Gross profit\n644.0\n181.5",
                 "metric": "Gross profit",
                 "value": "644.0",
-                "unit": "USD_millions",
+                "unit": "USD_MILLIONS",
                 "period": "Q1 2027",
                 "comparison_value": "181.5",
                 "comparison_period": "Q1 2026",
@@ -44891,42 +44834,20 @@
                 }
               },
               {
-                "unit_id": "official_ir:b5e23586ebea91999aecf447#u3",
-                "card_type": "fact",
-                "topic": "demand_revenue",
-                "fact_class": "objective_fact",
-                "statement": "Income from operations for the three months ended September 26, 2026 was $359.8 million compared to $6.7 million for the three months ended September 27, 2025.",
-                "materiality_candidate": 5,
-                "quote": "Income from operations\n359.8\n6.7",
-                "metric": "Income from operations",
-                "value": "359.8",
-                "unit": "USD_millions",
-                "period": "Q1 2027",
-                "comparison_value": "6.7",
-                "comparison_period": "Q1 2026",
-                "card_id": "c3:official_ir:b5e23586ebea91999aecf447#u3",
-                "document_key": "official_ir:b5e23586ebea91999aecf447",
-                "source": "official_ir",
-                "provenance": "primary_or_official",
-                "position": 3,
-                "evidence": {
-                  "document_key": "official_ir:b5e23586ebea91999aecf447",
-                  "quote": "Income from operations\n359.8\n6.7"
-                }
-              },
-              {
                 "unit_id": "official_ir:b5e23586ebea91999aecf447#u4",
                 "card_type": "fact",
                 "topic": "margin_unit_economics",
                 "fact_class": "objective_fact",
-                "statement": "GAAP gross profit for the three months ended September 26, 2026 was $644.0 million.",
-                "materiality_candidate": 3,
+                "statement": "Gross profit on GAAP basis was $644.0 million for the three months ended September 26, 2026, $477.3 million for June 27, 2026, and $181.5 million for September 27, 2025.",
+                "materiality_candidate": 4,
                 "quote": "Gross profit on GAAP basis\n$\n644.0\n$\n477.3\n$\n181.5",
                 "metric": "Gross profit on GAAP basis",
                 "value": "644.0",
-                "unit": "USD_millions",
+                "unit": "USD_MILLIONS",
                 "period": "Q1 2027",
-                "card_id": "c4:official_ir:b5e23586ebea91999aecf447#u4",
+                "comparison_value": "181.5",
+                "comparison_period": "Q1 2026",
+                "card_id": "c3:official_ir:b5e23586ebea91999aecf447#u4",
                 "document_key": "official_ir:b5e23586ebea91999aecf447",
                 "source": "official_ir",
                 "provenance": "primary_or_official",
@@ -44942,8 +44863,8 @@
                 "topic": "margin_unit_economics",
                 "fact_class": "objective_fact",
                 "statement": "Gross profit on non-GAAP basis was $671.2 million for the three months ended September 26, 2026.",
-                "materiality_candidate": 4,
-                "quote": "Gross profit on non-GAAP basis\n$\n671.2",
+                "materiality_candidate": 3,
+                "quote": "Gross profit on non-GAAP basis\n$\n671.2\n$\n506.9\n$\n210.3",
                 "metric": "Gross profit on non-GAAP basis",
                 "value": "671.2",
                 "unit": "USD_MILLIONS",
@@ -44955,17 +44876,17 @@
                 "position": 5,
                 "evidence": {
                   "document_key": "official_ir:b5e23586ebea91999aecf447",
-                  "quote": "Gross profit on non-GAAP basis\n$\n671.2"
+                  "quote": "Gross profit on non-GAAP basis\n$\n671.2\n$\n506.9\n$\n210.3"
                 }
               },
               {
                 "unit_id": "official_ir:b5e23586ebea91999aecf447#u6",
                 "card_type": "fact",
-                "topic": "cash_capex",
+                "topic": "adjusted_ebitda",
                 "fact_class": "objective_fact",
-                "statement": "Adjusted EBITDA was $578.0 million for the three months ended September 26, 2026.",
+                "statement": "Adjusted EBITDA for the three months ended September 26, 2026 was $578.0 million.",
                 "materiality_candidate": 4,
-                "quote": "Three Months Ended\nSeptember 26, 2026\nJune 27, 2026\nSeptember 27, 2025\nGAAP net income (loss)\n$\n360.3\n$\n(7,161.7\n)\n$\n4.2\nLoss on debt extinguishment\n—\n7,756.6\n—\nInterest expense\n2.4\n3.6\n5.7\nInterest and other income, net\n(12.9\n)\n(22.6\n)\n(4.2\n)\nIncome tax provision (benefit)\n10.0\n(296.6\n)\n1.0\nDepreciation expense\n43.6\n37.6\n27.8\nAmortization of acquired intangibles\n32.8\n33.5\n34.4\nEBITDA\n436.2\n350.4\n68.9\nRestructuring and related charges\n—\n2.4\n8.3\nStock-based compensation and related payroll taxes\n146.7\n50.1\n46.5\nAcquisition related costs, net\n—\n—\n1.3\nIntegration related costs (income), net\n0.3\n0.5\n(0.8\n)\nIntangible asset write-off\n—\n2.5\n—\nGain on sale of business, net\n(6.9\n)\n—\n—\nOther charges, net\n1.7\n0.5\n3.4\nAdjusted EBITDA\n$\n578.0",
+                "quote": "Adjusted EBITDA\n$\n578.0\n$\n406.4\n$\n127.6",
                 "metric": "Adjusted EBITDA",
                 "value": "578.0",
                 "unit": "USD_MILLIONS",
@@ -44977,93 +44898,93 @@
                 "position": 6,
                 "evidence": {
                   "document_key": "official_ir:b5e23586ebea91999aecf447",
-                  "quote": "Three Months Ended\nSeptember 26, 2026\nJune 27, 2026\nSeptember 27, 2025\nGAAP net income (loss)\n$\n360.3\n$\n(7,161.7\n)\n$\n4.2\nLoss on debt extinguishment\n—\n7,756.6\n—\nInterest expense\n2.4\n3.6\n5.7\nInterest and other income, net\n(12.9\n)\n(22.6\n)\n(4.2\n)\nIncome tax provision (benefit)\n10.0\n(296.6\n)\n1.0\nDepreciation expense\n43.6\n37.6\n27.8\nAmortization of acquired intangibles\n32.8\n33.5\n34.4\nEBITDA\n436.2\n350.4\n68.9\nRestructuring and related charges\n—\n2.4\n8.3\nStock-based compensation and related payroll taxes\n146.7\n50.1\n46.5\nAcquisition related costs, net\n—\n—\n1.3\nIntegration related costs (income), net\n0.3\n0.5\n(0.8\n)\nIntangible asset write-off\n—\n2.5\n—\nGain on sale of business, net\n(6.9\n)\n—\n—\nOther charges, net\n1.7\n0.5\n3.4\nAdjusted EBITDA\n$\n578.0"
+                  "quote": "Adjusted EBITDA\n$\n578.0\n$\n406.4\n$\n127.6"
                 }
               }
             ],
             "facts": [
               {
-                "metric": "RevenueFromContractWithCustomerIncludingAssessedTax",
-                "value": "536.5",
-                "unit": "usd",
+                "metric": "us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax",
+                "value": "1262.6",
+                "unit": "USD",
                 "period": null,
                 "comparison_value": null,
                 "comparison_period": null,
                 "reported_change": null,
                 "evidence": {
                   "document_key": "sec_edgar:0001628280-26-069615:lite-20260926.htm",
-                  "quote": "Three Months Ended\nSeptember 26, 2026\nSeptember 27, 2025\n(in millions, except per share data)\nNet revenue\n$ 536.5"
+                  "quote": "us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax, value: 1,262.6"
                 }
               },
               {
-                "metric": "GrossProfit",
-                "value": "174.5",
-                "unit": "usd",
+                "metric": "us-gaap:GrossProfit",
+                "value": "644.0",
+                "unit": "USD",
                 "period": null,
                 "comparison_value": null,
                 "comparison_period": null,
                 "reported_change": null,
                 "evidence": {
                   "document_key": "sec_edgar:0001628280-26-069615:lite-20260926.htm",
-                  "quote": "Three Months Ended\nSeptember 26, 2026\nSeptember 27, 2025\n(in millions, except per share data)\nGross profit\n174.5"
+                  "quote": "us-gaap:GrossProfit, value: 644.0"
                 }
               },
               {
-                "metric": "OperatingIncomeLoss",
-                "value": "-15.9",
-                "unit": "usd",
+                "metric": "us-gaap:OperatingIncomeLoss",
+                "value": "359.8",
+                "unit": "USD",
                 "period": null,
                 "comparison_value": null,
                 "comparison_period": null,
                 "reported_change": null,
                 "evidence": {
                   "document_key": "sec_edgar:0001628280-26-069615:lite-20260926.htm",
-                  "quote": "Three Months Ended\nSeptember 26, 2026\nSeptember 27, 2025\n(in millions, except per share data)\nLoss from operations\n(15.9 )"
+                  "quote": "us-gaap:OperatingIncomeLoss, value: 359.8"
                 }
               },
               {
-                "metric": "NetIncomeLoss",
-                "value": "-17.2",
-                "unit": "usd",
+                "metric": "us-gaap:NetIncomeLoss",
+                "value": "360.3",
+                "unit": "USD",
                 "period": null,
                 "comparison_value": null,
                 "comparison_period": null,
                 "reported_change": null,
                 "evidence": {
                   "document_key": "sec_edgar:0001628280-26-069615:lite-20260926.htm",
-                  "quote": "Three Months Ended\nSeptember 26, 2026\nSeptember 27, 2025\n(in millions, except per share data)\nNet loss\n$ (17.2 )"
-                }
-              },
-              {
-                "metric": "CashAndCashEquivalentsAtCarryingValue",
-                "value": "648.7",
-                "unit": "usd",
-                "period": null,
-                "comparison_value": null,
-                "comparison_period": null,
-                "reported_change": null,
-                "evidence": {
-                  "document_key": "sec_edgar:0001628280-26-069615:lite-20260926.htm",
-                  "quote": "September 26, 2026\nJune 27, 2026\n(in millions, except share and per share data)\nCash and cash equivalents\n$ 648.7"
+                  "quote": "us-gaap:NetIncomeLoss, value: 360.3"
                 }
               },
               {
                 "metric": "Net revenue",
-                "value": "1262.6",
+                "value": 1262.6,
                 "unit": "USD_millions",
-                "period": "Q1_FY2027",
-                "comparison_value": "533.8",
-                "comparison_period": "Q1_FY2026",
-                "reported_change": "136.5%",
+                "period": "Q1 FY2027",
+                "comparison_value": null,
+                "comparison_period": null,
+                "reported_change": null,
                 "evidence": {
                   "document_key": "official_ir:b5e23586ebea91999aecf447",
-                  "quote": "Net revenue\n$\n1,262.6"
+                  "quote": "Net revenue $\n1,262.6"
+                }
+              },
+              {
+                "metric": "GAAP gross margin",
+                "value": 51.0,
+                "unit": "percent",
+                "period": "Q1 FY2027",
+                "comparison_value": null,
+                "comparison_period": null,
+                "reported_change": null,
+                "evidence": {
+                  "document_key": "official_ir:b5e23586ebea91999aecf447",
+                  "quote": "GAAP gross margin of 51.0%; Non-GAAP gross margin of 53.2%"
                 }
               },
               {
                 "metric": "Net revenue",
                 "value": "1262.6",
-                "unit": "USD_millions",
+                "unit": "USD_MILLIONS",
                 "period": "Q1 2027",
                 "comparison_value": "533.8",
                 "comparison_period": "Q1 2026",
@@ -45076,7 +44997,7 @@
               {
                 "metric": "Gross profit",
                 "value": "644.0",
-                "unit": "USD_millions",
+                "unit": "USD_MILLIONS",
                 "period": "Q1 2027",
                 "comparison_value": "181.5",
                 "comparison_period": "Q1 2026",
@@ -45087,25 +45008,12 @@
                 }
               },
               {
-                "metric": "Income from operations",
-                "value": "359.8",
-                "unit": "USD_millions",
-                "period": "Q1 2027",
-                "comparison_value": "6.7",
-                "comparison_period": "Q1 2026",
-                "reported_change": null,
-                "evidence": {
-                  "document_key": "official_ir:b5e23586ebea91999aecf447",
-                  "quote": "Income from operations\n359.8\n6.7"
-                }
-              },
-              {
                 "metric": "Gross profit on GAAP basis",
                 "value": "644.0",
-                "unit": "USD_millions",
+                "unit": "USD_MILLIONS",
                 "period": "Q1 2027",
-                "comparison_value": null,
-                "comparison_period": null,
+                "comparison_value": "181.5",
+                "comparison_period": "Q1 2026",
                 "reported_change": null,
                 "evidence": {
                   "document_key": "official_ir:b5e23586ebea91999aecf447",
@@ -45122,7 +45030,7 @@
                 "reported_change": null,
                 "evidence": {
                   "document_key": "official_ir:b5e23586ebea91999aecf447",
-                  "quote": "Gross profit on non-GAAP basis\n$\n671.2"
+                  "quote": "Gross profit on non-GAAP basis\n$\n671.2\n$\n506.9\n$\n210.3"
                 }
               },
               {
@@ -45135,19 +45043,19 @@
                 "reported_change": null,
                 "evidence": {
                   "document_key": "official_ir:b5e23586ebea91999aecf447",
-                  "quote": "Three Months Ended\nSeptember 26, 2026\nJune 27, 2026\nSeptember 27, 2025\nGAAP net income (loss)\n$\n360.3\n$\n(7,161.7\n)\n$\n4.2\nLoss on debt extinguishment\n—\n7,756.6\n—\nInterest expense\n2.4\n3.6\n5.7\nInterest and other income, net\n(12.9\n)\n(22.6\n)\n(4.2\n)\nIncome tax provision (benefit)\n10.0\n(296.6\n)\n1.0\nDepreciation expense\n43.6\n37.6\n27.8\nAmortization of acquired intangibles\n32.8\n33.5\n34.4\nEBITDA\n436.2\n350.4\n68.9\nRestructuring and related charges\n—\n2.4\n8.3\nStock-based compensation and related payroll taxes\n146.7\n50.1\n46.5\nAcquisition related costs, net\n—\n—\n1.3\nIntegration related costs (income), net\n0.3\n0.5\n(0.8\n)\nIntangible asset write-off\n—\n2.5\n—\nGain on sale of business, net\n(6.9\n)\n—\n—\nOther charges, net\n1.7\n0.5\n3.4\nAdjusted EBITDA\n$\n578.0"
+                  "quote": "Adjusted EBITDA\n$\n578.0\n$\n406.4\n$\n127.6"
                 }
               }
             ],
             "guidance": [
               {
-                "metric": "Net revenue",
-                "period": "Q2_FY2027",
+                "metric": "net revenue",
+                "period": "Q2 FY2027",
                 "guidance_type": "range",
                 "value": null,
-                "low": "1575.0",
+                "low": 1575.0,
                 "midpoint": null,
-                "high": "1625.0",
+                "high": 1625.0,
                 "unit": "USD_millions",
                 "previous_low": null,
                 "previous_midpoint": null,
@@ -45155,17 +45063,17 @@
                 "change": null,
                 "evidence": {
                   "document_key": "official_ir:b5e23586ebea91999aecf447",
-                  "quote": "Forecasting second quarter of fiscal year 2027 revenue of $1.575 billion to $1.625 billion"
+                  "quote": "Net revenue in the range of $1.575 billion to $1.625 billion"
                 }
               },
               {
-                "metric": "Non-GAAP operating margin",
-                "period": "Q2_FY2027",
+                "metric": "non-GAAP operating margin",
+                "period": "Q2 FY2027",
                 "guidance_type": "range",
                 "value": null,
-                "low": "45.0",
+                "low": 45.0,
                 "midpoint": null,
-                "high": "46.0",
+                "high": 46.0,
                 "unit": "percent",
                 "previous_low": null,
                 "previous_midpoint": null,
@@ -45173,17 +45081,17 @@
                 "change": null,
                 "evidence": {
                   "document_key": "official_ir:b5e23586ebea91999aecf447",
-                  "quote": "non-GAAP operating margin of 45.0% to 46.0%"
+                  "quote": "Non-GAAP operating margin of 45.0% to 46.0%"
                 }
               },
               {
-                "metric": "Non-GAAP diluted net income per share",
-                "period": "Q2_FY2027",
+                "metric": "non-GAAP diluted earnings per share",
+                "period": "Q2 FY2027",
                 "guidance_type": "range",
                 "value": null,
-                "low": "5.90",
+                "low": 5.9,
                 "midpoint": null,
-                "high": "6.20",
+                "high": 6.2,
                 "unit": "USD",
                 "previous_low": null,
                 "previous_midpoint": null,
@@ -45191,65 +45099,18 @@
                 "change": null,
                 "evidence": {
                   "document_key": "official_ir:b5e23586ebea91999aecf447",
-                  "quote": "non-GAAP diluted net income per share of $5.90 to $6.20."
+                  "quote": "Non-GAAP diluted earnings per share of $5.90 to $6.20"
                 }
               }
             ],
-            "cash_flow_and_capex": [
-              {
-                "metric": "NetIncomeLoss",
-                "value": "-17.2",
-                "unit": "usd",
-                "period": null,
-                "comparison_value": null,
-                "comparison_period": null,
-                "reported_change": null,
-                "evidence": {
-                  "document_key": "sec_edgar:0001628280-26-069615:lite-20260926.htm",
-                  "quote": "Three Months Ended\nSeptember 26, 2026\nSeptember 27, 2025\n(in millions, except per share data)\nNet loss\n$ (17.2 )"
-                },
-                "metric_type": "other",
-                "reconciliation": []
-              },
-              {
-                "metric": "CashAndCashEquivalentsAtCarryingValue",
-                "value": "648.7",
-                "unit": "usd",
-                "period": null,
-                "comparison_value": null,
-                "comparison_period": null,
-                "reported_change": null,
-                "evidence": {
-                  "document_key": "sec_edgar:0001628280-26-069615:lite-20260926.htm",
-                  "quote": "September 26, 2026\nJune 27, 2026\n(in millions, except share and per share data)\nCash and cash equivalents\n$ 648.7"
-                },
-                "metric_type": "other",
-                "reconciliation": []
-              },
-              {
-                "metric": "Adjusted EBITDA",
-                "value": "578.0",
-                "unit": "USD_MILLIONS",
-                "period": "Q1 2027",
-                "comparison_value": null,
-                "comparison_period": null,
-                "reported_change": null,
-                "evidence": {
-                  "document_key": "official_ir:b5e23586ebea91999aecf447",
-                  "quote": "Three Months Ended\nSeptember 26, 2026\nJune 27, 2026\nSeptember 27, 2025\nGAAP net income (loss)\n$\n360.3\n$\n(7,161.7\n)\n$\n4.2\nLoss on debt extinguishment\n—\n7,756.6\n—\nInterest expense\n2.4\n3.6\n5.7\nInterest and other income, net\n(12.9\n)\n(22.6\n)\n(4.2\n)\nIncome tax provision (benefit)\n10.0\n(296.6\n)\n1.0\nDepreciation expense\n43.6\n37.6\n27.8\nAmortization of acquired intangibles\n32.8\n33.5\n34.4\nEBITDA\n436.2\n350.4\n68.9\nRestructuring and related charges\n—\n2.4\n8.3\nStock-based compensation and related payroll taxes\n146.7\n50.1\n46.5\nAcquisition related costs, net\n—\n—\n1.3\nIntegration related costs (income), net\n0.3\n0.5\n(0.8\n)\nIntangible asset write-off\n—\n2.5\n—\nGain on sale of business, net\n(6.9\n)\n—\n—\nOther charges, net\n1.7\n0.5\n3.4\nAdjusted EBITDA\n$\n578.0"
-                },
-                "metric_type": "other",
-                "reconciliation": []
-              }
-            ],
+            "cash_flow_and_capex": [],
             "qa": [],
             "market_consensus": [],
             "quote_validation_issues": [
               "facts.cards[0]:quote_not_found_in_sec_edgar:0001628280-26-069615:lite-20260926.htm",
               "facts.cards[1]:quote_not_found_in_sec_edgar:0001628280-26-069615:lite-20260926.htm",
               "facts.cards[2]:quote_not_found_in_sec_edgar:0001628280-26-069615:lite-20260926.htm",
-              "facts.cards[3]:quote_not_found_in_sec_edgar:0001628280-26-069615:lite-20260926.htm",
-              "facts.cards[4]:quote_not_found_in_sec_edgar:0001628280-26-069615:lite-20260926.htm"
+              "facts.cards[3]:quote_not_found_in_sec_edgar:0001628280-26-069615:lite-20260926.htm"
             ],
             "extraction_batch_count": 8,
             "collection_status": {
@@ -45311,10 +45172,7 @@
               "transcript_status": "NOT_FOUND_AFTER_RETRY",
               "next_ir_retry_at": "2026-11-18T01:35:29-05:00"
             },
-            "deterministic_validation_issues": [
-              "cash_flow_and_capex[2]_adjusted_metric_taxonomy_mismatch",
-              "cash_flow_and_capex[2]_adjusted_metric_missing_reconciliation"
-            ],
+            "deterministic_validation_issues": [],
             "deterministic_report_issues": []
           }
         },
@@ -45322,63 +45180,69 @@
           "payload": {
             "investment_thesis": [
               {
-                "signal": "Q1 FY2027 官方 IR 營收與營業利潤展現大幅同向上升，然 SEC Edgar 數據存在核算結構差異。",
-                "why_it_matters": "官方 IR 顯示營收與利潤具備極高槓桿效益，但 SEC Edgar 申報之營收與營業損益存在重大數據分歧，顯示財務報導基礎（GAAP vs Non-GAAP 或業務劃分）需進一步釐清。",
+                "signal": "營收與Non-GAAP毛利率同步大幅成長，下季指引進一步上修",
+                "why_it_matters": "顯示產品組合與終端需求正帶動 earnings power 強勁擴充，營業槓桿顯著釋放。",
                 "fact_basis": [
-                  "Official IR: Q1 FY2027 淨營收 $1,262.6M（同比 +136.5%），營業利潤 $359.8M（Q1 FY2026 為 $6.7M）。",
-                  "SEC Edgar: Q1 FY2027 顧客合約營收 $536.5M，營業虧損 $(15.9)M，淨虧損 $(17.2)M。"
+                  "Q1 FY2027 營收達 $1,262.6M（去年同期為 $533.8M）",
+                  "Non-GAAP 毛利率達 53.2%，Adjusted EBITDA 升至 $578.0M",
+                  "Q2 FY2027 指引營收 $1.575B 至 $1.625B、Non-GAAP diluted EPS $5.90 至 $6.20"
                 ],
-                "inference": "公司核心業務規模顯著擴張，但 GAAP 與非 GAAP 或不同實體間的財務編製口徑差異極大，真實獲利能力（Earnings Power）需以 10-Q 完整附註調整為準。",
-                "confidence": "medium"
+                "inference": "判讀：受惠於強勁終端需求與產能利用率提升，公司本業獲利能力擴張，但 GAAP 淨損仍達 $360.3M，需留意非營運或一次性費用結構。",
+                "confidence": "high"
               }
             ],
             "earnings_power_bridge": {
               "revenue_demand": [
-                "Official IR 數據顯示 Q1 FY2027 淨營收達 $1,262.6M，較去年同期的 $533.8M 成長 136.5%。",
-                "SEC Edgar 數據顯示來自顧客合約之營收為 $536.5M。"
+                "Q1 FY2027 營收 $1,262.6M，相較去年同期的 $533.8M 成長超過一倍。",
+                "下季 Q2 FY2027 營收指引區間上修至 $1.575B 至 $1.625B，顯示短期出貨動能持續強勁。"
               ],
               "margin_unit_economics": [
-                "Official IR GAAP 毛利達 $644.0M（去年同期為 $181.5M），Non-GAAP 毛利達 $671.2M。",
-                "Official IR 營業利潤達 $359.8M（去年同期為 $6.7M）。",
-                "SEC Edgar 毛利為 $174.5M，營業虧損為 $(15.9)M。"
+                "Q1 FY2027 GAAP Gross Margin 51.0%，Non-GAAP Gross Margin 達 53.2%。",
+                "GAAP Gross Profit 由前一季 $477.3M 增至 $644.0M，去年同期僅 $181.5M。",
+                "Q2 FY2027 Non-GAAP 營業利益率指引維持在 45.0% 至 46.0% 之高水準。"
               ],
               "cash_capital_intensity": [
-                "Official IR 調整後 EBITDA 為 $578.0M。",
-                "期末現金與現金等價物為 $648.7M。",
-                "未提供 Capex 及營運現金流 (CFO) 具體數據，無法評估資本支出強度與現金流可持續性。"
+                "Q1 FY2027 Adjusted EBITDA 達到 $578.0M（前一季 $406.4M，去年同期 $127.6M）。",
+                "資料集未包含自由現金流（FCF）與資本支出（Capex）具體數據，無法評估整體資本密集度與現金轉換率。"
               ]
             },
             "guidance_assessment": [
-              "Q2 FY2027 官方營收指引區間為 $1.575B 至 $1.625B。",
-              "Q2 FY2027 官方 Non-GAAP 營業利潤率指引區間為 45.0% 至 46.0%。",
-              "Q2 FY2027 官方 Non-GAAP 每股稀釋盈餘指引區間為 $5.90 至 $6.20。",
+              "Q2 FY2027 營收指引：$1.575B 至 $1.625B。",
+              "Q2 FY2027 Non-GAAP 營業利益率指引：45.0% 至 46.0%。",
+              "Q2 FY2027 Non-GAAP 稀釋每股盈餘（EPS）指引：$5.90 至 $6.20。",
               "外部市場共識未納入，本報告不判定 Beat/Miss。"
             ],
             "demand_quality": [
-              "數據庫未包含客戶總數、大客戶留存率、NRR 或 RPO 等指標，無法判定需求廣度與深度。",
-              "無法區分營收成長來自新客戶拓展或既有客戶擴約。"
+              "數據僅揭露整體營收數字（$1,262.6M），並未提供客戶數量、大型客戶貢獻比率、NRR 或 RPO 等細項。",
+              "無法從直接證據判定客群廣度與集中度風險，亦無法區分成長來自新客戶拓展或舊客戶擴張。"
             ],
-            "qa_readthrough": [],
+            "qa_readthrough": [
+              {
+                "debate": "法說會問答逐字稿數據",
+                "management_answer": "本季 Research Packet 未提供 Q&A Transcript 數據。",
+                "answer_quality": "unknown",
+                "investment_readthrough": "無法分析管理層回應品質或追問細節，需依賴官方財務公告進行判定。"
+              }
+            ],
             "competitive_value_chain": [
-              "缺乏定價權、瓶頸控制力、市占變化及切換成本之直接結構化證據，無法判定護城河強度。"
+              "強勁營收成長與 53.2% 之 Non-GAAP 毛利率顯示營運規模效益釋放，但缺乏直接證據證明訂價權或護城河變化。"
             ],
             "risks_and_disconfirming_evidence": [
-              " Official IR 與 SEC Edgar 數據存在顯著口徑差異（如營業損益 $359.8M vs $(15.9)M），可能隱含未揭露之重組支出、股權報酬或非營運項目影響。",
-              "強勁指引若缺乏營運現金流驗證，可能面臨營運資金積壓風險。",
-              "若 Q2 FY2027 實際營收低於指引下限 $1.575B，將證偽短期營運動能持續擴張之假設。"
+              "GAAP 與 Non-GAAP 獲利顯著背離：Q1 FY2027 GAAP Net Loss 達 $360.3M，營業損失 $359.8M，反映重組、股權報酬或一次性減損金額龐大，需驗證其對長期真實股東權益之影響。",
+              "缺乏客戶集中度數據：若營收擴張高度集中於單一 hyperscaler 客戶，未來資本支出擺盪將帶來成長驟降風險。"
             ],
             "watch_items": [
-              "10-Q 完整財報中 GAAP 與 Non-GAAP 調和表細節。",
-              "Q2 FY2027 實際營收是否達指引區間 $1.575B - $1.625B。",
-              "營業現金流 (CFO) 與 Capex 的實際生成狀況。"
+              "Q2 FY2027 實際營收是否落在 $1.575B 至 $1.625B 指引區間中高軌。",
+              "GAAP 與 Non-GAAP 盈餘調節項目（Reconciliation）是否於未來數季逐漸縮減。",
+              "後續財報是否補充 Capex、FCF 及主要客戶集中度資訊。"
             ],
-            "confidence": 65,
-            "telegram_draft": "LITE FY2027 Q1\n\n💡 投資結論與邏輯:\n• 本季官方揭露之營收與營業利利潤呈現高倍數成長，且下季指引持續上揚，顯示營運規模顯著擴大；判讀利潤率具極高營運槓桿。\n• 官方 IR 數據與 SEC 申報數據存在顯著調和差異，真實 earnings power 仍需待 GAAP 調整細節釐清後方能確認。\n\n📊 關鍵數據與財測:\n• 營收與獲利：本季淨營收達 $1,262.6M（去年同期為 $533.8M），GAAP 毛利為 $644.0M，Non-GAAP 毛利為 $671.2M，營業利潤達 $359.8M（去年同期為 $6.7M），反映規模擴展效益；但 SEC Edgar 申報之合約營收為 $536.5M 且營業虧損 $(15.9)M，顯示編製口徑差異極大。\n• 現金與 EBITDA：本季 Adjusted EBITDA 為 $578.0M，期末現金與現金等價物為 $648.7M，顯示账面流動性無虞，但缺少現金流表證據仍無法驗證獲利轉化品質。\n• 下季指引：預測下季營收區間為 $1.575B 至 $1.625B，Non-GAAP 營業利潤率區間為 45.0% 至 46.0%，Non-GAAP 每股稀釋盈餘區間為 $5.90 至 $6.20，顯示管理層對短期動能持積極態度。\n• 外部市場共識未納入，本報告不判定 Beat/Miss。\n\n🧭 營運動能與法說攻防:\n• 本季未提供逐字稿與法說問答資料，無法獲知法說會攻防細節與管理層措辭變化。\n• 客戶數、NRR、RPO 及訂單積壓等需求品質指標缺乏相關數據，無法釐清成長係由客戶廣度拓展或單一客戶擴約所驅動。\n\n⚠️ 風險、反證與待驗證:\n• 財務報導口徑分歧風險：GAAP 營業損益與 Non-GAAP / IR 數據存在顯著落差，若後續調和項目包含持續性營運成本，將壓低長期 earnings power。\n• 營運資金驗證：缺乏營運現金流與 Capex 數據，若後續現金轉化率不佳，將削弱指引可信度。\n• 觀察指標：下季實際營收是否落在 $1.575B - $1.625B 指引區間，以及完整 10-Q 財報附註之調和說明。"
+            "confidence": 75,
+            "telegram_draft": "LITE FY2027 Q1\n\n💡 投資結論與邏輯:\n• 本季營收與 Non-GAAP 毛利展現顯著規模槓桿，下季營收與 Non-GAAP 營業利益率指引持續上揚，顯示營運規模與獲利能力進入擴張期。\n• 然 GAAP 淨損與 Non-GAAP 獲利存在大幅調和差異，在缺乏資本支出與客戶集中度細節下，長期盈餘品質與護城河優勢仍待進一步驗證。\n\n📊 關鍵數據與財測:\n• 本季營收 $1,262.6M（去年同期 $533.8M），反映出貨量與需求顯著推升，但無法由單一數字判定終端客戶集中度。\n• 本季 GAAP 毛利率 51.0%、Non-GAAP 毛利率 53.2%，GAAP 營業損失 $359.8M、GAAP 淨損失 $360.3M，顯示本業毛利改善但非營運/一次性費用衝擊 GAAP 獲利。\n• 本季 Adjusted EBITDA 達 $578.0M（前一季 $406.4M，去年同期 $127.6M），反映核心營運現金獲利能力擴張。\n• 下季營收指引 $1.575B 至 $1.625B，Non-GAAP 營業利益率指引 45.0% 至 46.0%，Non-GAAP diluted EPS 指引 $5.90 至 $6.20，展現管理層對短期營運動能之信心。\n• 外部市場共識未納入，本報告不判定 Beat/Miss。\n\n🧭 營運動能與法說攻防:\n• 營收由去年同期 $533.8M 成長至 $1,262.6M，GAAP 毛利由 $181.5M 提升至 $644.0M，顯示營運規模大幅擴充帶來顯著的營運槓桿效果。\n• 本期未提供法說會 Q&A 逐字稿與管理層問答紀錄，無法判讀分析師追問重點與管理層回應態度。\n\n⚠️ 風險、反證與待驗證:\n• GAAP 淨損失達 $360.3M，與 Adjusted EBITDA 及 Non-GAAP 毛利呈現強烈對比，需持續追蹤股權獎勵與重組費用是否常態化化削弱真實股東價值。\n• 未揭露 Capex 與自由現金流數據，無法確認營收成長所需的資本投入效率與現金轉換品質。\n• 未提供客戶計數與 RPO 結構，若未來主要 hyperscaler 客戶拉貨放緩，指引上修動能可能快速反轉。"
           }
         },
         "audit": {
           "payload": {
-            "overall_score": 0,
+            "overall_score": 80,
             "unsupported_claims": [],
             "numerical_errors": [],
             "missing_material_points": [],
@@ -45386,16 +45250,18 @@
             "qa_interpretation_errors": [],
             "accounting_guidance_errors": [],
             "critical_issues": [
-              "Quote validation 失敗：10-Q SEC Edgar 文件中有多筆 quote 無法完成對比與驗證。",
-              "deterministic_v5_gate:unverified_source_quotes"
+              "deterministic_v5_gate:unverified_source_quotes",
+              "deterministic_v4_gate:interpretation"
             ],
             "pass": false,
-            "corrected_telegram_draft": "LITE FY2027 Q1\n\n💡 投資結論與邏輯:\n• 官方 IR 數據顯示本季營收與獲利強勁擴張，但與 SEC 申報資料存在巨大口徑差異，真實獲利能力仍待調和釐清。\n• 指引持續上調顯示短期營運動能強勁，唯缺乏現金流驗證，營運槓桿品質仍需精細追蹤。\n\n📊 關鍵數據與財測:\n• 成長與需求：淨營收達 $1,262.6M（同比 +136.5%）顯示規模大幅成長；但 SEC 申報合約營收為 $536.5M，反映編製口徑重大差異。\n• 利潤率與單體經濟：GAAP 毛利 $644.0M、Non-GAAP 毛利 $671.2M，營業利潤 $359.8M 反映營運槓桿；但 SEC 申報營業虧損 $(15.9)M，顯示未調和成本影響顯著。\n• 現金與資本強度：Adjusted EBITDA 為 $578.0M，期末現金 $648.7M；但缺乏營運現金流與 Capital Expenditures 數據，無法評估獲利轉化品質。\n• 指引變化：下季營收區間預測為 $1.575B 至 $1.625B，Non-GAAP 營業利潤率區間為 45.0% 至 46.0%，Non-GAAP 每股稀釋盈餘為 $5.90 至 $6.20，顯示管理層對短期動能看法積極。\n• 外部市場共識未納入，本報告不判定 Beat/Miss。\n\n🧭 營運動能與法說攻防:\n• 本季未提供逐字稿與 Q&A 數據，無法獲知法說會管理層答詢細節。\n• 未揭露客戶數、NRR 或 RPO 等細節，無法釐清成長係由既有客戶擴張或新客戶拓展所驅動。\n\n⚠️ 風險、反證與待驗證:\n• 報導口徑風險：GAAP 與 Non-GAAP / IR 數據顯著分歧，若調和項目包含持續性營運費用，將壓低長期獲利評估。\n• 現金轉化風險：缺少營運現金流驗證，若營運資金積壓，強勁指引的可信度將受削弱。\n• 後續觀察重點：完整 10-Q 調和表細節，以及下季實際營收是否落在指引下限 $1.575B 以上。",
+            "corrected_telegram_draft": "LITE FY2027 Q1\n\n💡 投資結論與邏輯:\n• 本季營收與 Non-GAAP 毛利展現規模槓桿，下季營收與 Non-GAAP 營業利益率指引持續上揚，顯示營運規模與本業獲利能力處於擴張期。\n• 然 GAAP 淨損與 Non-GAAP 獲利存在巨額調和差異，在缺乏資本支出與客戶集中度細節下，長期盈餘品質與競爭壁壘仍待驗證。\n\n📊 關鍵數據與財測:\n• 營收與需求：本季營收 $1,262.6M（前年同期 $533.8M），顯示出貨動能大幅推升，但資料集未提供客戶計數與 RPO，尚無法判定集中度與新舊客戶貢獻占比。\n• 毛利與本業損益：本季 GAAP 毛利率 51.0%、Non-GAAP 毛利率 53.2%，GAAP 營業損失 $359.8M、GAAP 淨損失 $360.3M，反映本業毛利改善但非營運或一次性費用大幅侵蝕 GAAP 獲利。\n• 現金與 EBITDA：本季 Adjusted EBITDA 達 $578.0M（前一季 $406.4M，前年同期 $127.6M），反映核心營運現金獲利能力擴張；因缺乏 Capex 與 FCF 數據，無法評估現金轉換品質。\n• 財測指引：下季營收指引 $1.575B 至 $1.625B，Non-GAAP 營業利益率指引 45.0% 至 46.0%，Non-GAAP 稀釋 EPS 指引 $5.90 至 $6.20，展現短期營運動能持續。\n• 外部市場共識未納入，本報告不判定 Beat/Miss。\n\n🧭 營運動能與法說攻防:\n• 營收由前年同期 $533.8M 成長至 $1,262.6M，GAAP 毛利由 $181.5M 增至 $644.0M，顯示規模擴充帶動營業槓桿，惟缺乏訂價權或護城河變化之直接證據。\n• 本期未提供法說會 Q&A 逐字稿，無法判定分析師關心焦點與管理層回應態度。\n\n⚠️ 風險、反證與待驗證:\n• GAAP 淨損失達 $360.3M，與 Non-GAAP 獲利顯著背離，需持續追蹤股權獎勵與重組費用是否常態化削弱真實股東價值。\n• 未揭露 Capex 與自由現金流數據，無法確認營收成長所需的資本投入效率。\n• 未提供客戶結構數據，若未來主要大型客戶拉貨放緩，指引動能可能快速反轉。",
             "structure_errors": [],
             "bullet_format_errors": [],
             "redundancy_errors": [],
             "period_label_errors": [],
-            "interpretation_errors": [],
+            "interpretation_errors": [
+              "kpi_without_readthrough:財測指引：下季營收指引 $1.575B 至 $1.625B，Non-GAAP 營業利益率指引 45.0% 至 46.0%，Non-GAAP 稀釋 EPS 指引 $5.90 至 $6"
+            ],
             "customer_readthrough_errors": [],
             "density_errors": [],
             "numeric_provenance_errors": [],
@@ -45406,63 +45272,69 @@
           "payload": {
             "investment_thesis": [
               {
-                "signal": "Q1 FY2027 官方 IR 營收與營業利潤展現大幅同向上升，然 SEC Edgar 數據存在核算結構差異。",
-                "why_it_matters": "官方 IR 顯示營收與利潤具備極高槓桿效益，但 SEC Edgar 申報之營收與營業損益存在重大數據分歧，顯示財務報導基礎需進一步釐清。",
+                "signal": "營收與 Non-GAAP 毛利率展現營運槓桿，下季營收與 Non-GAAP 營業利益率指引持續提高",
+                "why_it_matters": "本業出貨規模與獲利能力進入擴張期，但 GAAP 損益仍受非營運或一次性項目顯著影響。",
                 "fact_basis": [
-                  "Official IR: Q1 FY2027 淨營收 $1,262.6M（同比 +136.5%），營業利潤 $359.8M（Q1 FY2026 為 $6.7M）。",
-                  "SEC Edgar: Q1 FY2027 顧客合約營收 $536.5M，營業虧損 $(15.9)M，淨虧損 $(17.2)M。"
+                  "Q1 FY2027 營收達 $1,262.6M（去年同期為 $533.8M）",
+                  "Non-GAAP 毛利率達 53.2%，Adjusted EBITDA 升至 $578.0M",
+                  "Q2 FY2027 指引營收 $1.575B 至 $1.625B、Non-GAAP 營業利益率 45.0% 至 46.0%、Non-GAAP diluted EPS $5.90 至 $6.20"
                 ],
-                "inference": "公司核心業務規模顯著擴張，但不同實體間的財務編製口徑差異極大，真實獲利能力需以完整附註調整為準。",
-                "confidence": "medium"
+                "inference": "判讀：本業規模擴大改善毛利結構，惟 GAAP 淨損仍達 $360.3M，長期真實獲利品質仍須驗證盈餘調節項目。",
+                "confidence": "high"
               }
             ],
             "earnings_power_bridge": {
               "revenue_demand": [
-                "Official IR 數據顯示 Q1 FY2027 淨營收達 $1,262.6M，較去年同期的 $533.8M 成長 136.5%。",
-                "SEC Edgar 數據顯示來自顧客合約之營收為 $536.5M。"
+                "Q1 FY2027 營收 $1,262.6M，相較去年同期的 $533.8M 顯著成長。",
+                "下季 Q2 FY2027 營收指引區間為 $1.575B 至 $1.625B，反映管理層預期短期出貨維持強勁。"
               ],
               "margin_unit_economics": [
-                "Official IR GAAP 毛利達 $644.0M（去年同期為 $181.5M），Non-GAAP 毛利達 $671.2M。",
-                "Official IR 營業利潤達 $359.8M（去年同期為 $6.7M）。",
-                "SEC Edgar 毛利為 $174.5M，營業虧損為 $(15.9)M。"
+                "Q1 FY2027 GAAP Gross Margin 51.0%，Non-GAAP Gross Margin 達 53.2%。",
+                "GAAP Gross Profit 由前一季 $477.3M 增至 $644.0M，去年同期為 $181.5M。",
+                "Q2 FY2027 Non-GAAP 營業利益率指引為 45.0% 至 46.0%。"
               ],
               "cash_capital_intensity": [
-                "Official IR 調整後 EBITDA 為 $578.0M。",
-                "期末現金與現金等價物為 $648.7M。",
-                "未提供 Capex 及營運現金流具體數據，無法評估資本支出強度與現金流可持續性。"
+                "Q1 FY2027 Adjusted EBITDA 達到 $578.0M（前一季 $406.4M，去年同期 $127.6M）。",
+                "資料未提供資本支出（Capex）與自由現金流（FCF）具體金額，無法評估現金轉換效率與資本密集度。"
               ]
             },
             "guidance_assessment": [
-              "Q2 FY2027 官方營收指引區間為 $1.575B 至 $1.625B。",
-              "Q2 FY2027 官方 Non-GAAP 營業利潤率指引區間為 45.0% 至 46.0%。",
-              "Q2 FY2027 官方 Non-GAAP 每股稀釋盈餘指引區間為 $5.90 至 $6.20。",
+              "Q2 FY2027 營收指引：$1.575B 至 $1.625B。",
+              "Q2 FY2027 Non-GAAP 營業利益率指引：45.0% 至 46.0%。",
+              "Q2 FY2027 Non-GAAP 稀釋每股盈餘（EPS）指引：$5.90 至 $6.20。",
               "外部市場共識未納入，本報告不判定 Beat/Miss。"
             ],
             "demand_quality": [
-              "數據庫未包含客戶總數、大客戶留存率、NRR 或 RPO 等指標，無法判定需求廣度與深度。",
-              "無法區分營收成長來自新客戶拓展或既有客戶擴約。"
+              "數據僅揭露整體營收金額（$1,262.6M），未提供客戶數量、大型客戶貢獻比率、NRR 或 RPO 等細項。",
+              "無法從直接數據判定客戶集中度風險，亦無法區分成長來自新客戶拓展或既存客戶擴大拉貨。"
             ],
-            "qa_readthrough": [],
+            "qa_readthrough": [
+              {
+                "debate": "法說會問答逐字稿數據",
+                "management_answer": "本期未提供 Q&A 逐字稿數據。",
+                "answer_quality": "unknown",
+                "investment_readthrough": "無法分析管理層回應品質或追問細節，需依賴官方財務數據進行判定。"
+              }
+            ],
             "competitive_value_chain": [
-              "缺乏定價權、瓶頸控制力、市占變化及切換成本之直接結構化證據，無法判定護城河強度。"
+              "營收擴增與 53.2% 之 Non-GAAP 毛利率反映營運規模擴大，但缺乏直接證據證明訂價權或產業壁壘提升。"
             ],
             "risks_and_disconfirming_evidence": [
-              "Official IR 與 SEC Edgar 數據存在顯著口徑差異（如營業損益 $359.8M vs $(15.9)M），可能隱含未揭露之項目影響。",
-              "強勁指引若缺乏營運現金流驗證，可能面臨營運資金積壓風險。",
-              "若 Q2 FY2027 實際營收低於指引下限 $1.575B，將證偽短期營運動能持續擴張之假設。"
+              "GAAP 與 Non-GAAP 獲利大幅背離：Q1 FY2027 GAAP 淨損失達 $360.3M，營業損失為 $359.8M，反映股權報酬、重組或一次性項目侵蝕 GAAP 獲利。",
+              "缺乏客戶集中度數據：若營收擴展高度集中於少數客戶，未來需求波動將帶來拉貨放緩風險。"
             ],
             "watch_items": [
-              "完整財報中 GAAP 與 Non-GAAP 調和表細節。",
-              "Q2 FY2027 實際營收是否達指引區間 $1.575B - $1.625B。",
-              "營業現金流與 Capex 的實際生成狀況。"
+              "Q2 FY2027 實際營收是否落於 $1.575B 至 $1.625B 指引區間中高軌。",
+              "GAAP 與 Non-GAAP 盈餘調節項目是否於後續季度縮減。",
+              "後續財報是否揭露 Capex、FCF 及客戶集中度資訊。"
             ],
-            "confidence": 65,
-            "telegram_draft": "LITE FY2027 Q1\n\n💡 投資結論與邏輯:\n• 官方 IR 顯示本季營收與營業利潤大幅同向上升，然與 SEC 申報資料存在重大口徑差異，真實 earnings power 仍待調和釐清。\n• 指引持續上揚顯示短期營運動能維持擴張，但缺乏現金流驗證，營運槓桿品質仍需精細追蹤。\n\n📊 關鍵數據與財測:\n• 營收規模：官方淨營收達 $1,262.6M（同比 +136.5%），但 SEC 申報之合約營收為 $536.5M，反映編製口徑重大差異。\n• 利潤與單體經濟：GAAP 毛利 $644.0M、Non-GAAP 毛利 $671.2M、營業利潤 $359.8M 顯示規模擴展效益；但 SEC 申報營業虧損 $(15.9)M，顯示未調和成本影響顯著。\n• 現金與流動性：Adjusted EBITDA 達 $578.0M，期末現金 $648.7M；但缺乏營運現金流與 Capital Expenditures 數據，無法評估獲利轉化品質。\n• 下季指引：預測營收區間為 $1.575B 至 $1.625B，Non-GAAP 營業利潤率區間為 45.0% 至 46.0%，Non-GAAP 每股稀釋盈餘區間為 $5.90 至 $6.20，顯示管理層對短期動能看法積極。\n• 外部市場共識未納入，本報告不判定 Beat/Miss。\n\n🧭 營運動能與法說攻防:\n• 本季未提供逐字稿與 Q&A 數據，無法獲知法說會管理層答詢細節。\n• 未揭露客戶數、NRR 或 RPO 等細節，無法釐清成長係由既有客戶擴張或新客戶拓展所驅動。\n\n⚠️ 風險、反證與待驗證:\n• 報導口徑風險：GAAP 與 Non-GAAP / IR 數據顯著分歧，若調和項目包含持續性營運費用，將壓低長期獲利評估。\n• 現金轉化風險：缺少營運現金流驗證，若營運資金積壓，強勁指引的可信度將受削弱。\n• 後續觀察重點：完整財報調和表細節，以及下季實際營收是否落在指引下限 $1.575B 以上。"
+            "confidence": 75,
+            "telegram_draft": "LITE FY2027 Q1\n\n💡 投資結論與邏輯:\n• 本季營收與 Non-GAAP 毛利率顯示營運規模擴大帶動本業獲利能力提升，下季營收與 Non-GAAP 營業利益率指引持續提高。\n• 然 GAAP 淨損與 Non-GAAP 獲利存在大幅調和差異，在缺乏資本支出與客戶結構細節下，長期盈餘品質與競爭壁壘仍待驗證。\n\n📊 關鍵數據與財測:\n• 營收與需求：本季營收 $1,262.6M（前年同期 $533.8M），顯示出貨規模擴大，但資料未提供客戶計數與 RPO，仍不能判定集中度與新舊客戶貢獻占比。\n• 毛利與損益：本季 GAAP 毛利率 51.0%、Non-GAAP 毛利率 53.2%，GAAP 營業損失 $359.8M、GAAP 淨損失 $360.3M，反映本業毛利改善，但非營運或一次性費用大幅侵蝕 GAAP 獲利。\n• 現金獲利：本季 Adjusted EBITDA 達 $578.0M（前一季 $406.4M，前年同期 $127.6M），反映核心營運現金獲利能力擴張；但因未揭露 Capex 與 FCF，仍不能評估現金轉換品質與資本投入效率。\n• 財測指引：下季營收指引 $1.575B 至 $1.625B，Non-GAAP 營業利益率指引 45.0% 至 46.0%，Non-GAAP 稀釋 EPS 指引 $5.90 至 $6.20，反映管理層對短期出貨動能之預期，但仍不能作為已實現之獲利保證。\n• 外部市場共識未納入，本報告不判定 Beat/Miss。\n\n🧭 營運動能與法說攻防:\n• 營收由前年同期 $533.8M 成長至 $1,262.6M，GAAP 毛利由 $181.5M 增至 $644.0M，顯示出貨增長帶動毛利率改善，但仍不能證明產品組合優化、單價提升或訂價權增強。\n• 本期未提供法說會 Q&A 逐字稿，無法判定分析師關心焦點與管理層回應態度。\n\n⚠️ 風險、反證與待驗證:\n• GAAP 淨損失達 $360.3M，與 Non-GAAP 獲利顯著背離，需持續追蹤重組費用與股權報酬是否常態化侵蝕股東權益。\n• 未揭露 Capex 與自由現金流數據，無法確認營收成長所需的資本投入效率與實際現金生成能力。\n• 未提供客戶結構數據，若未來主要大型客戶拉貨放緩，指引動能可能快速反轉。"
           }
         },
         "revision_audit": {
           "payload": {
-            "overall_score": 68,
+            "overall_score": 80,
             "unsupported_claims": [],
             "numerical_errors": [],
             "missing_material_points": [],
@@ -45470,19 +45342,15 @@
             "qa_interpretation_errors": [],
             "accounting_guidance_errors": [],
             "critical_issues": [
-              "Analyst output telegram_draft violates the INVESTOR TELEGRAM V4.3 OUTPUT CONTRACT by failing to follow the strict formatting and section-length rules (Section 2 contains spreadsheet-style descriptions or too many flat lines violating concise metric cluster standards, and formatting needs strict adherence to the four-section layout).",
-              "deterministic_v5_gate:unverified_source_quotes",
-              "deterministic_v4_gate:interpretation"
+              "deterministic_v5_gate:unverified_source_quotes"
             ],
             "pass": false,
-            "corrected_telegram_draft": "LITE FY2027 Q2\n\n💡 投資結論與邏輯:\n• 官方 IR 顯示本季營收與營業利潤大幅增長，然與 SEC 申報資料存在重大口徑差異，真實 earnings power 仍待調和釐清。\n• 指引持續上揚顯示短期營運動能維持擴張，但缺乏現金流驗證，營運槓桿品質仍需精細追蹤。\n\n📊 關鍵數據與財測:\n• 營收規模：官方淨營收達 $1,262.6M（同比 +136.5%），但 SEC 申報之合約營收為 $536.5M，反映編製口徑重大差異。\n• 利潤與單體經濟：GAAP 毛利 $644.0M、Non-GAAP 毛利 $671.2M、營業利潤 $359.8M 顯示規模擴展效益；但 SEC 申報營業虧損 $(15.9)M，顯示未調和成本影響顯著。\n• 現金與流動性：Adjusted EBITDA 達 $578.0M，期末現金 $648.7M；但缺乏營運現金流與 Capital Expenditures 數據，無法評估獲利轉化品質。\n• 下季指引：預測營收區間為 $1.575B 至 $1.625B，Non-GAAP 營業利潤率區間為 45.0% 至 46.0%，Non-GAAP 每股稀釋盈餘區間為 $5.90 至 $6.20。\n• 外部市場共識未納入，本報告不判定 Beat/Miss。\n\n🧭 營運動能與法說攻防:\n• 本季未提供逐字稿與 Q&A 數據，無法獲知法說會管理層答詢細節與客戶拓展結構。\n\n⚠️ 風險、反證與待驗證:\n• 報導口徑風險：GAAP 與 Non-GAAP / IR 數據顯著分歧，若調和項目包含持續性營運費用，將壓低長期獲利評估。\n• 現金轉化風險：缺少營運現金流驗證，若營運資金積壓，強勁指引的可信度將受削弱。\n• 後續觀察重點：完整財報調和表細節，以及下季實際營收是否落在指引下限 $1.575B 以上。",
+            "corrected_telegram_draft": "LITE FY2027 Q1\n\n💡 投資結論與邏輯:\n• 本季營收與 Non-GAAP 毛利率展現營運槓桿帶動本業獲利擴張，下季營收與 Non-GAAP 營業利益率指引持續向上。\n• 然 GAAP 淨損與 Non-GAAP 獲利顯著背離，加上未揭露 Capex 與自由現金流，長期獲利品質與資本效率仍待驗證。\n\n📊 關鍵數據與財測:\n• 營收與需求：本季營收 $1,262.6M（前年同期 $533.8M）顯示出貨擴張；但未提供客戶數或 RPO，仍不能判定客戶集中度與新舊客戶貢獻占比。\n• 毛利與損益：本季 GAAP 毛利率 51.0%、Non-GAAP 毛利率 53.2%，GAAP 營業損失 $359.8M、GAAP 淨損失 $360.3M，反映本業毛利改善但一次性或非營運費用大幅侵蝕 GAAP 損益。\n• 現金獲利：本季 Adjusted EBITDA 達 $578.0M（前一季 $406.4M，前年同期 $127.6M），反映核心營運現金獲利能力提升；但未揭露 Capex 與 FCF，仍不能評估現金轉換品質。\n• 財測指引：下季營收指引 $1.575B 至 $1.625B，Non-GAAP 營業利益率指引 45.0% 至 46.0%，Non-GAAP 稀釋 EPS 指引 $5.90 至 $6.20，反映管理層對短期出貨動能之預期。\n• 外部市場共識未納入，本報告不判定 Beat/Miss。\n\n🧭 營運動能與法說攻防:\n• 出貨帶動 GAAP 毛利由前年同期 $181.5M 增至 $644.0M，顯示規模經濟效益，但缺乏直接數據證明單價提升或訂價權增強。\n• 本期未提供法說會 Q&A 逐字稿，無法判定分析師關心焦點與管理層回應態度。\n\n⚠️ 風險、反證與待驗證:\n• GAAP 淨損失達 $360.3M，與 Non-GAAP 獲利大幅調和背離，需持續追蹤股權報酬與重組費用是否常態化侵蝕股東權益。\n• 財務數據未揭露 Capex 與自由現金流，無法確認營收成長所需的資本投入效率與實際現金生成能力。\n• 未提供客戶結構與集中度數據，若未來主要客戶拉貨放緩，指引動能可能快速反轉。",
             "structure_errors": [],
             "bullet_format_errors": [],
             "redundancy_errors": [],
             "period_label_errors": [],
-            "interpretation_errors": [
-              "kpi_without_readthrough:下季指引：預測營收區間為 $1.575B 至 $1.625B，Non-GAAP 營業利潤率區間為 45.0% 至 46.0%，Non-GAAP 每股稀釋盈餘區間為 $5.90 至 "
-            ],
+            "interpretation_errors": [],
             "customer_readthrough_errors": [],
             "density_errors": [],
             "numeric_provenance_errors": [],
